@@ -24,6 +24,7 @@
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
+html,body{overflow-x:clip}
 html{scroll-behavior:smooth}
 body{
   margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6;
@@ -94,7 +95,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* who */
 .who-grid{display:grid;gap:28px;margin-top:20px}
 @media(min-width:880px){.who-grid{grid-template-columns:.8fr 1.2fr}}
-.who-grid .pol{transform:rotate(-2.5deg);max-width:340px;margin:0 auto}
+.who-grid>.pol{transform:rotate(-2.5deg);max-width:340px;margin:0 auto}
 .who-grid .pol img{object-position:50% 20%}
 .why{background:#fff;border:2px solid var(--ink);padding:20px;box-shadow:5px 5px 0 var(--red);margin-top:18px}
 .why h3{font-family:var(--pix);font-weight:900;font-size:22px;margin:0 0 6px}
@@ -163,6 +164,21 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .lrow{display:flex;flex-wrap:wrap;gap:8px}
 .lg{border:2px solid var(--ink);padding:6px 10px;font-size:13px;color:var(--muted);background:#f7f4ec;max-width:100%}
 .lg b{display:block;font-size:16px;color:var(--ink);font-family:var(--pix);font-weight:800}
+.bring{display:grid;gap:12px;margin-top:6px}
+@media(min-width:700px){.bring{grid-template-columns:1fr 1fr}.bring div:last-child{grid-column:1/-1}}
+.bring div{border-left:4px solid var(--red);padding:2px 0 2px 12px}
+.bring b{font-family:var(--pix);font-weight:800;font-size:16px}
+.bring p{margin:2px 0 0;font-size:15px}
+/* fits stack */
+.fitstack{position:relative;max-width:300px;margin:10px auto 0;cursor:pointer}
+.fitstack .pol{position:absolute;inset:0;margin:0;transition:transform .5s ease, opacity .5s ease}
+.fitstack .pol:first-child{position:relative}
+.fitstack .pol img{object-position:50% 20%}
+.fitstack .pol.p0{transform:rotate(-3deg);z-index:3}
+.fitstack .pol.p1{transform:rotate(4deg) translate(14px,6px);z-index:2}
+.fitstack .pol.p2{transform:rotate(-8deg) translate(-14px,10px);z-index:1}
+.fitstack .pol.p3{opacity:0;z-index:0}
+.taphint{text-align:center;font-family:var(--hand);font-size:20px;color:var(--muted);margin-top:16px}
 /* contact */
 .talk{text-align:center;padding-bottom:120px}
 .smile{font-size:64px;line-height:1}
@@ -253,17 +269,27 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <p class="note">who I am</p>
     <h2>WHY ME</h2>
     <div class="who-grid">
-      <figure class="pol reveal">
-        <img src="assets/home/why-01.jpg" alt="Salman in a leather jacket and fur hat" loading="lazy">
-        <figcaption>fit check ✔</figcaption>
-      </figure>
       <div>
-        <p class="lead">I'm Salman, a software engineer pursuing business education, so I can hold both knowledge and expertise in tech and business. I finished my Bachelor's in Computer Science &amp; Engineering in 2025, and two of my projects were published in international journals.</p>
-        <p class="lead">The more I built, the more curious I got about what happens after the invention. How do you turn an idea into something people actually use, and into a real business? So I moved to Switzerland all by myself, and I'm now doing my Master's in Business Administration at HSLU Lucerne, where I work on consulting and research projects with real clients.</p>
+        <div class="fitstack reveal" id="fitstack" role="button" tabindex="0" aria-label="Open my fit checks">
+          <figure class="pol p0"><img src="assets/home/why-01.jpg" alt="Leather jacket and fur hat"><figcaption>fit check ✔</figcaption></figure>
+          <figure class="pol p1"><img src="assets/home/fits-01-t.jpg" alt="Grey blazer and tie" loading="lazy"><figcaption>suit up</figcaption></figure>
+          <figure class="pol p2"><img src="assets/home/fits-03-t.jpg" alt="Black puffer and fur hat" loading="lazy"><figcaption>black on black</figcaption></figure>
+          <figure class="pol p3"><img src="assets/home/fits-04-t.jpg" alt="Mirror selfie" loading="lazy"><figcaption>mirror check</figcaption></figure>
+        </div>
+        <p class="taphint">tap for more fits →</p>
+      </div>
+      <div>
+        <p class="lead">I'm Salman, a Master's student in Business Administration at HSLU Lucerne with a Bachelor's in Computer Science &amp; Engineering. I come from tech and I moved into business on purpose, because I wanted to understand what happens after something is built and how it becomes a real business.</p>
+        <p class="lead">Since then I have worked on consulting and research projects with real clients. I'm currently consulting an SME on its strategy for new products' market entry, where I lead the market analysis and the pricing strategy. I'm also researching the operational challenges of Swiss physicians alongside a healthcare consultant. Before that I worked on a consulting project with an organisation whose digital transformation was stalling, where I analysed how its people were dealing with the change and identified where it was failing. Alongside my studies I publish my own research right here on this site.</p>
         <div class="why reveal">
-          <h3>WHY ME?</h3>
-          <p>I bring both the technical and the strategic business side, so I understand what a change really means for the people who have to carry it out. My take is that a strategy is only as good as the understanding behind it. A plan can look right on paper but still fail if it does not fit the market or the people. That's why I always try to understand the real problem first before I work on the answer.</p>
-          <p style="margin-top:10px">I'm always optimistic and I always chase self-improvement, because no matter how good you are, there's always room to grow. And when I set my mind on something, I keep going until I get it.</p>
+          <h3>WHAT I BRING</h3>
+          <div class="bring">
+            <div><b>Tech and business in one profile</b><p>My Computer Science background helps me understand technology and data, and my Master's gives me the strategy side. So I'm at the intersection of the technical side and the strategic business side.</p></div>
+            <div><b>How I work</b><p>I always try to understand the real problem first before I work on the answer. I break a strategic question into smaller parts and answer it with evidence, from market and competitor research to interviews with the people involved.</p></div>
+            <div><b>Analysis and data</b><p>I have worked with both quantitative and qualitative evidence. I analysed Federal Statistical Office data in Power BI and used interviews and thematic analysis in my research. I use AI tools every day, but I always check what comes out before it goes into a conclusion.</p></div>
+            <div><b>Presenting and teamwork</b><p>I bring my findings together in clear presentations and I'm confident presenting in front of people. I worked in teams in all of my projects, and ESN taught me to work with people from many different backgrounds.</p></div>
+            <div><b>Mindset</b><p>I'm always optimistic and I always chase self-improvement, because no matter how good you are, there's always room to grow. When I set my mind on something, I keep going until I get it.</p></div>
+          </div>
         </div>
         <div class="chips">
           <span class="chip">Market &amp; competitor research</span>
@@ -415,21 +441,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <script>
 const H='assets/home/';
 const groups=[
- {id:'photo',em:'📷',name:'Photography',note:"I shoot on a Sony ZV-E10, mostly streets, light and shadows.",cover:'photo-01',
-  items:[['photo-01','me at work'],['photo-02','behind the lens'],['photo-03','Galleria dome, Milan'],['photo-04','arches of the Galleria'],['photo-05','yellow walls, red shutters'],['photo-06','sail in black & white'],['photo-07','evening sail'],['photo-08','the boss of the garden'],['photo-09','bull at the crossing'],['photo-10','blind justice'],['photo-11','the watcher'],['photo-12','golden facade'],['photo-13','Galleria from below'],['photo-14','marina dog'],['photo-15','F1 in blue light']]},
+ {id:'photo',em:'📷',name:'Photography',note:"I shoot on a Sony ZV-E10. Mostly streets, light, shadows and the small moments people walk past.",cover:'photo-00',
+  items:[['photo-00','on the floor for the right angle'],['photo-01','behind the lens, Milan'],['photo-02','one more shot'],['photo-03','looking up in Milan'],['photo-04','arches that never end'],['photo-05','yellow walls, red shutters'],['photo-06','a quiet sail'],['photo-07','the lake at golden hour'],['photo-08','he owns the garden'],['photo-09','a bull crossing the city'],['photo-10','justice never looks'],['photo-11','someone is always watching'],['photo-12','gold in the evening sun'],['photo-13','glass and stone'],['photo-14','wet paws, no regrets'],['photo-15','speed in blue']]},
+ {id:'media',em:'🎞️',name:'Media club',note:"I started a media club in ESN Lucerne to bring photographers together as a community. We're working towards our pilot event.",cover:'media-01',
+  items:[['media-01','above the crowd, Milan'],['photo-02','where it all starts']]},
+ {id:'esn',em:'🌍',name:'ESN Lucerne',note:"ESN, the Erasmus Student Network, is the largest student organisation in Europe, with around 500 local sections in more than 40 countries. I'm a team member at ESN Lucerne. We host events, trips and parties for international students, exchange students and locals, so it's easier to network, make friends and enjoy life here. The cabin weekend is a full weekend in a mountain cabin with around 120 students, organised by our team. The Swiss Train Rally brought together 600+ students from ESN sections all over Switzerland, travelling by train from city to city and doing challenges in public, and I was a guide for ESN Lucerne. You'll find more about ESN online, so check it out!",cover:'esn-02',
+  items:[['esn-02','Neuchâtel, all of us in one frame'],['esn-06','cabin weekend: the kitchen crew'],['esn-03','Oeschinensee with the crew'],['esn-01','Train Rally: kneeling for the kings in Einsiedeln'],['esn-04','Train Rally: crowns on, no shame'],['esn-08','Train Rally stop: Einsiedeln'],['esn-07','Train Rally stop: Bellinzona castle'],['esn-05','how many of us fit in one lift?'],['esn-09','Basel with the crew']]},
  {id:'hike',em:'⛰️',name:'Hiking',note:"Weekends belong to the mountains.",cover:'hike-01',
-  items:[['hike-01','top of the ridge'],['hike-02','Oeschinensee'],['hike-03','Stoos at golden hour'],['hike-04','sunset over Stoos'],['hike-05','lunch break with a view'],['hike-06','the valley'],['hike-07','Mythen through the trees'],['hike-08','green ridges'],['hike-09','the neighbours'],['hike-10','shade by the lake'],['hike-11','the trail'],['hike-12','into the light'],['hike-13','old barn on the slope']]},
+  items:[['hike-01','lying on the edge of Pilatus'],['hike-02','Oeschinensee, bluer than it looks'],['hike-03','Stoos on fire'],['hike-04','the sky said goodnight'],['hike-05','lunch with a view'],['hike-06','valleys all the way down'],['hike-07','Mythen through the trees'],['hike-08','green as far as I could see'],['hike-09','the locals were busy eating'],['hike-10','shade by the lake'],['hike-11','the trail keeps going'],['hike-12','walking into the light'],['hike-13','an old barn holding the hill']]},
+ {id:'run',em:'🏃',name:'Running club',note:"Every week I run with my friends at David's Running Club.",cover:null,items:[]},
  {id:'lucerne',em:'🏙️',name:'Lucerne',note:"The city I call home since February 2026.",cover:'lucerne-01',
-  items:[['lucerne-01','Kapellbrücke at sunset'],['lucerne-02','the Lion Monument'],['lucerne-03','Château Gütsch'],['lucerne-04','old town arches'],['lucerne-05','quiet streets'],['lucerne-06','Swiss Museum of Transport'],['lucerne-07','reading the timeline']]},
- {id:'esn',em:'🌍',name:'ESN Lucerne',note:"I'm part of the ESN Lucerne team. We help international students settle in by organising trips, events and weekends where they make friends. The cabin weekend is a full weekend in a mountain cabin with around 120 students, and our team organises it. The Swiss Train Rally brought together 600+ students from ESN sections all over Switzerland, travelling by train from city to city and doing challenges in public. I was a guide for ESN Lucerne.",cover:'esn-02',
-  items:[['esn-02','Neuchâtel city trip'],['esn-06','cabin weekend: our team in the kitchen'],['esn-03','Oeschinensee hike'],['esn-01','Train Rally challenge in Einsiedeln 😂'],['esn-04','Train Rally: crowns on the train'],['esn-08','Train Rally stop: Einsiedeln'],['esn-07','Train Rally stop: Bellinzona castle'],['esn-05','the whole team in one lift'],['esn-09','trip to Basel']]},
+  items:[['lucerne-01','Kapellbrücke, just before dark'],['lucerne-02','the lion that never sleeps'],['lucerne-03','a castle above the trees'],['lucerne-04','old town through an arch'],['lucerne-05','quiet afternoon streets'],['lucerne-06','machines that moved the world'],['lucerne-07','a timeline taller than me']]},
  {id:'boulder',em:'🧗',name:'Bouldering',note:"Solving problems with my hands for a change.",cover:'boulder-01',
-  items:[['boulder-01','on the wall'],['boulder-02','the next problem']]},
+  items:[['boulder-01','one hold at a time'],['boulder-02','colours waiting to be climbed']]},
  {id:'fits',em:'🧥',name:'Fits',note:"Street style or suit and tie, depends on the day.",cover:'fits-02',
-  items:[['fits-01','suit up'],['fits-02','winter mode'],['fits-03','leather and fur'],['fits-04','mirror check'],['fits-05','Galleria walk'],['fits-06','Duomo, Milan'],['fits-07','in the crowd']]},
+  items:[['fits-02','fur hat season'],['fits-01','suit up'],['fits-03','black on black'],['fits-04','mirror check'],['fits-05','walking through the Galleria'],['fits-06','Duomo days'],['fits-07','lost in the crowd']]},
  {id:'games',em:'🎲',name:'Board games',note:"Catan and Werewolf. Games where you negotiate, bluff and outsmart your friends to win.",cover:'games-01',
-  items:[['games-01','Catan night']]},
- {id:'run',em:'🏃',name:'Running club',note:"We run together every week. The running club was started by one of my friends.",cover:null,items:[]}
+  items:[['games-01','Catan night, nobody trusts anybody']]}
 ];
 const $=s=>document.querySelector(s);
 const icons=$('#icons');
@@ -447,6 +475,12 @@ function openGroup(g,b){
   $('#phint').hidden=!g.items.length;s.hidden=!g.items.length;s.scrollLeft=0;
   $('#panel').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
+const fs=$('#fitstack');
+if(fs){const cls=['p0','p1','p2','p3'];let k=0;const ps=[...fs.querySelectorAll('.pol')];
+ const rot=()=>{k=(k+1)%ps.length;ps.forEach((el,i)=>{el.classList.remove(...cls);el.classList.add(cls[(i-k+ps.length)%ps.length])})};
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(rot,3000);
+ const go=()=>{const g=groups.find(x=>x.id==='fits');const b=document.querySelector('.ico[data-id="fits"]');openGroup(g,b);document.getElementById('fun').scrollIntoView({behavior:'smooth'})};
+ fs.addEventListener('click',go);fs.addEventListener('keydown',e=>{if(e.key==='Enter')go()});}
 const lb=$('#lb');
 function show(){const [f,c]=cur.items[idx];$('#lbimg').src=H+f+'.jpg';$('#lbimg').alt=c;$('#lbcap').textContent=c+'  ·  '+(idx+1)+'/'+cur.items.length;const one=cur.items.length<2;$('#lbp').hidden=one;$('#lbn').hidden=one}
 function openLb(i){idx=i;show();lb.hidden=false;document.body.style.overflow='hidden'}
