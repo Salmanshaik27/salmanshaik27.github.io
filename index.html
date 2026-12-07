@@ -216,6 +216,19 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .fbody h3{font-family:var(--pix);font-weight:900;font-size:24px;margin:0 0 6px}
 .fbody p{margin:0 0 12px;font-size:16px}
 @media(prefers-reduced-motion:reduce){.fcard{animation:none}.fimg img{transition:none}}
+/* orbit labels + tap guide */
+.olab{position:absolute;left:50%;top:50%;transform:translate(-50%,0);font-weight:800;font-size:13px;white-space:nowrap;background:#fff;border:2px solid var(--ink);padding:1px 8px;z-index:4;pointer-events:none;transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .3s}
+@media(max-width:899px){.olab{opacity:0}.olab.on{opacity:1}}
+.olab.on{background:var(--yellow)}
+.tapguide{position:absolute;left:50%;top:50%;z-index:6;pointer-events:none;transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .4s}
+.tapguide .ring{position:absolute;left:-34px;top:-34px;width:68px;height:68px;border-radius:50%;border:4px solid var(--red);animation:tgp 1.4s ease-out infinite}
+.tapguide .hand{position:absolute;left:4px;top:2px;font-size:34px;animation:tgh 1.4s ease-in-out infinite;filter:drop-shadow(2px 2px 0 #fff)}
+.tapguide .tip{position:absolute;left:-90px;top:-86px;width:180px;text-align:center;background:var(--ink);color:#fff;font-weight:700;font-size:14px;padding:7px 10px;border-radius:10px}
+.tapguide .tip::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-8px;border:8px solid transparent;border-bottom:0;border-top-color:var(--ink)}
+.tapguide.gone{opacity:0}
+@keyframes tgp{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.5);opacity:0}}
+@keyframes tgh{0%,100%{transform:translate(0,0)}50%{transform:translate(-6px,-8px)}}
+@media(prefers-reduced-motion:reduce){.tapguide .ring,.tapguide .hand{animation:none}}
 /* contact */
 .talk{text-align:center;padding-bottom:120px}
 .smile{font-size:64px;line-height:1}
@@ -518,11 +531,14 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 groups.forEach((g,i)=>{
   const b=document.createElement('button');b.type='button';b.className='orb'+(g.cover?'':' noimg');b.dataset.id=g.id;b.setAttribute('aria-label',g.name);b.setAttribute('aria-pressed','false');
   b.innerHTML=(g.cover?`<img src="${H}${g.orbimg||g.cover+'-t'}.jpg" alt="" loading="lazy">`:`<div class="big">${g.em}</div>`)+(g.cover?`<span class="em">${g.em}</span>`:'');
-  b.addEventListener('click',()=>{hold=Date.now()+25000;showOrb(i)});
-  orbit.appendChild(b);orbs.push({b,g});
+  b.addEventListener('click',()=>{touched=true;clearTimeout(nextT);guide.classList.add('gone');setTimeout(()=>guide.hidden=true,400);showOrb(i)});
+  const l=document.createElement('span');l.className='olab';l.textContent=g.name;orbit.appendChild(l);
+  orbit.appendChild(b);orbs.push({b,g,l});
 });
-let act=-1,hold=0,slideT=null,nextT=null,front='fa';
-function place(){const w=orbit.clientWidth,r=w*0.385;orbs.forEach((o,i)=>{const a=-Math.PI/2+i*2*Math.PI/orbs.length;const s=i===act?1.45:1;o.b.style.transform=`translate(${Math.cos(a)*r}px,${Math.sin(a)*r}px) scale(${s})`;o.b.classList.toggle('on',i===act);o.b.setAttribute('aria-pressed',i===act?'true':'false')})}
+const guide=document.createElement('div');guide.className='tapguide';guide.innerHTML='<span class="ring"></span><span class="hand">👆</span><span class="tip">Tap a circle to see more</span>';guide.hidden=true;orbit.appendChild(guide);
+let act=-1,hold=0,slideT=null,nextT=null,front='fa',touched=false,gi=1;
+function place(){const w=orbit.clientWidth,r=w*0.385;orbs.forEach((o,i)=>{const a=-Math.PI/2+i*2*Math.PI/orbs.length;const s=i===act?1.45:1;const x=Math.cos(a)*r,y=Math.sin(a)*r;o.b.style.transform=`translate(${x}px,${y}px) scale(${s})`;o.b.classList.toggle('on',i===act);o.b.setAttribute('aria-pressed',i===act?'true':'false');const half=o.b.offsetWidth/2*s;o.l.style.transform=`translate(calc(${x}px - 50%),${y+half+4}px)`;o.l.classList.toggle('on',i===act);
+  if(i===gi){guide.style.transform=`translate(${x+o.b.offsetWidth*0.18}px,${y+o.b.offsetWidth*0.18}px)`}})}
 function setImg(src){const nxt=front==='fa'?'fb':'fa';const el=$('#'+nxt);el.onload=()=>{el.classList.add('show');$('#'+front).classList.remove('show');front=nxt;el.parentNode.style.setProperty('--bg',`url(${src})`)};el.src=src}
 function showOrb(i){
   act=i;place();const g=orbs[i].g;hubname.textContent=g.name;
@@ -533,10 +549,11 @@ function showOrb(i){
   $('#fmore').onclick=()=>openGroup(g,orbs[i].b);
   clearInterval(slideT);clearTimeout(nextT);
   if(pics.length){let k=0;setImg(H+pics[0]+'-t.jpg');if(pics.length>1&&!RM)slideT=setInterval(()=>{k=(k+1)%pics.length;setImg(H+pics[k]+'-t.jpg')},3200)}else{$('#fa').classList.remove('show');$('#fb').classList.remove('show')}
-  if(!RM){const dwell=Math.max(7000,Math.min(pics.length,4)*3200);nextT=setTimeout(()=>{if(Date.now()<hold){nextT=setTimeout(()=>showOrb((act+1)%orbs.length),hold-Date.now());return}showOrb((act+1)%orbs.length)},dwell)}
+  gi=(i+1)%orbs.length;place();
+  if(!RM&&!touched){const dwell=Math.max(7000,Math.min(pics.length,4)*3200);nextT=setTimeout(()=>{if(Date.now()<hold){nextT=setTimeout(()=>showOrb((act+1)%orbs.length),hold-Date.now());return}showOrb((act+1)%orbs.length)},dwell)}
 }
 const ro=new ResizeObserver(place);ro.observe(orbit);place();
-const startOrbit=()=>{if(act<0)showOrb(0)};
+const startOrbit=()=>{if(act<0){showOrb(0);if(!touched){guide.hidden=false;setTimeout(()=>{if(!touched){guide.classList.add('gone');setTimeout(()=>guide.hidden=true,400)}},14000)}}};
 if('IntersectionObserver' in window){const oo=new IntersectionObserver(es=>{if(es[0].isIntersecting){startOrbit();oo.disconnect()}},{threshold:.25});oo.observe(orbit)}else startOrbit();
 let cur=null,idx=0;
 function openGroup(g,b){
