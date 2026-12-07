@@ -197,6 +197,25 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .orb.on{z-index:3;box-shadow:6px 6px 0 var(--ink)}
 .orb:focus-visible{outline:4px solid var(--red);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.orb{transition:none}}
+/* orbit v2 */
+.funwrap{display:grid;gap:22px;align-items:center;margin-top:6px}
+@media(min-width:900px){.funwrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.orbit{width:min(100%,680px)}
+@media(max-width:600px){.orb{width:17%;margin:-8.5% 0 0 -8.5%}.hub{width:33%}}
+@media(min-width:900px){.orb{width:21%;margin:-10.5% 0 0 -10.5%}}
+.orb img{object-position:50% 25%}
+.fcard{border:2px solid var(--ink);background:#fff;box-shadow:6px 6px 0 var(--ink);overflow:hidden;min-width:0;max-width:520px;margin:0 auto;width:100%;transform-origin:50% 0;animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.fimg{position:relative;aspect-ratio:4/3;background:#eee;border-bottom:2px solid var(--ink)}
+.fimg{overflow:hidden}
+.fimg::before{content:"";position:absolute;inset:-20px;background:var(--bg,#222) center/cover;filter:blur(18px) brightness(.85);transition:background-image .6s}
+.fimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.2s ease}
+.fimg img.show{opacity:1}
+.femo{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:84px;background:var(--orange)}
+.fbody{padding:16px 18px 18px}
+.fbody h3{font-family:var(--pix);font-weight:900;font-size:24px;margin:0 0 6px}
+.fbody p{margin:0 0 12px;font-size:16px}
+@media(prefers-reduced-motion:reduce){.fcard{animation:none}.fimg img{transition:none}}
 /* contact */
 .talk{text-align:center;padding-bottom:120px}
 .smile{font-size:64px;line-height:1}
@@ -415,10 +434,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <section id="fun">
   <div class="wrap">
     <p class="note">when I'm not working</p>
-    <div class="orbit" id="orbit" aria-label="Things I also do">
-      <div class="hub" id="hub"><b>I ALSO DO</b><span id="hubname">tap a circle</span></div>
+    <div class="funwrap">
+      <div class="orbit" id="orbit" aria-label="Things I also do">
+        <div class="hub" id="hub"><b>I ALSO DO</b><span id="hubname">tap a circle</span></div>
+      </div>
+      <article class="fcard" id="fcard" aria-live="polite">
+        <div class="fimg"><img id="fa" alt=""><img id="fb" alt=""><div class="femo" id="femo" hidden></div></div>
+        <div class="fbody">
+          <h3 id="ftitle">Tap a circle</h3>
+          <p id="fnote">Each circle is something I do outside my studies. Tap one to see what it is about.</p>
+          <button class="btn" id="fmore" type="button" hidden>See all photos ↓</button>
+        </div>
+      </article>
     </div>
-    <p class="hint" style="text-align:center">tap a circle to see the photos ↓</p>
     <div class="panel" id="panel" hidden aria-live="polite">
       <h3 id="ptitle"></h3>
       <p class="note" id="pnote"></p>
@@ -466,41 +494,50 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <script>
 const H='assets/home/';
 const groups=[
- {id:'photo',em:'📷',name:'Photography',note:"I shoot on a Sony ZV-E10. Mostly streets, light, shadows and the small moments people walk past.",cover:'photo-00',
+ {id:'photo',em:'📷',name:'Photography',orbimg:'photo-00-c',short:"I shoot on a Sony ZV-E10. Mostly streets, light, shadows and the small moments people walk past.",note:"I shoot on a Sony ZV-E10. Mostly streets, light, shadows and the small moments people walk past.",cover:'photo-00',
   items:[['photo-00','on the floor for the right angle'],['photo-01','behind the lens, Milan'],['photo-02','one more shot'],['photo-03','looking up in Milan'],['photo-04','arches that never end'],['photo-05','yellow walls, red shutters'],['photo-06','a quiet sail'],['photo-07','the lake at golden hour'],['photo-08','he owns the garden'],['photo-09','a bull crossing the city'],['photo-10','justice never looks'],['photo-11','someone is always watching'],['photo-12','gold in the evening sun'],['photo-13','glass and stone'],['photo-14','wet paws, no regrets'],['photo-15','speed in blue']]},
- {id:'media',em:'🎞️',name:'Media club',note:"I started a media club in ESN Lucerne to bring photographers together as a community. We're working towards our pilot event.",cover:'media-01',
+ {id:'media',em:'🎞️',name:'Media club',short:"I started a media club in ESN Lucerne to bring photographers together as a community. We're working towards our pilot event.",note:"I started a media club in ESN Lucerne to bring photographers together as a community. We're working towards our pilot event.",cover:'media-01',
   items:[['media-01','above the crowd, Milan'],['photo-02','where it all starts']]},
- {id:'esn',em:'🌍',name:'ESN Lucerne',note:"ESN, the Erasmus Student Network, is the largest student organisation in Europe, with around 500 local sections in more than 40 countries. I'm a team member at ESN Lucerne. We host events, trips and parties for international students, exchange students and locals, so it's easier to network, make friends and enjoy life here. The cabin weekend is a full weekend in a mountain cabin with around 120 students, organised by our team. The Swiss Train Rally brought together 600+ students from ESN sections all over Switzerland, travelling by train from city to city and doing challenges in public, and I was a guide for ESN Lucerne. You'll find more about ESN online, so check it out!",cover:'esn-02',
+ {id:'esn',em:'🌍',name:'ESN Lucerne',short:"I'm part of the ESN Lucerne team. We host trips, events and parties for international, exchange and local students, so it's easier to make friends here.",note:"ESN, the Erasmus Student Network, is the largest student organisation in Europe, with around 500 local sections in more than 40 countries. I'm a team member at ESN Lucerne. We host events, trips and parties for international students, exchange students and locals, so it's easier to network, make friends and enjoy life here. The cabin weekend is a full weekend in a mountain cabin with around 120 students, organised by our team. The Swiss Train Rally brought together 600+ students from ESN sections all over Switzerland, travelling by train from city to city and doing challenges in public, and I was a guide for ESN Lucerne. You'll find more about ESN online, so check it out!",cover:'esn-04',
   items:[['esn-02','Neuchâtel, all of us in one frame'],['esn-06','cabin weekend: the kitchen crew'],['esn-03','Oeschinensee with the crew'],['esn-01','Train Rally: kneeling for the kings in Einsiedeln'],['esn-04','Train Rally: crowns on, no shame'],['esn-08','Train Rally stop: Einsiedeln'],['esn-07','Train Rally stop: Bellinzona castle'],['esn-05','how many of us fit in one lift?'],['esn-09','Basel with the crew']]},
- {id:'hike',em:'⛰️',name:'Hiking',note:"Weekends belong to the mountains.",cover:'hike-01',
+ {id:'hike',em:'⛰️',name:'Hiking',short:"Weekends belong to the mountains. Pilatus, Stoos, Oeschinensee and whatever trail comes next.",note:"Weekends belong to the mountains.",cover:'hike-01',
   items:[['hike-01','lying on the edge of Pilatus'],['hike-02','Oeschinensee, bluer than it looks'],['hike-03','Stoos on fire'],['hike-04','the sky said goodnight'],['hike-05','lunch with a view'],['hike-06','valleys all the way down'],['hike-07','Mythen through the trees'],['hike-08','green as far as I could see'],['hike-09','the locals were busy eating'],['hike-10','shade by the lake'],['hike-11','the trail keeps going'],['hike-12','walking into the light'],['hike-13','an old barn holding the hill']]},
- {id:'run',em:'🏃',name:'Running club',note:"Every week I run with my friends at David's Running Club.",cover:null,items:[]},
- {id:'lucerne',em:'🏙️',name:'Lucerne',note:"The city I call home since February 2026.",cover:'lucerne-01',
+ {id:'run',em:'🏃',name:'Running club',short:"Every week I run with my friends at David's Running Club.",note:"Every week I run with my friends at David's Running Club.",cover:null,items:[]},
+ {id:'lucerne',em:'🏙️',name:'Lucerne',short:"The city I call home since February 2026, between the lake and the mountains.",note:"The city I call home since February 2026.",cover:'lucerne-07',
   items:[['lucerne-01','Kapellbrücke, just before dark'],['lucerne-02','the lion that never sleeps'],['lucerne-03','a castle above the trees'],['lucerne-04','old town through an arch'],['lucerne-05','quiet afternoon streets'],['lucerne-06','machines that moved the world'],['lucerne-07','a timeline taller than me']]},
- {id:'boulder',em:'🧗',name:'Bouldering',note:"Solving problems with my hands for a change.",cover:'boulder-01',
+ {id:'boulder',em:'🧗',name:'Bouldering',short:"Solving problems with my hands for a change. One hold at a time.",note:"Solving problems with my hands for a change.",cover:'boulder-01',
   items:[['boulder-01','one hold at a time'],['boulder-02','colours waiting to be climbed']]},
- {id:'fits',em:'🧥',name:'Fashion',note:"I love fashion. I like to represent myself well and stay well groomed, in my own style.",cover:'fits-01',
+ {id:'fits',em:'🧥',name:'Fashion',short:"I love fashion. I like to represent myself well and stay well groomed, in my own style.",note:"I love fashion. I like to represent myself well and stay well groomed, in my own style.",cover:'fits-01',
   items:[['fits-02','fur hat season'],['fits-01','suit up'],['fits-03','black on black'],['fits-04','mirror check'],['fits-05','walking through the Galleria'],['fits-06','Duomo days'],['fits-07','lost in the crowd']]},
- {id:'games',em:'🎲',name:'Board games',note:"Catan and Werewolf. Games where you negotiate, bluff and outsmart your friends to win.",cover:'games-01',
+ {id:'games',em:'🎲',name:'Board games',short:"Catan and Werewolf. Games where you negotiate, bluff and outsmart your friends to win.",note:"Catan and Werewolf. Games where you negotiate, bluff and outsmart your friends to win.",cover:'games-01',
   items:[['games-01','Catan night, nobody trusts anybody']]}
 ];
 const $=s=>document.querySelector(s);
 const orbit=$('#orbit'),hubname=$('#hubname');const orbs=[];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 groups.forEach((g,i)=>{
   const b=document.createElement('button');b.type='button';b.className='orb'+(g.cover?'':' noimg');b.dataset.id=g.id;b.setAttribute('aria-label',g.name);b.setAttribute('aria-pressed','false');
-  b.innerHTML=(g.cover?`<img src="${H}${g.cover}-t.jpg" alt="" loading="lazy">`:`<div class="big">${g.em}</div>`)+(g.cover?`<span class="em">${g.em}</span>`:'');
-  b.addEventListener('click',()=>{pause=Date.now()+9000;openGroup(g,b)});
-  b.addEventListener('mouseenter',()=>{hubname.textContent=g.name});
+  b.innerHTML=(g.cover?`<img src="${H}${g.orbimg||g.cover+'-t'}.jpg" alt="" loading="lazy">`:`<div class="big">${g.em}</div>`)+(g.cover?`<span class="em">${g.em}</span>`:'');
+  b.addEventListener('click',()=>{hold=Date.now()+25000;showOrb(i)});
   orbit.appendChild(b);orbs.push({b,g});
 });
-let act=-1,pause=0,picT=null;
-function place(){const w=orbit.clientWidth,r=w*0.38;orbs.forEach((o,i)=>{const a=-Math.PI/2+i*2*Math.PI/orbs.length;const s=i===act?1.55:1;o.b.style.transform=`translate(${Math.cos(a)*r}px,${Math.sin(a)*r}px) scale(${s})`;o.b.classList.toggle('on',i===act)})}
-function cyclePics(o){clearInterval(picT);const img=o.b.querySelector('img');if(!img||!o.g.items.length)return;let k=0;const list=o.g.items.slice(0,4).map(x=>x[0]);
-  picT=setInterval(()=>{k=(k+1)%list.length;img.style.opacity=0;setTimeout(()=>{img.src=H+list[k]+'-t.jpg';img.style.opacity=1},250)},650)}
-function resetPic(o){const img=o.b.querySelector('img');if(img&&o.g.cover)img.src=H+o.g.cover+'-t.jpg'}
-function step2(){if(Date.now()<pause)return;if(act>=0)resetPic(orbs[act]);act=(act+1)%orbs.length;place();hubname.textContent=orbs[act].g.name;cyclePics(orbs[act])}
+let act=-1,hold=0,slideT=null,nextT=null,front='fa';
+function place(){const w=orbit.clientWidth,r=w*0.385;orbs.forEach((o,i)=>{const a=-Math.PI/2+i*2*Math.PI/orbs.length;const s=i===act?1.45:1;o.b.style.transform=`translate(${Math.cos(a)*r}px,${Math.sin(a)*r}px) scale(${s})`;o.b.classList.toggle('on',i===act);o.b.setAttribute('aria-pressed',i===act?'true':'false')})}
+function setImg(src){const nxt=front==='fa'?'fb':'fa';const el=$('#'+nxt);el.onload=()=>{el.classList.add('show');$('#'+front).classList.remove('show');front=nxt;el.parentNode.style.setProperty('--bg',`url(${src})`)};el.src=src}
+function showOrb(i){
+  act=i;place();const g=orbs[i].g;hubname.textContent=g.name;
+  const card=$('#fcard');card.style.animation='none';void card.offsetWidth;card.style.animation='';
+  $('#ftitle').textContent=g.em+' '+g.name;$('#fnote').textContent=g.short||g.note;
+  const pics=(g.items||[]).slice(0,5).map(x=>x[0]);
+  $('#femo').hidden=!!pics.length;$('#femo').textContent=g.em;$('#fmore').hidden=!pics.length;
+  $('#fmore').onclick=()=>openGroup(g,orbs[i].b);
+  clearInterval(slideT);clearTimeout(nextT);
+  if(pics.length){let k=0;setImg(H+pics[0]+'-t.jpg');if(pics.length>1&&!RM)slideT=setInterval(()=>{k=(k+1)%pics.length;setImg(H+pics[k]+'-t.jpg')},3200)}else{$('#fa').classList.remove('show');$('#fb').classList.remove('show')}
+  if(!RM){const dwell=Math.max(7000,Math.min(pics.length,4)*3200);nextT=setTimeout(()=>{if(Date.now()<hold){nextT=setTimeout(()=>showOrb((act+1)%orbs.length),hold-Date.now());return}showOrb((act+1)%orbs.length)},dwell)}
+}
 const ro=new ResizeObserver(place);ro.observe(orbit);place();
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(step2,2700);setTimeout(step2,600)}
+const startOrbit=()=>{if(act<0)showOrb(0)};
+if('IntersectionObserver' in window){const oo=new IntersectionObserver(es=>{if(es[0].isIntersecting){startOrbit();oo.disconnect()}},{threshold:.25});oo.observe(orbit)}else startOrbit();
 let cur=null,idx=0;
 function openGroup(g,b){
   document.querySelectorAll('.orb').forEach(x=>x.setAttribute('aria-pressed','false'));if(b)b.setAttribute('aria-pressed','true');if(typeof hubname!=='undefined')hubname.textContent=g.name;
