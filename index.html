@@ -101,10 +101,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chip{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:2px solid var(--ink);background:#fff}
 .chip:nth-child(4n+1){background:#fff3c4}.chip:nth-child(4n+2){background:#ffe0ec}.chip:nth-child(4n+3){background:#dcf5e7}.chip:nth-child(4n){background:#dfeeff}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:16px}
 .fact{border:2px dashed var(--ink);padding:10px 12px;background:rgba(255,255,255,.7)}
 .fact b{display:block;font-family:var(--pix);font-weight:900;font-size:20px;line-height:1.1}
-.fact span{font-size:14px;color:var(--muted)}
+.fact span{font-size:14px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
 
 /* story timeline */
 .timeline{position:relative;margin-top:26px;display:grid;gap:18px}
@@ -165,7 +165,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .lg{border:2px solid var(--ink);padding:6px 10px;font-size:13px;color:var(--muted);background:#f7f4ec;max-width:100%}
 .lg b{display:block;font-size:16px;color:var(--ink);font-family:var(--pix);font-weight:800}
 .bring{display:grid;gap:12px;margin-top:6px}
-@media(min-width:700px){.bring{grid-template-columns:1fr 1fr}.bring div:last-child{grid-column:1/-1}}
+@media(min-width:700px){.bring{grid-template-columns:1fr 1fr}}
 .bring div{border-left:4px solid var(--red);padding:2px 0 2px 12px}
 .bring b{font-family:var(--pix);font-weight:800;font-size:16px}
 .bring p{margin:2px 0 0;font-size:15px}
@@ -182,6 +182,21 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .whopic{transform:rotate(-2.5deg);max-width:320px;width:100%;margin:10px auto 0;align-self:start;height:max-content}
 .whopic img{object-position:50% 20%}
 @media(min-width:880px){.whopic{position:sticky;top:90px}}
+.hl{background:linear-gradient(transparent 55%,#ffe27a 55%);font-weight:600}
+.lead u{text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+/* orbit */
+.orbit{position:relative;width:min(100%,620px);aspect-ratio:1;margin:6px auto 0}
+.orbit::before{content:"";position:absolute;inset:12%;border:2px dashed var(--ink);border-radius:50%;opacity:.35}
+.hub{position:absolute;left:50%;top:50%;width:36%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--red);color:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;z-index:1}
+.hub b{font-family:var(--pix);font-weight:900;font-size:clamp(20px,5.2vw,34px);line-height:1}
+.hub span{font-family:var(--hand);font-size:clamp(16px,3.6vw,22px);margin-top:6px;line-height:1.1}
+.orb{position:absolute;left:50%;top:50%;width:19%;aspect-ratio:1;margin:-9.5% 0 0 -9.5%;border-radius:50%;border:3px solid var(--ink);background:#fff;padding:0;overflow:hidden;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .7s cubic-bezier(.3,1.4,.5,1),box-shadow .5s;z-index:2}
+.orb img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.orb .em{position:absolute;right:4%;bottom:4%;width:34%;aspect-ratio:1;border-radius:50%;background:#fff;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:clamp(10px,2.4vw,16px)}
+.orb.noimg{background:var(--orange)}.orb.noimg .big{display:flex;align-items:center;justify-content:center;height:100%;font-size:clamp(22px,6vw,40px)}
+.orb.on{z-index:3;box-shadow:6px 6px 0 var(--ink)}
+.orb:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.orb{transition:none}}
 /* contact */
 .talk{text-align:center;padding-bottom:120px}
 .smile{font-size:64px;line-height:1}
@@ -278,27 +293,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
         <figcaption>that's me ✌️</figcaption>
       </figure>
       <div>
-        <p class="lead">I'm Salman, a Master's student in Business Administration at HSLU Lucerne with a Bachelor's in Computer Science &amp; Engineering. I come from tech and I moved into business on purpose, because I wanted to understand what happens after something is built and how it becomes a real business.</p>
-        <p class="lead">Since then I have worked on consulting and research projects with real clients. I'm currently consulting an SME on its strategy for new products' market entry, where I lead the market analysis and the pricing strategy. I'm also researching the operational challenges of Swiss physicians alongside a healthcare consultant. Before that I worked on a consulting project with an organisation whose digital transformation was stalling, where I analysed how its people were dealing with the change and identified where it was failing. Alongside my studies I publish my own research right here on this site.</p>
+        <p class="lead">I'm <span class="hl">Salman Shaik</span>. I have a <span class="hl">Bachelor of Technology in Computer Science &amp; Engineering</span>, so I have experience in technical projects, from building IoT systems to two papers published in international journals. Then I <u>moved into business on purpose</u>, so that I could understand what happens after something is built and how it turns into a real business.</p>
+        <p class="lead">Since then I'm doing my <span class="hl">Master's in Business Administration at HSLU Lucerne</span> and working on consulting and research projects with real clients. I worked on a consulting project with an organisation whose <u>SAP S/4HANA transformation was stalling</u>, where I analysed how its people were dealing with the change and identified where it was failing. Right now I'm <u>consulting an SME on its strategy for new products' market entry</u>, where I lead the market analysis and the pricing strategy, and <u>researching the operational challenges of Swiss physicians</u> alongside a healthcare consultant. Alongside my studies I publish my own research right here on this site.</p>
         <div class="why reveal">
           <h3>WHAT I BRING</h3>
           <div class="bring">
-            <div><b>Tech and business in one profile</b><p>My Computer Science background helps me understand technology and data, and my Master's gives me the strategy side. So I'm at the intersection of the technical side and the strategic business side.</p></div>
-            <div><b>How I work</b><p>I always try to understand the real problem first before I work on the answer. I break a strategic question into smaller parts and answer it with evidence, from market and competitor research to interviews with the people involved.</p></div>
-            <div><b>Analysis and data</b><p>I have worked with both quantitative and qualitative evidence. I analysed Federal Statistical Office data in Power BI and used interviews and thematic analysis in my research. I use AI tools every day, but I always check what comes out before it goes into a conclusion.</p></div>
-            <div><b>Presenting and teamwork</b><p>I bring my findings together in clear presentations and I'm confident presenting in front of people. I worked in teams in all of my projects, and ESN taught me to work with people from many different backgrounds.</p></div>
-            <div><b>Mindset</b><p>I'm always optimistic and I always chase self-improvement, because no matter how good you are, there's always room to grow. When I set my mind on something, I keep going until I get it.</p></div>
+            <div><b>Tech and business in one profile</b><p>My Computer Science background helps me understand technology, systems and data, and my Master's gives me the strategy and business side. So I'm at the <span class="hl">intersection of technology and business</span>, and I can talk to both sides in their own language.</p></div>
+            <div><b>How I work</b><p>I always try to understand the real problem first before I work on the answer. I break a strategic question into smaller parts with consulting frameworks, then answer it with evidence, from market and competitor research to interviews with the people involved. I work with both quantitative and qualitative data, like Federal Statistical Office data in Power BI and thematic analysis of interviews. I use AI tools every day to work faster, but I always check what comes out before it goes into a conclusion. And I never forget the people side, because a strategy only works if the people who carry it out are on board.</p></div>
+            <div><b>Teamwork and presenting</b><p>I worked in a team in every one of my projects, and I usually take care of the planning and keep everyone aligned on what is expected and by when. I bring our findings together in clear presentations and I'm confident presenting in front of people. I'm also working towards my Professional Scrum Master (PSM I) certification, because I like teams that work in short, clear steps and improve as they go.</p></div>
+            <div><b>Motivation</b><p>I believe that no matter how good you are, there's always room to grow. That's why I value constructive feedback and why I'm always curious to learn something new. It's also why I do my own case studies and research on top of my studies. I see myself in strategy and consulting, helping companies make the right decisions and making sure the change works for their people.</p></div>
           </div>
-        </div>
         <div class="chips">
+          <span class="chip">Strategy &amp; business development</span>
           <span class="chip">Market &amp; competitor research</span>
           <span class="chip">Structured problem solving</span>
-          <span class="chip">Qualitative &amp; quantitative analysis</span>
-          <span class="chip">Client presentations</span>
           <span class="chip">Digital transformation</span>
+          <span class="chip">Change management</span>
+          <span class="chip">Stakeholder management</span>
+          <span class="chip">Project management</span>
+          <span class="chip">Technical project coordination</span>
+          <span class="chip">Qualitative &amp; quantitative analysis</span>
           <span class="chip">Power BI</span>
           <span class="chip">AI tools &amp; automation</span>
-          <span class="chip">Stakeholder interviews</span>
         </div>
         <div class="langs reveal">
           <h3>LANGUAGES I SPEAK</h3>
@@ -311,9 +327,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
           </div>
         </div>
         <div class="facts">
-          <div class="fact"><b>Lucerne</b><span>my home since Feb 2026</span></div>
-          <div class="fact"><b>2 degrees</b><span>Computer Science + Business</span></div>
-          <div class="fact"><b>2 papers</b><span>published in journals</span></div>
+          <div class="fact"><b>Lucerne, Switzerland</b><span>my home since February 2026</span></div>
+          <div class="fact"><b>MSc Business Administration</b><span>Business Innovation &amp; Entrepreneurship, HSLU Lucerne, 2026 – present</span></div>
+          <div class="fact"><b>B.Tech Computer Science &amp; Engineering (IoT)</b><span>Presidency University, Bengaluru, 2021 – 2025</span></div>
+          <div class="fact"><b>2 journal publications</b><span>Smart Waste Management System in IJSAT (International Journal on Science and Technology) and Eco Drive in IJSREM (International Journal of Scientific Research in Engineering and Management)</span></div>
+          <div class="fact"><b>3 consulting + 4 research projects</b><span>with real clients and my own published research</span></div>
         </div>
       </div>
     </div>
@@ -397,9 +415,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <section id="fun">
   <div class="wrap">
     <p class="note">when I'm not working</p>
-    <h2>I ALSO DO</h2>
-    <p class="hint">tap one to open it ↓</p>
-    <div class="icons" id="icons"></div>
+    <div class="orbit" id="orbit" aria-label="Things I also do">
+      <div class="hub" id="hub"><b>I ALSO DO</b><span id="hubname">tap a circle</span></div>
+    </div>
+    <p class="hint" style="text-align:center">tap a circle to see the photos ↓</p>
     <div class="panel" id="panel" hidden aria-live="polite">
       <h3 id="ptitle"></h3>
       <p class="note" id="pnote"></p>
@@ -466,15 +485,25 @@ const groups=[
   items:[['games-01','Catan night, nobody trusts anybody']]}
 ];
 const $=s=>document.querySelector(s);
-const icons=$('#icons');
-groups.forEach(g=>{
-  const b=document.createElement('button');b.type='button';b.className='ico'+(g.cover?'':' noimg');b.setAttribute('aria-pressed','false');b.dataset.id=g.id;
-  b.innerHTML=(g.cover?`<img src="${H}${g.cover}-t.jpg" alt="" loading="lazy">`:`<div class="big">${g.em}</div>`)+`<span class="lbl"><span class="em">${g.em}</span>${g.name}</span>`;
-  b.addEventListener('click',()=>openGroup(g,b));icons.appendChild(b);
+const orbit=$('#orbit'),hubname=$('#hubname');const orbs=[];
+groups.forEach((g,i)=>{
+  const b=document.createElement('button');b.type='button';b.className='orb'+(g.cover?'':' noimg');b.dataset.id=g.id;b.setAttribute('aria-label',g.name);b.setAttribute('aria-pressed','false');
+  b.innerHTML=(g.cover?`<img src="${H}${g.cover}-t.jpg" alt="" loading="lazy">`:`<div class="big">${g.em}</div>`)+(g.cover?`<span class="em">${g.em}</span>`:'');
+  b.addEventListener('click',()=>{pause=Date.now()+9000;openGroup(g,b)});
+  b.addEventListener('mouseenter',()=>{hubname.textContent=g.name});
+  orbit.appendChild(b);orbs.push({b,g});
 });
+let act=-1,pause=0,picT=null;
+function place(){const w=orbit.clientWidth,r=w*0.38;orbs.forEach((o,i)=>{const a=-Math.PI/2+i*2*Math.PI/orbs.length;const s=i===act?1.55:1;o.b.style.transform=`translate(${Math.cos(a)*r}px,${Math.sin(a)*r}px) scale(${s})`;o.b.classList.toggle('on',i===act)})}
+function cyclePics(o){clearInterval(picT);const img=o.b.querySelector('img');if(!img||!o.g.items.length)return;let k=0;const list=o.g.items.slice(0,4).map(x=>x[0]);
+  picT=setInterval(()=>{k=(k+1)%list.length;img.style.opacity=0;setTimeout(()=>{img.src=H+list[k]+'-t.jpg';img.style.opacity=1},250)},650)}
+function resetPic(o){const img=o.b.querySelector('img');if(img&&o.g.cover)img.src=H+o.g.cover+'-t.jpg'}
+function step2(){if(Date.now()<pause)return;if(act>=0)resetPic(orbs[act]);act=(act+1)%orbs.length;place();hubname.textContent=orbs[act].g.name;cyclePics(orbs[act])}
+const ro=new ResizeObserver(place);ro.observe(orbit);place();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(step2,2700);setTimeout(step2,600)}
 let cur=null,idx=0;
 function openGroup(g,b){
-  document.querySelectorAll('.ico').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+  document.querySelectorAll('.orb').forEach(x=>x.setAttribute('aria-pressed','false'));if(b)b.setAttribute('aria-pressed','true');if(typeof hubname!=='undefined')hubname.textContent=g.name;
   cur=g;$('#panel').hidden=false;$('#ptitle').textContent=g.em+' '+g.name.toUpperCase();$('#pnote').textContent=g.note;
   const s=$('#strip');s.innerHTML='';
   g.items.forEach(([f,c],i)=>{const fig=document.createElement('figure');fig.className='pol';fig.innerHTML=`<img src="${H}${f}-t.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption>`;fig.addEventListener('click',()=>openLb(i));s.appendChild(fig)});
