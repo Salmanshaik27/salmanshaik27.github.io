@@ -11,7 +11,7 @@
 }
 [hidden]{display:none!important}
 html,body{height:auto;overflow-x:clip}
-body.themed{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;
+body.themed{padding:0!important;margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;
   background-image:repeating-linear-gradient(to bottom,transparent 0 31px,var(--line) 31px 32px)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:30}
 
@@ -126,3 +126,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   .lf-hero{grid-template-columns:1fr;gap:12px}
   .lf-hero-stat{text-align:left}
 }
+
+/* keep long-form heroes inside the phone screen */
+.lf-hero{max-width:min(1160px,100%);width:auto}
+.lf-hero>*{min-width:0}
+.lf-hero h1,.lf-hero .lf-stand{overflow-wrap:anywhere}
+.lf-hero-stat{max-width:100%}
+.lf-hero-stat b{color:var(--ink);font-size:clamp(40px,11vw,84px);overflow-wrap:anywhere;line-height:1}
+.lf-hero-stat span{color:var(--ink)}
+@media(max-width:900px){.lf-hero-stat{text-align:left}.lf-hero h1{font-size:clamp(30px,9vw,44px)}}
