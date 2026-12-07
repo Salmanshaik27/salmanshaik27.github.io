@@ -11,13 +11,13 @@
 <meta property="og:image" content="https://salmanshaik.ch/assets/home/hero-01.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{
   --paper:#fbf8f1; --line:#e6e0d2; --ink:#1d1b18; --muted:#5f5a52;
   --red:#e2453c; --yellow:#ffd23f; --pink:#ff8fb8; --green:#7ed6a5; --blue:#7cb8ff; --purple:#b79cff; --orange:#ff9a52;
   --card:#ffffff; --shadow:0 10px 24px rgba(40,30,10,.14);
-  --pix:'Silkscreen', 'Courier New', monospace;
+  --pix:'Archivo', 'Arial Black', system-ui, sans-serif;
   --hand:'Caveat', 'Comic Sans MS', cursive;
   --sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   color-scheme: light;
@@ -34,7 +34,7 @@ img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1100px;margin:0 auto;padding-left:max(18px, env(safe-area-inset-left, 0px));padding-right:max(18px, env(safe-area-inset-right, 0px))}
 section{padding-block:56px}
-h2{font-family:var(--pix);font-weight:700;font-size:clamp(28px,6vw,48px);line-height:1.05;margin:0 0 8px;letter-spacing:.5px;text-wrap:balance}
+h2{font-family:var(--pix);font-weight:900;font-size:clamp(30px,6vw,50px);line-height:1.05;margin:0 0 8px;letter-spacing:-.5px;text-wrap:balance}
 .note{font-family:var(--hand);font-size:24px;line-height:1.1;color:var(--muted)}
 .lead{font-size:18px;max-width:62ch;margin:6px 0 0}
 
@@ -42,7 +42,7 @@ h2{font-family:var(--pix);font-weight:700;font-size:clamp(28px,6vw,48px);line-he
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:30}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
-.brand{font-family:var(--pix);font-size:16px;text-decoration:none;white-space:nowrap;flex-shrink:0}
+.brand{font-family:var(--pix);font-weight:900;font-size:17px;text-decoration:none;white-space:nowrap;flex-shrink:0}
 .brand b{background:var(--red);color:#fff;padding:0 6px}
 .nav{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;min-width:0}
 .nav::-webkit-scrollbar{display:none}
@@ -57,7 +57,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero-grid{display:grid;gap:28px;align-items:center}
 @media(min-width:880px){.hero-grid{grid-template-columns:1.25fr .9fr}}
 .hello{font-family:var(--hand);font-size:30px;margin:0;transform:rotate(-3deg);display:inline-block}
-.name{font-family:var(--pix);font-weight:700;font-size:clamp(54px,15vw,128px);line-height:.9;margin:6px 0 14px;letter-spacing:1px}
+.name{font-family:var(--pix);font-weight:900;font-size:clamp(56px,16vw,130px);line-height:.9;margin:6px 0 14px;letter-spacing:-1px}
 .name span{display:inline-block;background:var(--red);color:#fff;padding:6px 14px 2px;box-shadow:6px 6px 0 var(--ink)}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
 .tag{font-weight:700;font-size:15px;padding:8px 12px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:var(--yellow)}
@@ -78,7 +78,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pol figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-family:var(--hand);font-size:22px}
 .pol::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,210,63,.75)}
 .hero .pol{max-width:380px;margin:0 auto;transform:rotate(3deg)}
-.hero .pol img{object-position:52% 30%}
+.hero .pol img{object-position:50% 25%}
 .hero .pol:hover{transform:rotate(0) scale(1.02)}
 
 /* looking for */
@@ -86,7 +86,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:980px){.cards{grid-template-columns:repeat(4,1fr)}}
 .card{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:18px;background:#fff;min-width:0}
-.card h3{font-family:var(--pix);font-size:18px;margin:0 0 8px}
+.card h3{font-family:var(--pix);font-weight:900;font-size:20px;margin:0 0 8px}
 .card p{margin:0}
 .card ul{margin:0;padding-left:18px}
 .c1{background:var(--yellow)} .c2{background:var(--pink)} .c3{background:var(--green)} .c4{background:var(--blue)}
@@ -95,15 +95,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .who-grid{display:grid;gap:28px;margin-top:20px}
 @media(min-width:880px){.who-grid{grid-template-columns:.8fr 1.2fr}}
 .who-grid .pol{transform:rotate(-2.5deg);max-width:340px;margin:0 auto}
-.who-grid .pol img{object-position:50% 40%}
+.who-grid .pol img{object-position:50% 20%}
 .why{background:#fff;border:2px solid var(--ink);padding:20px;box-shadow:5px 5px 0 var(--red);margin-top:18px}
-.why h3{font-family:var(--pix);font-size:20px;margin:0 0 6px}
+.why h3{font-family:var(--pix);font-weight:900;font-size:22px;margin:0 0 6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chip{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:2px solid var(--ink);background:#fff}
 .chip:nth-child(4n+1){background:#fff3c4}.chip:nth-child(4n+2){background:#ffe0ec}.chip:nth-child(4n+3){background:#dcf5e7}.chip:nth-child(4n){background:#dfeeff}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
 .fact{border:2px dashed var(--ink);padding:10px 12px;background:rgba(255,255,255,.7)}
-.fact b{display:block;font-family:var(--hand);font-size:22px;line-height:1}
+.fact b{display:block;font-family:var(--pix);font-weight:900;font-size:20px;line-height:1.1}
 .fact span{font-size:14px;color:var(--muted)}
 
 /* story timeline */
@@ -113,8 +113,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .step::before{content:"";position:absolute;left:5px;top:20px;width:22px;height:22px;border-radius:50%;border:4px solid var(--ink);background:var(--yellow)}
 .step .box{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:16px 18px;background:#fff}
 .step:nth-child(5n+2) .box{background:#fff3c4}.step:nth-child(5n+3) .box{background:#ffe0ec}.step:nth-child(5n+4) .box{background:#dcf5e7}.step:nth-child(5n) .box{background:#dfeeff}
-.when{font-family:var(--pix);font-size:14px;display:inline-block;background:var(--ink);color:#fff;padding:2px 8px;margin-bottom:6px}
-.step h3{margin:2px 0 4px;font-size:19px;line-height:1.3}
+.when{font-family:var(--pix);font-weight:800;font-size:14px;letter-spacing:.03em;display:inline-block;background:var(--ink);color:#fff;padding:2px 8px;margin-bottom:6px}
+.step h3{margin:2px 0 4px;font-family:var(--pix);font-weight:800;font-size:20px;line-height:1.25}
 .step p{margin:0}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .links a{font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red)}
@@ -137,18 +137,18 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* playground */
 .icons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
 @media(min-width:560px){.icons{grid-template-columns:repeat(4,1fr)}}
-.ico{position:relative;border:2px solid var(--ink);background:#fff;box-shadow:4px 4px 0 var(--ink);padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;overflow:hidden;transition:transform .2s, box-shadow .2s;min-height:150px}
-.ico img{width:100%;height:110px;object-fit:cover;filter:saturate(1.05);transition:transform .35s}
+.ico{position:relative;border:2px solid var(--ink);background:#fff;box-shadow:4px 4px 0 var(--ink);padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;overflow:hidden;transition:transform .2s, box-shadow .2s}
+.ico img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;filter:saturate(1.05);transition:transform .35s}
 .ico .lbl{display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:700;font-size:15px}
 .ico .em{font-size:22px;line-height:1}
 .ico:hover,.ico[aria-pressed="true"]{transform:translate(-3px,-3px) scale(1.02);box-shadow:8px 8px 0 var(--ink)}
 .ico:hover img{transform:scale(1.08)}
 .ico[aria-pressed="true"]{outline:4px solid var(--red);outline-offset:2px}
 .ico.noimg{display:flex;flex-direction:column;justify-content:flex-end;background:var(--orange)}
-.ico.noimg .big{font-size:52px;text-align:center;padding-top:16px}
+.ico.noimg .big{font-size:64px;display:flex;align-items:center;justify-content:center;aspect-ratio:4/5}
 .panel{margin-top:22px;border:2px solid var(--ink);background:#fff;box-shadow:6px 6px 0 var(--ink);padding:18px}
-.panel h3{font-family:var(--pix);font-size:22px;margin:0}
-.panel .note{margin:4px 0 0}
+.panel h3{font-family:var(--pix);font-weight:900;font-size:24px;margin:0}
+.panel .note{margin:8px 0 0;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);max-width:70ch}
 .strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 6px 18px;margin:0 -6px;-webkit-overflow-scrolling:touch}
 .strip .pol{flex:0 0 auto;width:min(68vw,260px);scroll-snap-align:center;cursor:zoom-in;padding:8px 8px 38px}
 .strip .pol img{aspect-ratio:auto;height:min(52vw,230px);width:100%;object-fit:cover}
@@ -158,6 +158,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hint{font-family:var(--hand);font-size:20px;color:var(--muted);margin:0}
 .textonly{font-size:17px;max-width:60ch;margin:12px 0 4px}
 
+.langs{margin-top:18px;border:2px solid var(--ink);background:#fff;box-shadow:5px 5px 0 var(--blue);padding:16px 18px}
+.langs h3{font-family:var(--pix);font-weight:900;font-size:20px;margin:0 0 10px}
+.lrow{display:flex;flex-wrap:wrap;gap:8px}
+.lg{border:2px solid var(--ink);padding:6px 10px;font-size:13px;color:var(--muted);background:#f7f4ec;max-width:100%}
+.lg b{display:block;font-size:16px;color:var(--ink);font-family:var(--pix);font-weight:800}
 /* contact */
 .talk{text-align:center;padding-bottom:120px}
 .smile{font-size:64px;line-height:1}
@@ -168,7 +173,7 @@ footer{border-top:2px solid var(--ink);padding-block:18px;font-size:14px;color:v
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
 
 /* floating CV */
-.fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;width:84px;height:84px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-family:var(--pix);font-weight:700;font-size:18px;line-height:1;animation:wob 3.2s ease-in-out infinite}
+.fab{font-weight:900;position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;width:84px;height:84px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-family:var(--pix);font-weight:700;font-size:18px;line-height:1;animation:wob 3.2s ease-in-out infinite}
 .fab small{font-family:var(--sans);font-size:11px;font-weight:700;margin-top:4px}
 .fab:hover{animation:none;transform:scale(1.08)}
 @keyframes wob{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) translateY(-3px)}}
@@ -194,7 +199,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <nav class="nav" aria-label="Main">
       <a href="#story">Story</a>
       <a href="#work">Work</a>
-      <a href="#fun" class="hide-s">Fun</a>
+      <a href="#fun" class="hide-s">I also do</a>
       <a href="https://salmanshaik.ch/blog/">Blog</a>
       <a href="#talk">Contact</a>
     </nav>
@@ -222,7 +227,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       </div>
     </div>
     <figure class="pol reveal">
-      <img src="assets/home/hero-01.jpg" alt="Salman in the Galleria Vittorio Emanuele in Milan" fetchpriority="high">
+      <img src="assets/home/hero-01.jpg" alt="Salman in front of the Duomo in Milan" fetchpriority="high">
       <figcaption>that's me 👋</figcaption>
     </figure>
   </div>
@@ -237,7 +242,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       <div class="card c1 reveal"><h3>FIELDS</h3><p>Strategy, consulting, digital transformation and business operations. Anything that sits between technology and business.</p></div>
       <div class="card c2 reveal"><h3>ROLE</h3><p>Internship or working student position in Switzerland.</p></div>
       <div class="card c3 reveal"><h3>WHEN</h3><p>Full time from mid-December to 20 February and in the summer break. Up to 40% during the semester.</p></div>
-      <div class="card c4 reveal"><h3>LANGUAGES</h3><p>English fluent (C2). German improving and aiming for B1.</p></div>
+      <div class="card c4 reveal"><h3>LANGUAGES</h3><p>English (C2), German (A2, aiming for B1), Telugu, Hindi and Dakhni.</p></div>
     </div>
   </div>
 </section>
@@ -249,14 +254,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <h2>WHY ME</h2>
     <div class="who-grid">
       <figure class="pol reveal">
-        <img src="assets/home/fits-01-t.jpg" alt="Salman in a grey blazer and tie" loading="lazy">
-        <figcaption>suit up mode</figcaption>
+        <img src="assets/home/why-01.jpg" alt="Salman in a leather jacket and fur hat" loading="lazy">
+        <figcaption>fit check ✔</figcaption>
       </figure>
       <div>
-        <p class="lead">I grew up in Sattenapalli in India, studied Computer Science and Engineering in Bengaluru and moved to Lucerne in February 2026 all by myself. Since then I have worked on consulting projects with real clients, published my own research and become part of ESN Lucerne.</p>
+        <p class="lead">I'm Salman, a software engineer pursuing business education, so I can hold both knowledge and expertise in tech and business. I finished my Bachelor's in Computer Science &amp; Engineering in 2025, and two of my projects were published in international journals.</p>
+        <p class="lead">The more I built, the more curious I got about what happens after the invention. How do you turn an idea into something people actually use, and into a real business? So I moved to Switzerland all by myself, and I'm now doing my Master's in Business Administration at HSLU Lucerne, where I work on consulting and research projects with real clients.</p>
         <div class="why reveal">
           <h3>WHY ME?</h3>
-          <p>I started in Computer Science and moved into business on purpose. Technology is only the building part. Making it work in a company needs a clear strategy and people who are ready for the change. In my projects I analyse markets, interview people and turn what I find into clear presentations for the client. I always try to understand the real problem first before I work on the answer.</p>
+          <p>I bring both the technical and the strategic business side, so I understand what a change really means for the people who have to carry it out. My take is that a strategy is only as good as the understanding behind it. A plan can look right on paper but still fail if it does not fit the market or the people. That's why I always try to understand the real problem first before I work on the answer.</p>
+          <p style="margin-top:10px">I'm always optimistic and I always chase self-improvement, because no matter how good you are, there's always room to grow. And when I set my mind on something, I keep going until I get it.</p>
         </div>
         <div class="chips">
           <span class="chip">Market &amp; competitor research</span>
@@ -267,6 +274,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
           <span class="chip">Power BI</span>
           <span class="chip">AI tools &amp; automation</span>
           <span class="chip">Stakeholder interviews</span>
+        </div>
+        <div class="langs reveal">
+          <h3>LANGUAGES I SPEAK</h3>
+          <div class="lrow">
+            <span class="lg"><b>English</b>fluent, C2</span>
+            <span class="lg"><b>German</b>A2, aiming for B1</span>
+            <span class="lg"><b>Telugu</b>native</span>
+            <span class="lg"><b>Hindi</b>native</span>
+            <span class="lg"><b>Dakhni</b>regional language, a mix of Hindi and Urdu</span>
+          </div>
         </div>
         <div class="facts">
           <div class="fact"><b>Lucerne</b><span>my home since Feb 2026</span></div>
@@ -348,7 +365,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <section id="fun">
   <div class="wrap">
     <p class="note">when I'm not working</p>
-    <h2>JUST FOR FUN</h2>
+    <h2>I ALSO DO</h2>
     <p class="hint">tap one to open it ↓</p>
     <div class="icons" id="icons"></div>
     <div class="panel" id="panel" hidden aria-live="polite">
@@ -367,8 +384,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <h2>LET'S TALK</h2>
     <p class="lead" style="margin:8px auto 18px">Open to internships and working student roles in strategy and consulting. The fastest way to reach me is LinkedIn or email.</p>
     <p class="mail">salluhshyc@gmail.com <button class="btn" id="copy" style="min-height:36px;padding:6px 12px;font-size:14px;margin-left:6px" type="button">Copy</button></p>
+    <p class="note" style="margin:22px 0 10px">check out my socials ↓</p>
     <div class="btns">
       <a class="btn dark" href="https://www.linkedin.com/in/salmanshaik27" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" hidden id="ig" style="background:var(--pink)" href="https://www.instagram.com/INSTAGRAM_HANDLE/" target="_blank" rel="noopener">Instagram ↗</a>
       <a class="btn cv" href="assets/files/salman_shaik_CV.pdf" download>⬇ Download my CV</a>
     </div>
   </div>
@@ -402,15 +421,15 @@ const groups=[
   items:[['hike-01','top of the ridge'],['hike-02','Oeschinensee'],['hike-03','Stoos at golden hour'],['hike-04','sunset over Stoos'],['hike-05','lunch break with a view'],['hike-06','the valley'],['hike-07','Mythen through the trees'],['hike-08','green ridges'],['hike-09','the neighbours'],['hike-10','shade by the lake'],['hike-11','the trail'],['hike-12','into the light'],['hike-13','old barn on the slope']]},
  {id:'lucerne',em:'🏙️',name:'Lucerne',note:"The city I call home since February 2026.",cover:'lucerne-01',
   items:[['lucerne-01','Kapellbrücke at sunset'],['lucerne-02','the Lion Monument'],['lucerne-03','Château Gütsch'],['lucerne-04','old town arches'],['lucerne-05','quiet streets'],['lucerne-06','Swiss Museum of Transport'],['lucerne-07','reading the timeline']]},
- {id:'esn',em:'🌍',name:'ESN Lucerne',note:"I'm part of ESN Lucerne, where I help guide trips and events for international students.",cover:'esn-02',
-  items:[['esn-01','Einsiedeln, Swiss Train Rally 😂'],['esn-02','the whole crew'],['esn-03','Oeschinensee trip'],['esn-04','train rally crowns'],['esn-05','the lift could not fit us'],['esn-06','kitchen party'],['esn-07','Bellinzona castle'],['esn-08','Einsiedeln station'],['esn-09','Basel trip']]},
+ {id:'esn',em:'🌍',name:'ESN Lucerne',note:"I'm part of the ESN Lucerne team. We help international students settle in by organising trips, events and weekends where they make friends. The cabin weekend is a full weekend in a mountain cabin with around 120 students, and our team organises it. The Swiss Train Rally brought together 600+ students from ESN sections all over Switzerland, travelling by train from city to city and doing challenges in public. I was a guide for ESN Lucerne.",cover:'esn-02',
+  items:[['esn-02','Neuchâtel city trip'],['esn-06','cabin weekend: our team in the kitchen'],['esn-03','Oeschinensee hike'],['esn-01','Train Rally challenge in Einsiedeln 😂'],['esn-04','Train Rally: crowns on the train'],['esn-08','Train Rally stop: Einsiedeln'],['esn-07','Train Rally stop: Bellinzona castle'],['esn-05','the whole team in one lift'],['esn-09','trip to Basel']]},
  {id:'boulder',em:'🧗',name:'Bouldering',note:"Solving problems with my hands for a change.",cover:'boulder-01',
   items:[['boulder-01','on the wall'],['boulder-02','the next problem']]},
  {id:'fits',em:'🧥',name:'Fits',note:"Street style or suit and tie, depends on the day.",cover:'fits-02',
   items:[['fits-01','suit up'],['fits-02','winter mode'],['fits-03','leather and fur'],['fits-04','mirror check'],['fits-05','Galleria walk'],['fits-06','Duomo, Milan'],['fits-07','in the crowd']]},
  {id:'games',em:'🎲',name:'Board games',note:"Catan and Werewolf. Games where you negotiate, bluff and outsmart your friends to win.",cover:'games-01',
   items:[['games-01','Catan night']]},
- {id:'run',em:'🏃',name:'Running club',note:"I run every week with the running club my friends started.",cover:null,items:[]}
+ {id:'run',em:'🏃',name:'Running club',note:"We run together every week. The running club was started by one of my friends.",cover:null,items:[]}
 ];
 const $=s=>document.querySelector(s);
 const icons=$('#icons');
