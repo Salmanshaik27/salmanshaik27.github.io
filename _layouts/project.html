@@ -21,11 +21,11 @@ nav: work
         {% if page.time %}<div><b>Time</b>{{ page.time }}</div>{% endif %}
         {% if page.role %}<div><b>My role</b>{{ page.role }}</div>{% endif %}
       </div>{% endif %}
+      <div class="prose">{{ content }}</div>
       {% unless page.fullreport %}
       {% if page.findings %}<h2 id="key-findings">Key findings</h2><ol class="findings">{% for f in page.findings %}<li>{{ f }}</li>{% endfor %}</ol>{% endif %}
       {% if page.steps %}<h2 id="how">{% if page.solo %}How I did it{% else %}How we did it{% endif %}</h2><div class="steps">{% for s in page.steps %}<div><i>{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</i><b>{{ s.title }}</b>{{ s.text }}</div>{% endfor %}</div>{% endif %}
       {% endunless %}
-      <div class="prose">{{ content }}</div>
       {% unless page.fullreport %}
       {% if page.visuals %}<h2 id="visuals">{% if page.powerbi %}Power BI visuals{% else %}Visuals{% endif %}</h2><div class="visuals">{% for v in page.visuals %}<figure><a href="{{ v.image | relative_url }}" target="_blank"><img src="{{ v.image | relative_url }}" alt="{{ v.caption }}" loading="lazy"></a><figcaption>{{ v.caption }}{% if page.powerbi %}. Built by me in Power BI.{% endif %}</figcaption></figure>{% endfor %}</div>{% endif %}
       {% endunless %}
