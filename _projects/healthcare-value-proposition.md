@@ -21,7 +21,7 @@ sources:
 related:
 - /work/sme-consulting/
 - /blog/health-vs-hospitality-sectors/
-stat: Ongoing
+stat: Swiss healthcare
 stat_label: interviews with physicians, alongside a healthcare consultant
 tone: '#1F6F78'
 takeaways:

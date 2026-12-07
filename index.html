@@ -136,7 +136,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* playground */
 .icons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
-@media(min-width:560px){.icons{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:560px){.icons{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:980px){.icons{grid-template-columns:repeat(3,1fr);max-width:900px}}
 .ico{position:relative;border:2px solid var(--ink);background:#fff;box-shadow:4px 4px 0 var(--ink);padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;overflow:hidden;transition:transform .2s, box-shadow .2s}
 .ico img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;filter:saturate(1.05);transition:transform .35s}
 .ico .lbl{display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:700;font-size:15px}
@@ -459,7 +460,7 @@ const groups=[
   items:[['lucerne-01','Kapellbrücke, just before dark'],['lucerne-02','the lion that never sleeps'],['lucerne-03','a castle above the trees'],['lucerne-04','old town through an arch'],['lucerne-05','quiet afternoon streets'],['lucerne-06','machines that moved the world'],['lucerne-07','a timeline taller than me']]},
  {id:'boulder',em:'🧗',name:'Bouldering',note:"Solving problems with my hands for a change.",cover:'boulder-01',
   items:[['boulder-01','one hold at a time'],['boulder-02','colours waiting to be climbed']]},
- {id:'fits',em:'🧥',name:'Fashion',note:"I love fashion. I like to represent myself well and stay well groomed, in my own style.",cover:'fits-02',
+ {id:'fits',em:'🧥',name:'Fashion',note:"I love fashion. I like to represent myself well and stay well groomed, in my own style.",cover:'fits-01',
   items:[['fits-02','fur hat season'],['fits-01','suit up'],['fits-03','black on black'],['fits-04','mirror check'],['fits-05','walking through the Galleria'],['fits-06','Duomo days'],['fits-07','lost in the crowd']]},
  {id:'games',em:'🎲',name:'Board games',note:"Catan and Werewolf. Games where you negotiate, bluff and outsmart your friends to win.",cover:'games-01',
   items:[['games-01','Catan night, nobody trusts anybody']]}
