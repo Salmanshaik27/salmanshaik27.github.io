@@ -1,55 +1,46 @@
 ---
 layout: project
-title: Healthcare value proposition for physicians in Switzerland
+title: Healthcare consulting for physicians in Switzerland
 date: '2026-09-15'
-kind: MSc applied research
+kind: MSc applied research project
 status: Ongoing
-summary: What do doctors' practices in Switzerland really need from practice-management consulting? An applied research project built on interviews with physicians and healthcare specialists.
+summary: I'm researching the operational challenges of Swiss physicians alongside a healthcare consultant, to find out what practice-management consulting could really solve for them.
 cover: /assets/img/cover-healthcare.png
 tags:
 - Consulting
 - Healthcare
 - Applied research
-question: What value proposition should practice-management consulting offer physicians in Switzerland?
-data: Interviews with physicians and healthcare specialists
-tools: Qualitative interviews, value proposition design
-time: Second semester, ongoing
-role: Researcher in a team
+question: What do doctors' practices in Switzerland really need help with, and what value could practice-management consulting offer them?
+data: Interviews with physicians in Switzerland
+tools: Qualitative interviews, thematic analysis, value proposition design
+time: September 2026 to today
+role: Student consultant in a team, working alongside a healthcare consultant
 sources:
 - name: 'Zuger Zeitung: TARDOC and GP succession (reader letter)'
   url: https://www.zugerzeitung.ch/meinung/leserbriefe-zz/artikel-ld.4194727
 related:
 - /work/sme-consulting/
-- /work/hslu-dining-research/
 - /blog/health-vs-hospitality-sectors/
-stat: 2 phases
-stat_label: interviews with physicians first, then a wider survey
+stat: Ongoing
+stat_label: interviews with physicians, alongside a healthcare consultant
 tone: '#1F6F78'
 takeaways:
-- What Swiss doctors need from practice-management consulting
-- 'Context: the new TARDOC tariff since January 2026 and practice succession'
-- A sequential mixed-methods design, still in progress
+- I'm researching the operational challenges of Swiss physicians alongside a healthcare consultant
+- I interview physicians and lead the analysis of what they tell us
+- The goal is a clear value proposition for practice-management consulting
 ---
-> This project is running now. This page explains the context and our approach, and I will add the findings as the project moves forward.
-{: .note}
+## What I'm doing
 
-## The context
+I'm part of a research team working alongside a healthcare consultant, who is also our client. I interview physicians about their day-to-day work and lead the analysis of what they tell us. I also presented the project to my class and the head of our major on behalf of the team.
 
-Swiss doctors' practices are under pressure from several directions at once. On 1 January 2026, the new outpatient tariff TARDOC replaced TARMED, the system used for almost twenty years, and many doctors worry that complex cases are not fully covered. At the same time, rural practices often struggle to find a successor, and administration, billing and staffing take time away from patients.
+## What is happening
 
-That creates a possible market for **practice-management consulting**: helping physicians run the business side of a practice. But a market only exists if doctors see enough value to pay for it. That is our question.
+Swiss doctors are under pressure from several sides. The new outpatient tariff TARDOC replaced TARMED in January 2026, many practices struggle to find a successor, and a lot of time goes into admin, billing and staffing instead of patients. That could be a market for practice-management consulting, but only if doctors see enough value in it.
 
-> In my [startup survival study](/blog/health-vs-hospitality-sectors/), health was the best-surviving sector, protected by licences and stable demand. This project looks at the same sector from the inside: what keeps an established practice healthy as a business.
-{: .remember}
+## How we are trying to solve it
 
-## Our approach
+1. **Listen first.** Interviews with physicians to understand their real pain points, in their own words.
+2. **Find the patterns.** Analyse the interviews to see which problems come up again and again.
+3. **Shape the offer.** Turn the evidence into a clear value proposition: which problems to solve, for whom, and why a doctor would choose it.
 
-We use a **sequential exploratory mixed-methods design**:
-
-1. **Interviews first.** Qualitative interviews with physicians in solo and group practices, and with healthcare specialists, to build a map of their real pain points.
-2. **A survey second.** A broader quantitative survey to test how widespread those pain points are, and which services doctors would value most.
-3. **A value proposition last.** Turning the evidence into a clear offer: which problems to solve, for whom, and why a doctor would choose it.
-
-## What I am learning so far
-
-How to prepare for interviews with senior experts whose time is limited, and how to keep a research design honest when everyone already has an opinion about what doctors need.
+The project is still running, so this page shows what we're working on, not the results.

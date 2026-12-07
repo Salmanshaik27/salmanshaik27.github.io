@@ -44,6 +44,10 @@ takeaways:
 - Detects travel mode automatically and rewards greener choices
 - Built with React Native and Firebase, published in IJSREM
 ---
+## What I did
+
+I was part of a team of five that designed Eco Drive as our final-year capstone project at Presidency University. Together we turned a behaviour problem, people not knowing the climate impact of how they travel, into a working app concept, and published it in the International Journal of Scientific Research in Engineering and Management (IJSREM).
+
 ## The problem
 
 Most people underestimate the climate impact of their daily travel, and the tools meant to help them ask too much: existing carbon calculators expect users to enter every trip by hand, so people stop after a few days. We wanted to know whether technology could close the gap between **knowing** and **doing**.
