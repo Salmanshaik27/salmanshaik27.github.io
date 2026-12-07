@@ -31,13 +31,29 @@ takeaways:
 - Students care about sustainability, but price, convenience and language decide their choices
 - German-only menus were the biggest barrier we found
 ---
-## What I did
+## The project
 
-I was part of a team of five researching how the HSLU cafeteria shapes the food choices of new international students. I ran one of the interviews and worked with the team on the analysis, turning what students told us into clear themes.
+This was a qualitative research project in my Master's at HSLU. Our team of five asked a simple question: **does the university cafeteria change how new international students eat?**
+
+Food is one of the biggest sources of greenhouse gas emissions, and university cafeterias feed thousands of people every day. If a cafeteria makes the sustainable choice the easy one, it can change habits at scale. International students are an interesting group, because they arrive with their own food habits and have to adapt to a new country, a new language and new prices all at once.
+
+## Our approach
+
+1. **Framing the question.** We connected three topics that are usually studied separately: sustainable food choices, campus food environments and how international students adapt their diets.
+2. **Choosing the method.** We used one-to-one, in-depth interviews instead of group discussions, so students would describe what they actually do, not what sounds good in front of others.
+3. **Interviews.** Each of us ran one 45 to 60 minute interview with a new international student at HSLU.
+4. **Analysis.** We coded the interviews, grouped what students told us into themes and looked at how each theme pushes on what ends up on the tray.
 
 ## What we found
 
-Students arrive with their own values about sustainable food, and the cafeteria supports them with vegetarian options and variety. But in daily life, price, convenience and the effort of choosing decide what ends up on the tray. The biggest barrier was language: with menus mostly in German, many students guessed or translated with their phones.
+- **Values are strong.** Students arrive with their own beliefs about sustainable food. The cafeteria supports those beliefs, but it does not create new ones.
+- **Daily life decides.** Price, convenience and the effort of choosing decide what students actually eat. People can care about sustainability and still pick the quick, cheap option.
+- **The cafeteria helps.** Vegetarian options, variety and reusable materials make the sustainable choice possible.
+- **Language is the biggest barrier.** With menus mostly in German, many students guessed or translated with their phones.
+
+## My role
+
+I ran one of the five interviews, transcribed it and worked with the team on the coding and the themes.
 
 ## What I took from it
 

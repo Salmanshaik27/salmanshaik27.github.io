@@ -13,8 +13,8 @@ tags:
 question: How should the client bring its new products into retail in German-speaking Switzerland?
 data: Market and competitor research, customer surveys
 tools: Market analysis, competitor analysis, surveys, pricing strategy, structured problem solving
-time: September 2026 to today
-role: Student consultant in a team, leading the market analysis and pricing strategy
+time: September to December 2026
+role: Student consultant in a team of three, leading the market analysis, pricing strategy and go-to-market plan
 related:
 - /work/healthcare-value-proposition/
 - /blog/what-i-would-tell-founders/
@@ -26,19 +26,34 @@ takeaways:
 - I lead the market analysis and the pricing strategy
 - Our team found and signed the client ourselves
 ---
-## What I'm doing
+## The project
 
-I'm consulting a Swiss SME on its strategy for new products' market entry. I lead the market analysis and the pricing strategy, which means researching the market and the competitors and finding out what customers actually need, so the client can decide how to bring the new products into retail in German-speaking Switzerland.
+This is the SME consulting module in my Master's at HSLU, and it is as close to real consulting as a study project gets. There is no assigned client. Our team of three had to find a real Swiss SME ourselves, agree on a scope, sign a contract and deliver real work by the end of the semester.
+
+Our client is a Swiss SME that is launching new products and wants to bring them into retail in German-speaking Switzerland. The question we are working on: **how should the client enter the market with these new products?**
+
+## The challenge
+
+A new product does not sell just because it is good. The client needs to know who will buy it, which competitors it will stand next to on the shelf, what price customers expect to pay and how to reach them. Getting any of these wrong can cost a small company a lot, because an SME usually only gets one real shot at a launch.
+
+## Our approach
+
+1. **Market analysis.** Understanding the market for the new products in German-speaking Switzerland, who the customers are and what they need.
+2. **Competitor analysis.** Mapping which products and brands the client will compete with and how they are positioned.
+3. **Customer surveys.** Running surveys with product samples to see how people actually react to the products and what they would pay.
+4. **Pricing and go-to-market.** Turning all of this into a pricing strategy and a go-to-market plan, including partnerships with organisations that help the client reach more customers.
+
+## My role
+
+I lead the market analysis and the pricing strategy, and I own the go-to-market plan for the new products. That means I bring the market, competitor and survey data together into decisions the client can act on.
 
 ## How it started
 
-In this module we had to find our own client. My first lead came through my network and agreed to work with us, but the meeting confirmation never came while the deadline got closer. I told my team we could not keep waiting, and we found a backup client through a teammate's connection. Within two weeks we had the first meeting, agreed on the deliverables and signed the contract.
-
-## What is happening now
-
-We have almost finished the market analysis and the go-to-market plan. We're now running surveys with samples for the competitor analysis and the pricing strategy.
+Finding a client was the first real test. My first lead came through my network and agreed to work with us, but the meeting confirmation never came while the deadline got closer. I told my team we could not keep waiting, and we found a backup client through a teammate's connection. Within two weeks we had the first meeting, agreed on the deliverables and signed the contract.
 
 > What I learned: a lead can look promising and still not work out. Have a backup plan ready before you need it.
 {: .key}
 
-The client's name stays confidential.
+## Where it stands
+
+We have almost finished the market analysis and the go-to-market plan, and we are now running the surveys for the competitor analysis and the pricing. The project finishes before Christmas 2026. The client's name stays confidential.
