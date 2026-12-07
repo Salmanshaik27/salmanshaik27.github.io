@@ -18,8 +18,8 @@ role: Student consultant in a team of three, leading the market analysis, pricin
 related:
 - /work/healthcare-value-proposition/
 - /blog/what-i-would-tell-founders/
-stat: 1 client
-stat_label: a real Swiss SME, found and signed by our student team
+stat: "Market entry"
+stat_label: "Strategy for new products in Swiss retail"
 tone: '#1F3B4D'
 takeaways:
 - I'm consulting a real Swiss SME on its strategy for new products' market entry

@@ -32,8 +32,8 @@ sources:
 related:
 - /work/eco-drive/
 - /work/hslu-dining-research/
-stat: Team of 5
-stat_label: led from idea to a working prototype and a paper in IJSAT
+stat: "Published in IJSAT"
+stat_label: "IoT smart bin, built by a team of five I led"
 tone: '#2F3E5C'
 takeaways:
 - I led a team of five from the idea to a working smart bin and a published paper

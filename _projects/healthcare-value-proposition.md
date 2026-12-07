@@ -21,8 +21,8 @@ sources:
 related:
 - /work/sme-consulting/
 - /blog/health-vs-hospitality-sectors/
-stat: Swiss healthcare
-stat_label: interviews with physicians, alongside a healthcare consultant
+stat: "Value proposition"
+stat_label: "Practice-management consulting for Swiss physicians"
 tone: '#1F6F78'
 takeaways:
 - I'm researching the operational challenges of Swiss physicians alongside a healthcare consultant

@@ -23,8 +23,8 @@ sources:
 related:
 - /work/eco-drive/
 - /work/healthcare-value-proposition/
-stat: 5 themes
-stat_label: that shape what students actually eat
+stat: "Consumer behaviour"
+stat_label: "What really drives students' food choices"
 tone: '#3D5A3B'
 takeaways:
 - I interviewed a new international student and worked on the analysis with my team

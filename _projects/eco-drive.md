@@ -36,8 +36,8 @@ related:
 - /work/hslu-dining-research/
 - /work/smart-waste-management/
 - /work/change-management-digital-transformation/
-stat: 5 steps
-stat_label: from phone sensors to greener commuting, published in IJSREM
+stat: "Published in IJSREM"
+stat_label: "Gamified carbon footprint tracking app"
 tone: '#1E5C4A'
 takeaways:
 - A gamified app that tracks the carbon footprint of daily travel

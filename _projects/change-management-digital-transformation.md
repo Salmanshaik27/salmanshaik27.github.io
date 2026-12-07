@@ -31,8 +31,8 @@ related:
 - /work/sap-s4hana-transformation/
 - /blog/hidden-denominator-ai-success-rates/
 - /work/healthcare-value-proposition/
-stat: 4 frameworks
-stat_label: Lewin, McKinsey 7S, Kotter and Schein, applied to a real transformation
+stat: "Change management"
+stat_label: "Diagnosing a stalling SAP S/4HANA transformation"
 tone: '#5A3E2B'
 takeaways:
 - I worked on a consulting project with a Swiss organisation whose digital transformation was stalling

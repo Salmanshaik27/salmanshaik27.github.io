@@ -135,3 +135,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .lf-hero-stat b{color:var(--ink);font-size:clamp(40px,11vw,84px);overflow-wrap:anywhere;line-height:1}
 .lf-hero-stat span{color:var(--ink)}
 @media(max-width:900px){.lf-hero-stat{text-align:left}.lf-hero h1{font-size:clamp(30px,9vw,44px)}}
+
+/* project headlines: words, not gimmick numbers */
+.wcard-stat{font-size:clamp(24px,2.4vw,30px);line-height:1.1;letter-spacing:-.3px}
+.lf-hero-stat b{font-size:clamp(28px,5vw,48px)}
