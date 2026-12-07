@@ -178,6 +178,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .fitstack .pol.p2{transform:rotate(-8deg) translate(-14px,10px);z-index:1}
 .fitstack .pol.p3{opacity:0;z-index:0}
 .taphint{text-align:center;font-family:var(--hand);font-size:20px;color:var(--muted);margin-top:16px}
+.whopic{transform:rotate(-2.5deg);max-width:320px;margin:10px auto 0}
+.whopic img{object-position:50% 20%}
 /* contact */
 .talk{text-align:center;padding-bottom:120px}
 .smile{font-size:64px;line-height:1}
@@ -269,15 +271,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <p class="note">who I am</p>
     <h2>WHY ME</h2>
     <div class="who-grid">
-      <div>
-        <div class="fitstack reveal" id="fitstack" role="button" tabindex="0" aria-label="Open my fit checks">
-          <figure class="pol p0"><img src="assets/home/why-01.jpg" alt="Leather jacket and fur hat"><figcaption>fit check ✔</figcaption></figure>
-          <figure class="pol p1"><img src="assets/home/fits-01-t.jpg" alt="Grey blazer and tie" loading="lazy"><figcaption>suit up</figcaption></figure>
-          <figure class="pol p2"><img src="assets/home/fits-03-t.jpg" alt="Black puffer and fur hat" loading="lazy"><figcaption>black on black</figcaption></figure>
-          <figure class="pol p3"><img src="assets/home/fits-04-t.jpg" alt="Mirror selfie" loading="lazy"><figcaption>mirror check</figcaption></figure>
-        </div>
-        <p class="taphint">tap for more fits →</p>
-      </div>
+      <figure class="pol reveal whopic">
+        <img src="assets/home/why-01.jpg" alt="Salman, mirror selfie in a leather jacket">
+        <figcaption>that's me ✌️</figcaption>
+      </figure>
       <div>
         <p class="lead">I'm Salman, a Master's student in Business Administration at HSLU Lucerne with a Bachelor's in Computer Science &amp; Engineering. I come from tech and I moved into business on purpose, because I wanted to understand what happens after something is built and how it becomes a real business.</p>
         <p class="lead">Since then I have worked on consulting and research projects with real clients. I'm currently consulting an SME on its strategy for new products' market entry, where I lead the market analysis and the pricing strategy. I'm also researching the operational challenges of Swiss physicians alongside a healthcare consultant. Before that I worked on a consulting project with an organisation whose digital transformation was stalling, where I analysed how its people were dealing with the change and identified where it was failing. Alongside my studies I publish my own research right here on this site.</p>
@@ -455,7 +452,7 @@ const groups=[
   items:[['lucerne-01','Kapellbrücke, just before dark'],['lucerne-02','the lion that never sleeps'],['lucerne-03','a castle above the trees'],['lucerne-04','old town through an arch'],['lucerne-05','quiet afternoon streets'],['lucerne-06','machines that moved the world'],['lucerne-07','a timeline taller than me']]},
  {id:'boulder',em:'🧗',name:'Bouldering',note:"Solving problems with my hands for a change.",cover:'boulder-01',
   items:[['boulder-01','one hold at a time'],['boulder-02','colours waiting to be climbed']]},
- {id:'fits',em:'🧥',name:'Fits',note:"Street style or suit and tie, depends on the day.",cover:'fits-02',
+ {id:'fits',em:'🧥',name:'Fashion',note:"I love fashion. I like to represent myself well and stay well groomed, in my own style.",cover:'fits-02',
   items:[['fits-02','fur hat season'],['fits-01','suit up'],['fits-03','black on black'],['fits-04','mirror check'],['fits-05','walking through the Galleria'],['fits-06','Duomo days'],['fits-07','lost in the crowd']]},
  {id:'games',em:'🎲',name:'Board games',note:"Catan and Werewolf. Games where you negotiate, bluff and outsmart your friends to win.",cover:'games-01',
   items:[['games-01','Catan night, nobody trusts anybody']]}
