@@ -4,45 +4,48 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{% if page.title and page.title != "Home" %}{{ page.title }} | {% endif %}{{ c.name }}</title>
   <meta name="description" content="{{ page.summary | default: site.description }}">
   {% seo title=false %}
   {% feed_meta %}
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23111'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='white' font-family='Georgia'>S</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23e2453c'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='white' font-family='Arial Black,Arial' font-weight='900'>S</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter+Tight:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}">
 </head>
-<body class="{{ page.body_class | default: 'page' }}">
-  <nav class="tabbar" aria-label="Quick menu">
-    <a href="{{ '/' | relative_url }}"{% if page.body_class == 'home' %} aria-current="page"{% endif %}>Home</a>
-    <a href="{{ '/work/' | relative_url }}"{% if nav == 'work' %} aria-current="page"{% endif %}>Work</a>
-    <a href="{{ '/who/' | relative_url }}"{% if nav == 'about' %} aria-current="page"{% endif %}>About</a>
-    <a href="{{ '/blog/' | relative_url }}"{% if nav == 'blog' %} aria-current="page"{% endif %}>Blog</a>
-    <a href="{{ '/contact/' | relative_url }}"{% if nav == 'contact' %} aria-current="page"{% endif %}>Contact</a>
-  </nav>
-  <div class="backdrop"{% if c.backdrop != "" %} style="background-image: url('{{ c.backdrop | relative_url }}')"{% endif %}></div>
-  <div class="frame">
-    <header class="top">
-      <a class="logo" href="{{ '/' | relative_url }}">{{ c.name }}<sup>©</sup></a>
-      <nav class="nav" aria-label="Main">
-        <a href="{{ '/' | relative_url }}"{% if page.body_class == 'home' %} aria-current="page"{% endif %}>Home</a>
-        <a href="{{ '/work/' | relative_url }}"{% if nav == 'work' %} aria-current="page"{% endif %}>Works</a>
-        <a href="{{ '/who/' | relative_url }}"{% if nav == 'about' %} aria-current="page"{% endif %}>About</a>
+<body class="{{ page.body_class | default: 'page' }} themed">
+  <header class="tb">
+    <div class="tb-in">
+      <a class="tb-brand" href="{{ '/' | relative_url }}"><b>S</b><span class="tb-name"> SALMAN SHAIK</span></a>
+      <nav class="tb-nav" aria-label="Main">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/#story' | relative_url }}">Story</a>
+        <a href="{{ '/work/' | relative_url }}"{% if nav == 'work' %} aria-current="page"{% endif %}>Work</a>
+        <a href="{{ '/#fun' | relative_url }}">I also do</a>
         <a href="{{ '/blog/' | relative_url }}"{% if nav == 'blog' %} aria-current="page"{% endif %}>Blog</a>
-        <a href="{{ '/data/' | relative_url }}"{% if nav == 'data' %} aria-current="page"{% endif %}>Data</a>
-        <a href="{{ '/contact/' | relative_url }}"{% if nav == 'contact' %} aria-current="page"{% endif %}>Contact</a>
+        <a href="{{ '/#talk' | relative_url }}"{% if nav == 'contact' %} aria-current="page"{% endif %}>Contact</a>
       </nav>
-      <div class="clock" data-tz="{{ c.timezone }}"><b>{{ c.city }}</b><span class="time">&nbsp;</span></div>
-    </header>
+    </div>
+  </header>
+  <div class="frame">
     <main class="main" id="main">
-      {% if page.body_class != 'home' %}<button class="back-btn" type="button" hidden>&larr; Back</button>{% endif %}
       {{ content }}
     </main>
   </div>
-  {% if page.body_class != 'home' %}<button class="to-top" type="button" aria-label="Back to the top" hidden>&uarr;</button>{% endif %}
+  <footer class="tb-foot">
+    <div class="tb-in">
+      <span>© {{ site.time | date: "%Y" }} {{ c.name }} · Lucerne, Switzerland</span>
+      <span><a href="{{ '/' | relative_url }}">Home</a> · <a href="{{ '/work/' | relative_url }}">Work</a> · <a href="{{ '/blog/' | relative_url }}">Blog</a> · <a href="{{ '/data/' | relative_url }}">Data</a> · <a href="{{ c.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </footer>
+  {% if page.body_class != 'home' %}<a class="tb-back" href="{{ '/' | relative_url }}" id="tbBack" aria-label="Go back">← Back</a>{% endif %}
+  {% if c.cv != "" %}<a class="tb-fab" href="{{ '/assets/files/' | append: c.cv | relative_url }}" download aria-label="Download my CV">CV<small>⬇ PDF</small></a>{% endif %}
+  <script>
+  (function(){var b=document.getElementById('tbBack');if(!b)return;b.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).host===location.host&&history.length>1){e.preventDefault();history.back();}}catch(_){}});})();
+  </script>
   <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
   {% if content contains 'chart-embed' and page.url != '/data/' %}<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script><script src="{{ '/assets/js/data-swiss-startups.js' | relative_url }}"></script><script src="{{ '/assets/js/charts-embed.js' | relative_url }}"></script>{% endif %}
   {% if page.scripts %}{% for s in page.scripts %}<script src="{{ s | relative_url }}"></script>{% endfor %}{% endif %}
