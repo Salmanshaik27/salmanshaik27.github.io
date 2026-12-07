@@ -139,3 +139,5 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* project headlines: words, not gimmick numbers */
 .wcard-stat{font-size:clamp(24px,2.4vw,30px);line-height:1.1;letter-spacing:-.3px}
 .lf-hero-stat b{font-size:clamp(28px,5vw,48px)}
+@media(max-width:700px){.wcard-stat{font-size:18px;overflow-wrap:anywhere;hyphens:auto}.wcard-statlab{font-size:12.5px}}
+.wcard-cover{min-width:0;overflow:hidden}
