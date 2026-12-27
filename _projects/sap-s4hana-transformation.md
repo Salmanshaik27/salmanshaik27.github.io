@@ -72,7 +72,7 @@ takeaways:
 
 **Why it matters beyond IT.** S/4HANA changes how finance closes the books, how sales books orders, how plants plan production and how warehouses ship. One wrong entry in one department now shows up in another department the same day.
 
-**What works.** Change management is the strongest lever in the evidence: projects with excellent change management meet their objectives 88% of the time, against 13% with poor change management.
+**What works.** Change management is the strongest lever in the evidence: in Prosci's research, 88% of practitioners with excellent change management met their project's objectives, against 13% of those with poor change management.
 
 **The recommended approach** combines SAP's own method (SAP Activate) with structured change management, in five moves:
 
@@ -165,7 +165,7 @@ The two most-named barriers, too much scope and people planned too late, are dec
 
 ## 6. People: adoption, training and wellbeing
 
-**A system only creates value when people use it the new way, and change management is the strongest lever for that.** Prosci's research with more than 2,600 change practitioners found that projects with excellent change management met or exceeded their objectives 88% of the time, against 13% with poor change management, about seven times more often ([Prosci](https://www.prosci.com/blog/the-correlation-between-change-management-and-project-success)).
+**A system only creates value when people use it the new way, and change management is the strongest lever for that.** Prosci asked more than 2,600 change practitioners about their projects. 88% of those with excellent change management said they met or exceeded their objectives, against 13% of those with poor change management ([Prosci](https://www.prosci.com/blog/the-correlation-between-change-management-and-project-success)).
 
 <figure><img loading="lazy" src="/assets/img/sap-adkar.png" alt="People adopt a new system in five steps: awareness, desire, knowledge, ability, reinforcement"/><figcaption><span>Prosci's ADKAR model applied to S/4HANA.</span><span class="credit">Diagram by Salman Shaik</span></figcaption></figure>
 

@@ -3,12 +3,12 @@ layout: post
 title: "SAP S/4HANA transformations: why people, not software, decide success"
 date: 2026-10-26 10:00:00 +0100
 series: "SAP S/4HANA transformation, part 2 of 3"
-summary: "A new ERP system only creates value when people use it the new way. Projects with excellent change management meet their objectives seven times more often. Here is what that means for training, for leaders and for the people who have to learn the system while running the business."
+summary: "A new ERP system only creates value when people use it the new way. In Prosci's research, 88% of practitioners with excellent change management met their project's objectives, against 13% with poor change management. Here is what that means for training, for leaders and for the people who have to learn the system while running the business."
 tags: ["Research", "Digital transformation", "SAP", "Change management"]
 image: /assets/img/blog-sap-part2.png
 tone: "#1F6F78"
 stat: "88% vs 13%"
-stat_label: "projects meeting objectives with excellent vs poor change management (Prosci)"
+stat_label: "practitioners who met objectives with excellent vs poor change management (Prosci)"
 takeaways:
   - "People adopt a new system in five steps: awareness, desire, knowledge, ability, reinforcement."
   - "Weekly training only works when people feel safe to say they are stuck."
@@ -21,7 +21,7 @@ related:
 
 In [part 1](/blog/why-sap-s4hana-projects-stall/) I showed that most S/4HANA projects miss their plan, and that five of the six biggest barriers are organisational. Two of them are about people directly: staff planned too late (75%) and organisational inertia (37%).[^horv][^asug]
 
-The strongest lever in the evidence is change management. Prosci's research with more than 2,600 practitioners found that projects with excellent change management met or exceeded their objectives 88% of the time, against 13% with poor change management.[^prosci]
+The strongest lever in the evidence is change management. Prosci asked more than 2,600 practitioners about their projects. 88% of those with excellent change management said they met or exceeded their objectives, against 13% of those with poor change management.[^prosci]
 
 ## Five steps to adoption
 
