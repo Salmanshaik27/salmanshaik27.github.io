@@ -106,11 +106,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* who */
 .who-grid{display:grid;gap:28px;margin-top:20px}
 @media(min-width:880px){.who-grid{grid-template-columns:.8fr 1.2fr}}
-.who-grid>.pol{transform:rotate(-2.5deg);max-width:340px;margin:0 auto}
+.who-grid>.pol{transform:rotate(-2.5deg);max-width:390px;margin:0 auto}
 .who-grid .pol img{object-position:50% 20%}
 .why{background:#fff;border:2px solid var(--ink);padding:20px;box-shadow:5px 5px 0 var(--ink);margin-top:18px}
 .why h3{font-weight:900;font-size:22px;margin:0 0 6px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chip{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:2px solid var(--ink);background:#fff}
 
 /* story timeline */
@@ -156,13 +156,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .textonly{font-size:17px;max-width:60ch;margin:12px 0 4px}
 
 .whytext p{font-size:17px;line-height:1.6;margin:0 0 12px}
-.bring{display:grid;gap:16px;margin-top:10px}
-.bring div{border-left:4px solid var(--red);padding:0 0 0 14px}
-.bring h4{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 4px}
+.whytext h3{font-weight:900;font-size:22px;margin:20px 0 6px}
+.bring{display:grid;gap:12px 36px;margin-top:8px}
 .bring p{margin:0;font-size:16px;line-height:1.55}
-.beliefs{gap:22px 36px;margin:22px 0 10px}
-@media(min-width:760px){.beliefs{grid-template-columns:1fr 1fr}}
-.whopic{transform:rotate(-2.5deg);max-width:320px;width:100%;margin:10px auto 0;align-self:start;height:max-content}
+.bring b{font-weight:800}
+@media(min-width:760px){.bring{grid-template-columns:1fr 1fr}}
+.hobbies{padding-top:0}
+.whopic{transform:rotate(-2.5deg);max-width:390px;width:100%;margin:10px auto 0;align-self:start;height:max-content}
 .whopic img{object-position:50% 20%}
 @media(min-width:880px){.whopic{position:sticky;top:90px}}
 .hl{background:linear-gradient(transparent 55%,#ffe27a 55%);font-weight:600}
@@ -268,7 +268,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       <a href="#who">About<span class="nav-w"> me</span></a>
       <a href="/experience/">Experience</a>
       <a href="/work/">Work</a>
-      <a class="nav-s" href="#beyond">Beyond my CV</a>
       <a href="/blog/">Blog</a>
       <a class="nav-s" href="#talk">Contact</a>
       <a class="nav-li" href="https://www.linkedin.com/in/salmanshaik27" target="_blank" rel="me noopener">LinkedIn</a>
@@ -345,53 +344,44 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
         <img src="assets/home/why-02.jpg" alt="Salman Shaik with a camera in front of the Matterhorn in Zermatt">
         <figcaption>In Zermatt, with my camera</figcaption>
       </figure>
-      <div>
-        <div class="whytext">
-          <p>I'm from India, and I did my Bachelor's in Computer Science and Engineering. During those four years I led several innovation projects, and two of them were published in international journals.</p>
-          <p>But the more I built, the more curious I got about what happens after the invention. Who is the customer? How do you turn an idea into something people actually use, and into a real business? So I decided to study business, and in 2026 I moved to Switzerland to do my Master's at HSLU in Lucerne.</p>
-          <p>Since then I've worked as a student consultant on real projects. I worked with a Swiss organisation on its digital transformation, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. Next to that, I do my own research and publish it here.</p>
-        </div>
-        <div class="why reveal">
-          <h3>What I bring</h3>
-          <div class="bring">
-            <div><h4>Consulting experience with real clients</h4><p>I've diagnosed why an SAP S/4HANA transformation was stalling, led the market analysis and pricing strategy for an SME's new products, and presented recommendations to senior stakeholders.</p></div>
-            <div><h4>Technology and business in one person</h4><p>With my computer science background and my business studies, I understand how a tool works and what it means for the people using it.</p></div>
-            <div><h4>Research and data analysis</h4><p>I plan and conduct stakeholder interviews, build business cases in Excel and analyse data in Power BI, and I turn the results into clear recommendations.</p></div>
-            <div><h4>Project coordination</h4><p>I set up the project plan, keep timelines and open tasks on track, and make sure everyone is on the same page. That's what I naturally end up doing in every team I'm part of.</p></div>
-          </div>
-        </div>
-        <div class="chips">
-          <span class="chip">Consulting</span>
-          <span class="chip">Digital &amp; AI transformation</span>
-          <span class="chip">Change management</span>
-          <span class="chip">SAP S/4HANA transformation</span>
-          <span class="chip">Stakeholder management</span>
-          <span class="chip">Project management</span>
-          <span class="chip">Business process analysis</span>
-          <span class="chip">Market &amp; competitor analysis</span>
-          <span class="chip">Pricing &amp; business case</span>
-          <span class="chip">Qualitative research</span>
-          <span class="chip">Data analysis &amp; Power BI</span>
-          <span class="chip">AI tools</span>
-        </div>
+      <div class="whytext">
+        <p>I finished my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India. During those four years I led several innovation projects, and <span class="hl">two of them were published in international journals</span>.</p>
+        <p>But the more I built, the more curious I got about what happens after the invention. Who is the customer? How do you turn an idea into something people actually use, and into a real business? That's why I decided to study business, and in 2026 I moved to Switzerland for my Master's in Business Administration at HSLU in Lucerne.</p>
+        <p>Since then I've worked as a student consultant with real clients. I worked with a Swiss organisation whose SAP S/4HANA transformation was stalling, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. In these projects I learned that <span class="hl">change rarely fails because of the system</span>. It fails when people aren't ready for it, and helping them get there is the work I want to do.</p>
+        <h3>Beyond my CV</h3>
+        <p>A CV tells you what I've done, but it doesn't show who I am. I'm always optimistic, and when something doesn't work out, I learn from it and keep going. I also chase self-improvement, because no matter how good you are, there's always room to grow. That's why I ask for feedback and take it seriously.</p>
+        <p>I'm used to change too. I went from technology to business and moved to a different country to build my life from scratch, so I learned to adapt quickly. I learn best by doing, and I like bringing people together, which is why I started a Media Club for photographers at ESN Lucerne.</p>
       </div>
+    </div>
+    <div class="why reveal">
+      <h3>What I bring</h3>
+      <div class="bring">
+        <p><b>Consulting experience:</b> I've diagnosed why an SAP S/4HANA transformation was stalling, led the market analysis and pricing strategy for an SME's new products, and presented recommendations to senior stakeholders.</p>
+        <p><b>Technology and business:</b> With my computer science background and my business studies, I understand how a tool works and what it means for the people using it.</p>
+        <p><b>Research and data analysis:</b> I plan and conduct stakeholder interviews, build business cases in Excel and analyse data in Power BI, and I turn the results into clear recommendations.</p>
+        <p><b>Project coordination:</b> I set up the project plan, keep timelines and open tasks on track, and make sure everyone is on the same page.</p>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip">Consulting</span>
+      <span class="chip">Digital &amp; AI transformation</span>
+      <span class="chip">Change management</span>
+      <span class="chip">SAP S/4HANA transformation</span>
+      <span class="chip">Stakeholder management</span>
+      <span class="chip">Project management</span>
+      <span class="chip">Business process analysis</span>
+      <span class="chip">Market &amp; competitor analysis</span>
+      <span class="chip">Pricing &amp; business case</span>
+      <span class="chip">Qualitative research</span>
+      <span class="chip">Data analysis &amp; Power BI</span>
+      <span class="chip">AI tools</span>
     </div>
   </div>
 </section>
 
-<!-- 5. BEYOND MY CV -->
-<section id="beyond">
+<!-- 5. HOBBIES, directly after Why me -->
+<section id="beyond" class="hobbies" aria-label="What I do outside my studies">
   <div class="wrap">
-    <p class="note">When I'm not working</p>
-    <h2>Who I am beyond my CV</h2>
-    <p class="lead">A CV tells you what I've done, but it doesn't show who I am. So here is what I believe in and how I work.</p>
-    <div class="bring beliefs">
-      <div><h4>I'm always optimistic</h4><p>I've tried things that didn't work out, and I learned that planning without executing doesn't get you anywhere. But failing never stopped me.</p></div>
-      <div><h4>I always chase self-improvement</h4><p>No matter how good you are, there's always room to grow. That's why I ask for feedback and take it seriously, because it shows me what I can't see myself.</p></div>
-      <div><h4>I'm used to change</h4><p>I went from computer science to business and moved to a different country to build my life from scratch. Starting almost from zero taught me to adapt quickly.</p></div>
-      <div><h4>I learn best by doing</h4><p>I'm naturally curious, and I'd rather jump into a real project than only read about it.</p></div>
-      <div><h4>I like bringing people together</h4><p>I started a Media Club at ESN Lucerne for photographers, and I love meeting new people and hearing how they see things.</p></div>
-    </div>
     <div class="funwrap">
       <div class="orbit" id="orbit" aria-label="Things I also do">
         <div class="hub" id="hub"><b>I also do</b><span id="hubname">Tap a circle</span></div>

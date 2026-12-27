@@ -16,7 +16,7 @@ You normally only edit `_data/content.yml`, `_projects` and `_posts`. The pages 
 
 Open `_data/content.yml`, click the pencil icon, change the text between the quotes, and commit.
 - `quote`, `quote_cta`: the quote on the home page
-- `facts`, `story`, `languages`, `how_i_work`, `community`, `outside`: the Who I am page
+- `facts`, `story`, `languages`, `beyond`, `community`, `outside`: the Who I am page
 - `study_projects`: your study projects on the Experience page
 - `bring`: What I bring, a title and a text for each point, `motive`, `why`, `looking`: what you are looking for
 - `upcoming`: upcoming projects, shown in the carousel, the right wheel and the Work page. Delete one when it is published.

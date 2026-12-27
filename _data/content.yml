@@ -55,10 +55,9 @@ facts:
     value: "Bachelor of Technology in Computer Science and Engineering, major in IoT"
 
 story:
-  - "I grew up in a small town called **Sattenapalli** in Andhra Pradesh, India, and moved to **Bengaluru**, Karnataka, where I completed my **Bachelor of Technology in Computer Science and Engineering** from 2021 to 2025."
-  - "Along the way I realised that technology is only the building part. **Selling it, running it and deploying it in the market needs business acumen.** Combining technical and business skills is the best decision I have ever made."
-  - "In **February 2026** I moved to Lucerne, Switzerland. I am now in the **second semester of my Master of Science in Business Administration**, majoring in **Business Innovation and Entrepreneurship**, at the Lucerne University of Applied Sciences and Arts (HSLU)."
-  - "After several technical projects I worked on **three consulting projects with real clients**: an SAP S/4HANA transformation, the market entry of an SME's new products and the operational challenges of Swiss doctors' practices. I finished the last two in December 2026. That experience made my direction clear: **I want to work in consulting**, with a focus on **digital and AI transformation and change management**."
+  - "I finished my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India. During those four years I led several innovation projects, and two of them were published in international journals."
+  - "But the more I built, the more curious I got about what happens after the invention. Who is the customer? How do you turn an idea into something people actually use, and into a real business? That's why I decided to study business, and in 2026 I moved to Switzerland for my Master's in Business Administration at HSLU in Lucerne."
+  - "Since then I've worked as a student consultant with real clients. I worked with a Swiss organisation whose SAP S/4HANA transformation was stalling, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. In these projects I learned that change rarely fails because of the system. It fails when people aren't ready for it, and helping them get there is the work I want to do."
 
 languages:
   - name: "Telugu"
@@ -70,17 +69,9 @@ languages:
   - name: "German"
     level: "A2, working towards B1"
 
-how_i_work:
-  - title: "I'm always optimistic"
-    text: "I've tried things that didn't work out, and I learned that planning without executing doesn't get you anywhere. But failing never stopped me."
-  - title: "I always chase self-improvement"
-    text: "No matter how good you are, there's always room to grow. That's why I ask for feedback and take it seriously, because it shows me what I can't see myself."
-  - title: "I'm used to change"
-    text: "I went from computer science to business and moved to a different country to build my life from scratch. Starting almost from zero taught me to adapt quickly."
-  - title: "I learn best by doing"
-    text: "I'm naturally curious, and I'd rather jump into a real project than only read about it."
-  - title: "I like bringing people together"
-    text: "I started a Media Club at ESN Lucerne for photographers, and I love meeting new people and hearing how they see things."
+beyond:
+  - "A CV tells you what I've done, but it doesn't show who I am. I'm always optimistic, and when something doesn't work out, I learn from it and keep going. I also chase self-improvement, because no matter how good you are, there's always room to grow. That's why I ask for feedback and take it seriously."
+  - "I'm used to change too. I went from technology to business and moved to a different country to build my life from scratch, so I learned to adapt quickly. I learn best by doing, and I like bringing people together, which is why I started a Media Club for photographers at ESN Lucerne."
 
 community: "I am a member of the **Erasmus Student Network (ESN) Lucerne**. I started the Media Club to bring photographers together, and we're working towards workshops and events next semester. Working with ESN is one of my best experiences: we help exchange, full-time and local students make their life in Lucerne easier, by organising **trips, events and gatherings** where they make friends."
 
@@ -161,14 +152,14 @@ study_projects:
 # ---------------------------------------------------------------------
 # "What I bring": a short title and a text for each point.
 bring:
-  - title: "Consulting experience with real clients"
+  - title: "Consulting experience"
     text: "I've diagnosed why an SAP S/4HANA transformation was stalling, led the market analysis and pricing strategy for an SME's new products, and presented recommendations to senior stakeholders."
-  - title: "Technology and business in one person"
+  - title: "Technology and business"
     text: "With my computer science background and my business studies, I understand how a tool works and what it means for the people using it."
   - title: "Research and data analysis"
     text: "I plan and conduct stakeholder interviews, build business cases in Excel and analyse data in Power BI, and I turn the results into clear recommendations."
   - title: "Project coordination"
-    text: "I set up the project plan, keep timelines and open tasks on track, and make sure everyone is on the same page. That's what I naturally end up doing in every team I'm part of."
+    text: "I set up the project plan, keep timelines and open tasks on track, and make sure everyone is on the same page."
 
 motive: "Many firms advise on strategy, and many implement technology. Far fewer take responsibility for **making the two work together**, and that gap is where most transformations succeed or fail."
 

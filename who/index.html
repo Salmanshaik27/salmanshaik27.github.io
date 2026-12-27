@@ -27,16 +27,16 @@ nav: about
     </div>
   </div>
 
-  <h2>My story</h2>
+  <h2>Why me</h2>
   <div class="story">{% for p in c.story %}{{ p | markdownify }}{% endfor %}</div>
+
+  <h2>Beyond my CV</h2>
+  <div class="story">{% for p in c.beyond %}{{ p | markdownify }}{% endfor %}</div>
 
   <h2>Languages</h2>
   <ul class="langs">
     {% for l in c.languages %}<li><b>{{ l.name }}</b><span>{{ l.level }}</span></li>{% endfor %}
   </ul>
-
-  <h2>What I believe in and how I work</h2>
-  <div class="points">{% for b in c.how_i_work %}<section><h3>{{ b.title }}</h3>{{ b.text | markdownify }}</section>{% endfor %}</div>
 
   <h2>Community</h2>
   <div class="story">{{ c.community | markdownify }}</div>
