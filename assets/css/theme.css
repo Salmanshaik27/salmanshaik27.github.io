@@ -142,3 +142,20 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media(max-width:700px){.wcard-stat{font-size:18px;overflow-wrap:anywhere;hyphens:auto}.wcard-statlab{font-size:12.5px}}
 .wcard-cover{min-width:0;overflow:hidden}
 @media(max-width:700px){.wcard-stat{font-size:15px;overflow-wrap:normal;word-break:normal;hyphens:none}}
+
+/* captions: credit on its own line */
+.lf-body figcaption .credit{display:block}
+
+/* LinkedIn in the menu and buttons */
+.tb-nav .nav-li,.btn.li{background:#0a66c2;color:#fff}
+.tb-nav .nav-li:hover,.btn.li:hover{background:#004182;color:#fff}
+@media(max-width:599px){.tb-nav .nav-s,.tb-nav .nav-w{display:none}.tb-nav{gap:4px}.tb-nav a{padding:5px 7px;font-size:12px}.tb-in{gap:8px}}
+
+/* closing contact box on projects and posts */
+.hire-cta{border:2px solid var(--ink);background:var(--yellow);box-shadow:5px 5px 0 var(--ink);padding:18px 20px;margin:40px 0 28px}
+.hire-cta p{margin:0 0 12px;max-width:62ch}
+.hire-cta .hire-t{font-family:var(--serif);font-weight:900;font-size:22px;line-height:1.2;margin-bottom:6px}
+.hire-b{display:flex;flex-wrap:wrap;gap:10px}
+
+/* smaller floating buttons on phones, so they cover less text */
+@media(max-width:599px){.tb-fab{width:62px;height:62px;font-size:15px;border-width:2px}.tb-fab small{font-size:9px;margin-top:2px}.tb-back{display:none}}

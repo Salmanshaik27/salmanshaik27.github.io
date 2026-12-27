@@ -25,13 +25,13 @@ So how is it going? I collected the numbers from SAP, its two big user groups an
 
 ## The market is moving slowly
 
-<figure><img loading="lazy" src="/assets/img/sap-adoption.png" alt="Share of ECC customers with an S/4HANA licence: 34% in Q2 2023, 37% in Q2 2024, 39% in Q4 2024"/><figcaption><span>Share of ECC customers that have bought or subscribed to S/4HANA.</span><span class="credit">Built by Salman Shaik in Power BI · Data: Gartner via The Register</span></figcaption></figure>
+<figure><img loading="lazy" src="/assets/img/sap-adoption.png" alt="Share of ECC customers with an S/4HANA licence: 34% in Q2 2023, 37% in Q2 2024, 39% in Q4 2024"/><figcaption><span>Share of ECC customers that have bought or subscribed to S/4HANA.</span><span class="credit">Analysis by Salman Shaik · Data: Gartner via The Register</span></figcaption></figure>
 
 The licensed share rose from 34% to 39% in eighteen months.[^g] Among German-speaking companies still investing in ECC, only 37% plan to finish by 2027.[^dsag] And a licence is only a contract, so the share of companies actually live is lower still.
 
 ## Most completed projects miss the plan
 
-<figure><img loading="lazy" src="/assets/img/sap-outcomes.png" alt="Out of 100 completed transformations: 65 over budget, 65 with serious quality gaps, 8 on schedule"/><figcaption><span>Out of every 100 completed transformations. Each bar is a separate question.</span><span class="credit">Built by Salman Shaik in Power BI · Data: Horváth 2025</span></figcaption></figure>
+<figure><img loading="lazy" src="/assets/img/sap-outcomes.png" alt="Out of 100 completed transformations: 65 over budget, 65 with serious quality gaps, 8 on schedule"/><figcaption><span>Out of every 100 completed transformations. Each bar is a separate question.</span><span class="credit">Analysis by Salman Shaik · Data: Horváth 2025</span></figcaption></figure>
 
 In a Horváth survey of 200 companies, 65% went over budget, 65% report serious quality gaps, and only 8% of completed projects finished on schedule. On average they ran 30% longer than planned.[^horv]
 

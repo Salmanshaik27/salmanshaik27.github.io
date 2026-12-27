@@ -13,10 +13,11 @@ nav: blog
       {% include lf-top.html %}
       <div class="prose">{{ content }}</div>
       {% include lf-end.html %}
+      {% unless page.own_cta %}{% include hire-cta.html %}{% endunless %}
       {% include author.html %}
       <aside class="post-cta">
         <p>What do you think? I would like to hear your view.</p>
-        <a class="btn dark" href="{{ c.linkedin }}" target="_blank">Discuss this with me on LinkedIn</a>
+        <a class="btn dark" href="{{ c.linkedin }}" target="_blank" rel="noopener">Discuss this with me on LinkedIn</a>
         <span class="li-url">linkedin.com/in/{{ c.handle }}</span>
       </aside>
       <nav class="post-nav" aria-label="More posts">

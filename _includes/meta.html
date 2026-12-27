@@ -1,0 +1,26 @@
+{%- comment -%} Search and share tags for every page. Text comes from the page's seo_title, title, description and summary. {%- endcomment -%}
+{%- assign c = site.data.content -%}
+{%- assign t = page.seo_title | default: page.title | default: c.name -%}
+{%- assign d = page.description | default: page.summary | default: site.description | strip_html | strip_newlines -%}
+{%- assign img = page.image | default: page.cover | default: '/assets/img/share.png' | absolute_url -%}
+{%- assign u = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign isarticle = false -%}{%- if page.date -%}{%- assign isarticle = true -%}{%- endif -%}
+<title>{{ t | escape }} | {{ c.name }}</title>
+  <meta name="description" content="{{ d | escape }}">
+  <meta name="author" content="{{ c.name }}">
+  <link rel="canonical" href="{{ u }}">
+  <meta property="og:site_name" content="{{ c.name }}">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="{% if isarticle %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ t | escape }}">
+  <meta property="og:description" content="{{ d | escape }}">
+  <meta property="og:url" content="{{ u }}">
+  <meta property="og:image" content="{{ img }}">
+  {% if isarticle %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% endif %}<meta name="twitter:card" content="summary_large_image">
+  {% if isarticle %}{% if nav == 'work' %}{% assign secn = 'Work' %}{% assign secu = '/work/' %}{% else %}{% assign secn = 'Blog' %}{% assign secu = '/blog/' %}{% endif %}<script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"{% if nav == 'work' %}Article{% else %}BlogPosting{% endif %}","headline":{{ page.title | jsonify }},"description":{{ d | jsonify }},"image":{{ img | jsonify }},"url":{{ u | jsonify }},"mainEntityOfPage":{{ u | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"inLanguage":"en","author":{"@type":"Person","@id":"{{ site.url }}/#person","name":{{ c.name | jsonify }},"url":"{{ site.url }}/","sameAs":[{{ c.linkedin | jsonify }},{{ c.github | jsonify }}]}{% if page.tags.size > 0 %},"keywords":{{ page.tags | join: ', ' | jsonify }}{% endif %}},
+    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"{{ secn }}","item":"{{ site.url }}{{ secu }}"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }}}]}
+  ]}
+  </script>{% endif %}

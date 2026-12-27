@@ -10,7 +10,7 @@
 name: "Salman Shaik"
 role: "MSc Business Administration, HSLU"
 location: "Lucerne, Switzerland"
-status: "Open to consulting and strategy roles in Switzerland, part-time or internship"
+status: "Open to internships and working student roles in consulting, strategy and digital transformation in Switzerland"
 
 # Contact. Leave a line empty ("") to hide it.
 email: "salluhshyc@gmail.com"
@@ -58,7 +58,7 @@ story:
   - "I grew up in a small town called **Sattenapalli** in Andhra Pradesh, India, and moved to **Bengaluru**, Karnataka, where I completed my **Bachelor of Technology in Computer Science and Engineering** from 2021 to 2025."
   - "Along the way I realised that technology is only the building part. **Selling it, running it and deploying it in the market needs business acumen.** Combining technical and business skills is the best decision I have ever made."
   - "In **February 2026** I moved to Lucerne, Switzerland. I am now in the **second semester of my Master of Science in Business Administration**, majoring in **Business Innovation and Entrepreneurship**, at the Lucerne University of Applied Sciences and Arts (HSLU)."
-  - "After several technical projects and consulting research projects, I finished a **consulting project with a real SME client** in December 2026 and I am now working on a **healthcare research consulting project**. That experience made my direction clear: **I want to work in consulting.**"
+  - "After several technical projects I worked on **three consulting projects with real clients**: an SAP S/4HANA transformation, the market entry of an SME's new products and the operational challenges of Swiss doctors' practices. I finished the last two in December 2026. That experience made my direction clear: **I want to work in consulting**, with a focus on **digital and AI transformation and change management**."
 
 languages:
   - name: "Telugu"
@@ -78,7 +78,7 @@ traits:
   - title: "Social"
     text: "I love meeting new people, having meaningful conversations, and sharing opinions on a broad range of topics."
 
-community: "I am an active member of **ESN Luzern** and **in charge of its media club**, which I recently initiated to promote and market ESN Luzern. Working with ESN is one of my best experiences: we help exchange, full-time and local students make their life in Lucerne easier, by organising **trips, events and gatherings** where they make friends."
+community: "I am an active member of **ESN Luzern** and **founder of its Media Club**, which brings the student photography community together. Working with ESN is one of my best experiences: we help exchange, full-time and local students make their life in Lucerne easier, by organising **trips, events and gatherings** where they make friends."
 
 outside: "Outside work I do **photography and cinematography**, and I plan to shoot a short film with my friends soon. You can see my work on Instagram."
 
@@ -103,51 +103,51 @@ education:
 #  status: "Ongoing" or "Completed". Leave link empty ("") if none.
 # ---------------------------------------------------------------------
 study_projects:
-  - title: "SME consulting project with a real client"
-    when: "MSc, 2nd semester, 2026"
+  - title: "SME Consulting: Market Entry Strategy for New Products"
+    when: "Student Consultant, HSLU Lucerne, 09/2026 to 12/2026"
     status: "Completed"
     context: "A Swiss SME (name confidential) bringing new products into Swiss retail."
-    did: "Led the market, competitor and pricing analysis, built the business case and profitability model, and ran a 40-response customer survey with product sample tests. We delivered the final strategy report to the client."
+    did: "Led the market analysis and pricing strategy and translated customer and market requirements into a prioritised target segment strategy. Built the business case and profitability model in Excel from market, competitor and customer survey data, giving the client a clear basis for its pricing decisions. Managed timelines, deliverables and open actions with the client and the team."
     learned: "How to run a real client relationship, from first contact to the final report."
     link: "/work/sme-consulting/"
     result: ""
-  - title: "Healthcare value proposition for physicians in Switzerland"
-    when: "MSc, Applied Research Project, 2026"
-    status: "Ongoing"
+  - title: "Healthcare Consulting: Operational Challenges of Swiss Physicians"
+    when: "Student Research Consultant, HSLU Lucerne, 09/2026 to 12/2026"
+    status: "Completed"
     context: "A research consulting project on the value proposition of practice-management consulting for physicians in Switzerland."
-    did: "Interviewing physicians and healthcare specialists to find out what doctors' practices really need from practice-management consulting."
-    learned: "In progress: interviewing senior experts and turning their needs into a clear value proposition."
+    did: "Helped shape a B2B practice management consulting offer by interviewing healthcare professionals, from doctors to physiotherapists, alongside a healthcare consultant. Analysed billing, documentation, scheduling and other operational challenges through thematic analysis of interview and survey data. Presented findings to faculty and the client."
+    learned: "How to interview senior professionals and turn their needs into a clear service concept."
     link: "/work/healthcare-value-proposition/"
     result: ""
-  - title: "Digital transformation consulting project"
-    when: "MSc, 1st semester"
+  - title: "Change Management Consulting: SAP S/4HANA (ERP) Transformation"
+    when: "Student Consultant, HSLU Lucerne, 02/2026 to 05/2026"
     status: "Completed"
-    context: "A Swiss public institution (name confidential) going through a digital transformation."
-    did: "Interviewed stakeholders, coded the interviews, found out what was happening and where the transformation was stalling, and recommended how to improve it."
+    context: "A Swiss organisation (name confidential) whose SAP S/4HANA transformation was stalling."
+    did: "Diagnosed the root causes of the stalling transformation by assessing how finance, IT and transformation teams were adopting the new system and processes. Mapped organisational barriers, process gaps and data issues, and defined clear process ownership, responsibilities and next steps. Developed and presented a change management and strategic operations roadmap to senior stakeholders."
     learned: "How to run stakeholder interviews, turn qualitative data into clear findings, and give recommendations a client can act on."
-    result: "Grade 5.25 / 6"
+    result: ""
     link: "/work/change-management-digital-transformation/"
-  - title: "HSLU dining research"
-    when: "MSc, 1st semester"
+  - title: "Applied Research: Sustainable Food Choices at Swiss Universities"
+    when: "HSLU Lucerne, 02/2026 to 05/2026"
     status: "Completed"
     context: "Qualitative research on the dining practices of newly arrived international students at HSLU."
-    did: "Interviewed new international students in a team of five, coded the interviews, and turned the patterns into insights."
+    did: "Identified the drivers of students' food choices in a team of five through qualitative interviews and thematic analysis. Showed that everyday factors such as price, convenience and language barriers outweigh personal values."
     learned: "How to design an interview guide, code qualitative data, and turn quotes into evidence."
-    result: "Grade 5.5 / 6"
+    result: ""
     link: "/work/hslu-dining-research/"
   - title: "Smart Waste Management System"
-    when: "B.Tech capstone project"
+    when: "Team Lead, B.Tech capstone project, 2025"
     status: "Completed"
     context: "A smart system to make waste collection more efficient."
-    did: "Led a team of five from the idea to a working system and a research paper. Details and the publication follow soon."
+    did: "Led a team of five and the design of a smart bin that sorts waste into biodegradable, non-biodegradable and recyclable sections and alerts when full."
     learned: "How to lead a team, split the work, and take a project from prototype to publication."
     result: "Published in IJSAT"
     link: "/work/smart-waste-management/"
   - title: "Eco Drive"
-    when: "B.Tech capstone project"
+    when: "Team Lead, B.Tech capstone project, 2025"
     status: "Completed"
     context: "A gamified mobile app that helps people track and reduce the carbon footprint of their daily travel."
-    did: "Designed a cross-platform mobile app (React Native, Firebase) that detects how people travel using GPS and motion sensors, calculates the emissions of each trip, and rewards greener choices with points, badges, leaderboards and community challenges."
+    did: "Developed the concept for a mobility app that detects how a trip was made, calculates its carbon footprint and rewards greener choices."
     learned: "How to turn a behaviour problem into product features, why gamification and community drive change more than information alone, and how to write research for publication."
     result: "Published in IJSREM"
     link: "/work/eco-drive/"
@@ -160,7 +160,7 @@ bring:
   - title: "Strategy and technology in one profile"
     text: "A Bachelor's in Computer Science and Engineering, followed by a **deliberate move into business**. I understand both what a business should change and what it takes to build the tools that make the change stick."
   - title: "Hands-on consulting work"
-    text: "In my current projects I **interview stakeholders, assess data quality, map workflows and isolate operational bottlenecks**, and document the results so decision-makers can act on them."
+    text: "In my consulting projects I **interviewed stakeholders, mapped organisational barriers and process gaps** and presented the results to clients so they could act on them."
   - title: "Data and structure"
     text: "**Power BI dashboards** from official data, structured problem solving, clear work packages and visible milestones. I am also **working towards my Professional Scrum Master (PSM I)**."
   - title: "Careful use of AI"
@@ -170,36 +170,38 @@ bring:
 
 motive: "Many firms advise on strategy, and many implement technology. Far fewer take responsibility for **making the two work together**, and that gap is where most transformations succeed or fail."
 
-why: "In a change management project with a Swiss public institution, new digital tools had been introduced without mapping how people actually worked, so staff kept manual fallback steps running alongside the new system. Since then I look at every transformation with one question: **does this change actually remove work, or does it just move it somewhere less visible?** I want to deep dive into a company's issues, find the solution and **guide the company through it**, predicting the next issues and tackling them in order of priority, not just hand over slides."
+why: "I worked on a consulting project with a Swiss organisation where the new tools were in place, but people kept doing some of their old manual steps next to them. Since then I look at every transformation with one question: **does this change actually remove work, or does it just move it somewhere less visible?** That is why I want to work in consulting. I want to understand the real problem, find the solution and **guide the company and its people through it**, not just hand over slides."
 
 looking:
   - title: "The role"
-    text: "Consulting and strategy roles in Switzerland, **part-time or as an internship**."
+    text: "An **internship or working student position** in consulting, strategy, digital transformation or change management in Switzerland."
   - title: "When"
-    text: "**I am available right away**, alongside my studies, ready to work part-time."
+    text: "**I am available right away**, alongside my studies."
 
 
 # ---------------------------------------------------------------------
 #  SKILLS, ROLES AND CERTIFICATIONS (Experience page)
 # ---------------------------------------------------------------------
 skills:
-- group: Analysis
-  items: Power BI dashboards, Excel, data cleaning and quality checks, market research
+- group: Transformation and change
+  items: Digital and AI transformation, organisational change management, user adoption, ERP transformation (SAP S/4HANA)
 - group: Consulting
-  items: Issue trees, hypothesis-driven analysis, PESTEL, Five Forces, scenario planning
-- group: Technology
-  items: Computer science degree, IoT systems, two published papers
-- group: Ways of working
-  items: Agile delivery (PSM I in progress), stakeholder interviews, workshops, structured documentation
+  items: Stakeholder management, client presentations, workshop preparation and facilitation, project planning and coordination, agile delivery (PSM I in progress)
+- group: Strategy and business processes
+  items: Market and competitor analysis, market entry and pricing strategy, business case and profitability calculation, business process analysis
+- group: Analysis and reporting
+  items: Data analysis and visualisation, KPI reporting, Power BI dashboards, Excel, qualitative research and thematic analysis
+- group: Digital tools
+  items: Microsoft 365, PowerPoint, Excel, SharePoint, Power BI, AI tools, no-code tools
 - group: Languages
-  items: Telugu and Hindi (mother tongues), English (C2), German (A2, working towards B1)
+  items: English (C2), German (A2, B1 in progress), Hindi and Telugu (native)
 experience:
 - title: "Independent researcher and author, salmanshaik.ch"
   where: "Lucerne, 2026 to today"
   text: "One 45-page individual study on why half of new Swiss companies close within five years, published with 12 sub-studies. Official data collected and cleaned, analysed in Power BI, documented with cited sources and interactive charts. New research added regularly."
-- title: "Media club lead, ESN Luzern"
-  where: "ESN Luzern, 2026"
-  text: "Initiated and lead the new media club to promote and market ESN Luzern."
+- title: "Team Member, Founder of the Media Club"
+  where: "Erasmus Student Network (ESN) Lucerne, 09/2026 to today"
+  text: "Volunteer with the international student organisation in Lucerne, hosting events and workshops for exchange students. Founded the Media Club to bring the student photography community together, now planning its first photography workshops."
 
 certifications:
 - name: McKinsey.org Forward Program

@@ -1,5 +1,6 @@
 ---
 layout: project
+description: "Qualitative research at HSLU Lucerne on what decides the sustainable food choices of international students: price, convenience and language."
 title: How HSLU dining shapes sustainable food choices
 date: '2026-05-31'
 kind: MSc qualitative research
@@ -31,30 +32,39 @@ takeaways:
 - Students care about sustainability, but price, convenience and language decide their choices
 - German-only menus were the biggest barrier we found
 ---
-## The project
+## The situation
 
-This was a qualitative research project in my Master's at HSLU. Our team of five asked a simple question: **does the university cafeteria change how new international students eat?**
+This was a qualitative research project in my Master's at HSLU. University cafeterias feed thousands of people every day, so if a cafeteria makes the sustainable choice the easy one, it can change habits at scale.
 
-Food is one of the biggest sources of greenhouse gas emissions, and university cafeterias feed thousands of people every day. If a cafeteria makes the sustainable choice the easy one, it can change habits at scale. International students are an interesting group, because they arrive with their own food habits and have to adapt to a new country, a new language and new prices all at once.
+International students are an interesting group here. They arrive with their own food habits and have to adapt to a new country, a new language and new prices all at once.
 
-## Our approach
+## How we looked into it
 
-1. **Framing the question.** We connected three topics that are usually studied separately: sustainable food choices, campus food environments and how international students adapt their diets.
-2. **Choosing the method.** We used one-to-one, in-depth interviews instead of group discussions, so students would describe what they actually do, not what sounds good in front of others.
-3. **Interviews.** Each of us ran one 45 to 60 minute interview with a new international student at HSLU.
-4. **Analysis.** We coded the interviews, grouped what students told us into themes and looked at how each theme pushes on what ends up on the tray.
+1. **We chose one-to-one interviews** and not group discussions, so students would describe what they actually do and not what sounds good in front of others.
+2. **Each of us ran one interview** of 45 to 60 minutes with a new international student at HSLU, five in total.
+3. **We coded the interviews** and grouped what students told us into themes.
 
 ## What we found
 
-- **Values are strong.** Students arrive with their own beliefs about sustainable food. The cafeteria supports those beliefs, but it does not create new ones.
-- **Daily life decides.** Price, convenience and the effort of choosing decide what students actually eat. People can care about sustainability and still pick the quick, cheap option.
-- **The cafeteria helps.** Vegetarian options, variety and reusable materials make the sustainable choice possible.
-- **Language is the biggest barrier.** With menus mostly in German, many students guessed or translated with their phones.
+| Theme | What students told us |
+| --- | --- |
+| Values | Students arrive with their own beliefs about sustainable food. The cafeteria supports them but does not create new ones. |
+| Daily life | Price, convenience and the effort of choosing decide what they actually eat. |
+| The cafeteria | Vegetarian options, variety and reusable materials make the sustainable choice possible. |
+| Language | This was the biggest barrier. Menus were mostly in German, so many students guessed or translated with their phones. |
 
-## My role
+> Behaviour changes only when the new option is also the easier one.
+{: .key}
 
-I ran one of the five interviews, transcribed it and worked with the team on the coding and the themes.
+## What I did
 
-## What I took from it
+- Ran and transcribed one of the five in-depth interviews.
+- Worked with the team on the coding and the thematic analysis that identified what drives students' food choices.
 
-People's values and people's choices are not the same thing. It is the same gap I see in transformations: people can agree with a change and still not change how they work, if the new way is harder than the old one.
+## What I learned
+
+People's values and people's choices are not the same thing. I see the same gap in [transformations](/work/change-management-digital-transformation/). People can agree with a change and still not change how they work, if the new way is harder than the old one.
+
+## Limits
+
+We spoke to five students at one university, so the results explain how they experience it and not how common it is.

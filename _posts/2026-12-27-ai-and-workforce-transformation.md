@@ -3,9 +3,12 @@ layout: post
 title: "AI and workforce transformation: my advice to leadership teams"
 date: 2026-12-27 01:00:00 +0100
 series: "Case study"
+kind: "Case study"
 summary: "A company can buy a good AI tool and still get nothing from it if people don't use it. I looked at adidas, IKEA, Klarna and my own SAP research to work out what I would tell a leadership team before, during and after the launch."
 tags: ["Case study", "AI", "Workforce transformation", "Change management", "Learning and development"]
 image: /assets/img/blog-ai-workforce.png
+own_cta: true
+description: "A case study on AI and workforce transformation with my advice to leadership teams, using adidas, IKEA, Klarna, Prosci and my own SAP S/4HANA research."
 tone: "#1F6F78"
 stat: "5 of 6"
 stat_label: "biggest barriers in my SAP research were organisational"

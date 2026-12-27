@@ -1,5 +1,6 @@
 ---
 layout: project
+description: "Research report on why only 8% of SAP S/4HANA transformations finish on time, why most barriers are organisational and how to lead one that works."
 title: "SAP S/4HANA transformation: why only 8% finish on time, and how to lead one that works"
 date: '2026-10-26'
 kind: Independent consulting report
@@ -85,7 +86,7 @@ takeaways:
 
 **Every ECC customer has to move to S/4HANA or leave SAP, and most have not started.** SAP ends mainstream maintenance for ECC at the end of 2027 and extended maintenance at the end of 2030, at a fee two percentage points higher ([SAP](https://news.sap.com/2020/08/aligned-extended-maintenance-commitments/)). A paid transition option runs to 2033, and since 13 October 2026 possibly to 2035, but only for customers who move to SAP's private cloud edition by 2030 ([SAP](https://news.sap.com/?p=233946)).
 
-<figure><img loading="lazy" src="/assets/img/sap-adoption.png" alt="Share of ECC customers with an S/4HANA licence: 34% in Q2 2023, 37% in Q2 2024, 39% in Q4 2024"/><figcaption><span>Share of ECC customers that have bought or subscribed to S/4HANA.</span><span class="credit">Built by Salman Shaik in Power BI · Data: Gartner via The Register</span></figcaption></figure>
+<figure><img loading="lazy" src="/assets/img/sap-adoption.png" alt="Share of ECC customers with an S/4HANA licence: 34% in Q2 2023, 37% in Q2 2024, 39% in Q4 2024"/><figcaption><span>Share of ECC customers that have bought or subscribed to S/4HANA.</span><span class="credit">Analysis by Salman Shaik · Data: Gartner via The Register</span></figcaption></figure>
 
 | Measure | Value | Source |
 | --- | --- | --- |
@@ -154,7 +155,7 @@ On the old system, each department kept its own data and finance reconciled the 
 
 **Most S/4HANA projects miss their plan, and the reasons are mostly organisational.** Of the companies Horváth surveyed, 65% went over budget, 65% report strong or very strong quality gaps, and only 8% of completed projects finished on schedule. On average projects ran 30% longer than planned. In North America, 49% of ASUG members already live said costs exceeded the original budget, with consulting fees as the biggest surprise.
 
-<figure><img loading="lazy" src="/assets/img/sap-outcomes.png" alt="Out of 100 completed transformations: 65 over budget, 65 with serious quality gaps, 8 on schedule"/><figcaption><span>Out of every 100 completed S/4HANA transformations. Each bar is a separate question.</span><span class="credit">Built by Salman Shaik in Power BI · Data: Horváth 2025</span></figcaption></figure>
+<figure><img loading="lazy" src="/assets/img/sap-outcomes.png" alt="Out of 100 completed transformations: 65 over budget, 65 with serious quality gaps, 8 on schedule"/><figcaption><span>Out of every 100 completed S/4HANA transformations. Each bar is a separate question.</span><span class="credit">Analysis by Salman Shaik · Data: Horváth 2025</span></figcaption></figure>
 
 <figure><img loading="lazy" src="/assets/img/sap-barriers-organisational.png" alt="Five of six barriers are organisational; only data migration is technical"/><figcaption><span>Share of companies naming each barrier. Surveys differ, so values are not additive.</span><span class="credit">Chart by Salman Shaik · Data: Horváth 2025, ASUG 2024 and 2025</span></figcaption></figure>
 

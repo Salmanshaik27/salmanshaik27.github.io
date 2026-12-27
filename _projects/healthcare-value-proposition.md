@@ -1,17 +1,18 @@
 ---
 layout: project
+description: "A healthcare consulting project on the operational challenges of Swiss doctors' practices and what practice-management consulting could offer them."
 title: Healthcare consulting for physicians in Switzerland
 date: '2026-09-15'
-kind: MSc applied research project
-status: Ongoing
-summary: I'm researching the operational challenges of Swiss physicians alongside a healthcare consultant, to find out what practice-management consulting could really solve for them.
+kind: MSc healthcare consulting project
+status: Completed
+summary: "I researched the operational challenges of Swiss physicians alongside a healthcare consultant, to find out what practice-management consulting could really solve for them."
 cover: /assets/img/cover-healthcare.png
 tags:
 - Consulting
 - Healthcare
 - Applied research
 question: What do doctors' practices in Switzerland really need help with, and what value could practice-management consulting offer them?
-data: Interviews with physicians, followed by a survey of healthcare professionals
+data: Interviews with healthcare professionals, from doctors to physiotherapists, and a survey
 tools: Qualitative interviews, thematic analysis, value proposition design
 time: September to December 2026
 role: Student consultant in a team of five, working with a healthcare consultant as our client
@@ -25,38 +26,34 @@ stat: "Value proposition"
 stat_label: "Practice-management consulting for Swiss physicians"
 tone: '#1F6F78'
 takeaways:
-- I'm researching the operational challenges of Swiss physicians alongside a healthcare consultant
-- I interview physicians and lead the analysis of what they tell us
-- The goal is a clear value proposition for practice-management consulting
+- I researched the operational challenges of Swiss physicians alongside a healthcare consultant
+- I interviewed healthcare professionals and analysed what they told us
+- We turned the evidence into a service concept for our client
 ---
-## The project
+## The situation
 
-This is the Applied Research Project in my Master's at HSLU. Our team of five works with a real client, a healthcare consultant, and the project is supervised by the head of our major. The topic: **what value could practice-management consulting offer physicians in Switzerland?**
+This was the Applied Research Project in my Master's at HSLU. Our team of five worked with a real client, a healthcare consultant.
 
-Practice-management consulting means helping doctors with the business side of running a practice, like admin, billing, staff, processes and planning, so they can spend more time on their patients.
+Swiss doctors' practices are under pressure from several sides at once. The new outpatient tariff TARDOC replaced TARMED in January 2026 and changes how many services are billed. Many practices struggle to find a successor. And a lot of a doctor's week goes into admin instead of patients.
 
-## Why it matters
+Practice-management consulting could help with the business side of a practice, like billing, staff, processes and planning. But a market only exists if doctors see enough value to pay for it. So we had to find out what they actually struggle with first.
 
-Swiss doctors' practices are under pressure from several sides at once. The new outpatient tariff TARDOC replaced TARMED in January 2026, after almost twenty years, and changes how many services are billed. Many practices, especially in rural areas, struggle to find a successor. And a lot of a doctor's week goes into admin instead of patients.
+## How we looked into it
 
-That could be a real market for consulting. But a market only exists if doctors see enough value to pay for it. So before anyone builds a service, someone has to find out what doctors actually struggle with, and which of those tasks they would hand over to an outside partner. That is our job.
+1. **Interviews first.** We talked to healthcare professionals, from doctors to physiotherapists, about their daily work and their challenges in their own words.
+2. **A survey second.** We used it to test how common those challenges are.
+3. **A value proposition last.** We turned the evidence into a service concept for our client.
 
-## How we are trying to solve it
+## What I did
 
-We use a design that starts open and gets more precise step by step:
+- Helped shape a B2B practice management consulting offer by interviewing healthcare professionals alongside a healthcare consultant.
+- Analysed billing, documentation, scheduling and other operational challenges through thematic analysis of the interview and survey data.
+- Presented findings to faculty and the client and helped translate them into a service concept.
 
-1. **Interviews first.** Conversations with physicians in solo and group practices about their daily work, to map their real operational challenges in their own words.
-2. **A survey second.** A broader survey of healthcare professionals to test how common those challenges are, and which tasks they would be willing to outsource.
-3. **A value proposition last.** Turning the evidence into a clear offer for our client: which problems to solve, for which kind of practice, and why a doctor would choose it.
+## The result
 
-## My role
+The project finished in December 2026. The results belong to our client, so this page explains the project and my part in it and not the findings.
 
-I interview physicians and lead the analysis of what they tell us, turning the conversations into patterns the team can build on. I also presented the project to my class and the head of our major on behalf of our team.
+## What I learned
 
-## Where it stands
-
-We are in the middle of the interviews and the analysis, and the project finishes at the end of December 2026. The results belong to our client, so this page explains the project and our approach, not the findings.
-
-## What I'm learning
-
-How to prepare for interviews with senior professionals whose time is limited, and how to keep a research design honest when everyone already has an opinion about what doctors need.
+I learned how to prepare for interviews with senior professionals whose time is limited. I also learned how to keep research honest when everyone already has an opinion about what doctors need.

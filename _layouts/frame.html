@@ -5,15 +5,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{% if page.title and page.title != "Home" %}{{ page.title }} | {% endif %}{{ c.name }}</title>
-  <meta name="description" content="{{ page.summary | default: site.description }}">
-  {% seo title=false %}
+  {% include meta.html %}
   {% feed_meta %}
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23e2453c'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='white' font-family='Arial Black,Arial' font-weight='900'>S</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="{{ page.body_class | default: 'page' }} themed">
@@ -21,12 +19,13 @@
     <div class="tb-in">
       <a class="tb-brand" href="{{ '/' | relative_url }}"><b>S</b><span class="tb-name"> SALMAN SHAIK</span></a>
       <nav class="tb-nav" aria-label="Main">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/#who' | relative_url }}">About me</a>
+        <a class="nav-s" href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/#who' | relative_url }}">About<span class="nav-w"> me</span></a>
+        <a href="{{ '/experience/' | relative_url }}"{% if page.url contains '/experience/' %} aria-current="page"{% endif %}>Experience</a>
         <a href="{{ '/work/' | relative_url }}"{% if nav == 'work' %} aria-current="page"{% endif %}>Work</a>
-        <a href="{{ '/#fun' | relative_url }}">I also do</a>
         <a href="{{ '/blog/' | relative_url }}"{% if nav == 'blog' %} aria-current="page"{% endif %}>Blog</a>
-        <a href="{{ '/#talk' | relative_url }}"{% if nav == 'contact' %} aria-current="page"{% endif %}>Contact</a>
+        <a class="nav-s" href="{{ '/contact/' | relative_url }}"{% if nav == 'contact' %} aria-current="page"{% endif %}>Contact</a>
+        <a class="nav-li" href="{{ c.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
     </div>
   </header>
@@ -38,7 +37,7 @@
   <footer class="tb-foot">
     <div class="tb-in">
       <span>© {{ site.time | date: "%Y" }} {{ c.name }} · Lucerne, Switzerland</span>
-      <span><a href="{{ '/' | relative_url }}">Home</a> · <a href="{{ '/work/' | relative_url }}">Work</a> · <a href="{{ '/blog/' | relative_url }}">Blog</a> · <a href="{{ '/data/' | relative_url }}">Data</a> · <a href="{{ c.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></span>
+      <span><a href="{{ '/' | relative_url }}">Home</a> · <a href="{{ '/experience/' | relative_url }}">Experience</a> · <a href="{{ '/work/' | relative_url }}">Work</a> · <a href="{{ '/blog/' | relative_url }}">Blog</a> · <a href="{{ '/data/' | relative_url }}">Data</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ c.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></span>
     </div>
   </footer>
   {% if page.body_class != 'home' %}<a class="tb-back" href="{{ '/' | relative_url }}" id="tbBack" aria-label="Go back">← Back</a>{% endif %}
