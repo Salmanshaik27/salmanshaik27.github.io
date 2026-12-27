@@ -9,7 +9,7 @@ nav: about
 {% assign projects = site.projects | sort: "date" | reverse %}
 <article class="article wide">
   {% include steps.html step="2" %}
-  <p class="crumb">(Experience)</p>
+  <p class="crumb">Experience</p>
   <h1>What I have done so far</h1>
   <div class="stats">
     <div><b>{{ c.study_projects | size }}</b><span>projects during my studies</span></div>
@@ -18,7 +18,7 @@ nav: about
     {% assign done = c.certifications | where: "status", "Completed" %}<div><b>{{ done | size }}</b><span>certificates completed</span></div>
   </div>
 
-  <h2>(Projects during my studies)</h2>
+  <h2>Projects during my studies</h2>
   <div class="sp-list">
     {% for sp in c.study_projects %}
     <section class="sp" id="p{{ forloop.index }}">
@@ -38,7 +38,7 @@ nav: about
     {% endfor %}
   </div>
 
-  <h2>(Individual research)</h2>
+  <h2>Individual research</h2>
   <div class="proj-list">
     {% for p in projects %}{% if p.solo %}
     <a class="proj" href="{{ p.url | relative_url }}"><img src="{{ p.cover | relative_url }}" alt="" loading="lazy"><span><em>{{ p.kind | default: "Project" }}{% if p.status == "Ongoing" %}, ongoing{% endif %}</em><b>{{ p.title }}</b><span>{{ p.summary }}</span><u>Read the full case</u></span></a>
@@ -46,22 +46,22 @@ nav: about
   </div>
   <p class="note">Published as a series of articles: <a class="u" href="{{ '/blog/' | relative_url }}">read the blog</a>.</p>
 
-  <h2>(Roles)</h2>
+  <h2>Roles</h2>
   <ul class="exp">
     {% for x in c.experience %}<li><div><h3>{{ x.title }}</h3><p class="school">{{ x.where }}</p></div><p>{{ x.text }}</p></li>{% endfor %}
   </ul>
 
-  <h2>(Skills)</h2>
+  <h2>Skills</h2>
   <div class="skill-grid">
     {% for s in c.skills %}<section><h3>{{ s.group }}</h3><p>{{ s.items }}</p></section>{% endfor %}
   </div>
 
-  <h2>(Certifications)</h2>
+  <h2>Certifications</h2>
   <ul class="rows">
     {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b>{% if cert.issuer != "" %}<br>{{ cert.issuer }}{% endif %}{% if cert.date != "" %}, {{ cert.date }}{% endif %}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
   </ul>
 
-  <h2>(Writing)</h2>
+  <h2>Writing</h2>
   <ul class="rows links">
     {% for post in site.posts limit: 6 %}<li><a href="{{ post.url | relative_url }}"><b>{{ post.title }}</b><span>{{ post.date | date: "%-d %b %Y" }}</span></a></li>{% endfor %}
   </ul>

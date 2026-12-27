@@ -2,7 +2,7 @@
 (function () {
   if (!window.Chart || !window.SURVIVAL_DATA) return;
   var D = window.SURVIVAL_DATA;
-  Chart.defaults.font.family = '"Inter Tight", Arial, sans-serif';
+  Chart.defaults.font.family = 'Inter, Arial, sans-serif';
   Chart.defaults.font.size = 12;
   Chart.defaults.color = "#555";
   var RED = "#D52B1E", GREEN = "#0B7A3E", GREY = "#C9C9C9", INK = "#111";

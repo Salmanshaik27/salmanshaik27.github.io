@@ -7,17 +7,17 @@ nav: about
 {% assign c = site.data.content %}
 <article class="article wide">
   {% include steps.html step="3" %}
-  <p class="crumb">(What I bring and what I am looking for)</p>
+  <p class="crumb">What I bring and what I am looking for</p>
   <h1>{{ c.status }}</h1>
 
-  <h2>(What I bring)</h2>
+  <h2>What I bring</h2>
   {% if c.bring.size > 0 %}
   <div class="look-grid">{% for b in c.bring %}<section><h3>{{ b.title }}</h3>{{ b.text | markdownify }}</section>{% endfor %}</div>
   {% else %}
   <p class="placeholder">Coming soon.</p>
   {% endif %}
 
-  <h2>(What I am looking for)</h2>
+  <h2>What I am looking for</h2>
   <div class="motive">
     <p class="kicker-red">Why consulting</p>
     {{ c.motive | markdownify }}

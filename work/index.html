@@ -8,14 +8,14 @@ nav: work
 {% assign c = site.data.content %}
 {% assign projects = site.projects | sort: "date" | reverse %}
 <article class="article wide">
-  <p class="crumb">(Works)</p>
+  <p class="crumb">My work</p>
   <h1>Projects</h1>
   <p class="lead">Consulting and research projects from my studies, and independent research on Swiss markets and companies. Click a title to read the full case.</p>
   <div class="wgrid work-page">
     {% assign cs = site.posts | where: "kind", "Case study" %}{% for p in cs %}{% include work-card.html p=p %}{% endfor %}
     {% for p in projects %}{% include work-card.html p=p %}{% endfor %}
   </div>
-  {% if c.upcoming.size > 0 %}<h2>(Upcoming)</h2>
+  {% if c.upcoming.size > 0 %}<h2>Upcoming</h2>
   <ul class="upcoming-list">
     {% for u in c.upcoming %}<li><b>{{ u.title }}</b><span>{{ u.note }}</span></li>{% endfor %}
   </ul>{% endif %}
