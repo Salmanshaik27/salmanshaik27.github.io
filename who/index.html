@@ -35,8 +35,8 @@ nav: about
     {% for l in c.languages %}<li><b>{{ l.name }}</b><span>{{ l.level }}</span></li>{% endfor %}
   </ul>
 
-  <h2>How I work</h2>
-  <div class="story">{% for p in c.how_i_work %}{{ p | markdownify }}{% endfor %}</div>
+  <h2>What I believe in and how I work</h2>
+  <div class="points">{% for b in c.how_i_work %}<section><h3>{{ b.title }}</h3>{{ b.text | markdownify }}</section>{% endfor %}</div>
 
   <h2>Community</h2>
   <div class="story">{{ c.community | markdownify }}</div>

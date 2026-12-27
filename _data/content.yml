@@ -71,8 +71,16 @@ languages:
     level: "A2, working towards B1"
 
 how_i_work:
-  - "I like to think things through, and sometimes I even overthink. What happens if one step goes wrong? Does this really solve the problem, or does it just move it somewhere else?"
-  - "I also care about the people in a project. A new tool or a new strategy only works if the people using it are on board. In my teams, I usually take care of the planning and the data."
+  - title: "I'm always optimistic"
+    text: "I've tried things that didn't work out, and I learned that planning without executing doesn't get you anywhere. But failing never stopped me."
+  - title: "I always chase self-improvement"
+    text: "No matter how good you are, there's always room to grow. That's why I ask for feedback and take it seriously, because it shows me what I can't see myself."
+  - title: "I'm used to change"
+    text: "I went from computer science to business and moved to a different country to build my life from scratch. Starting almost from zero taught me to adapt quickly."
+  - title: "I learn best by doing"
+    text: "I'm naturally curious, and I'd rather jump into a real project than only read about it."
+  - title: "I like bringing people together"
+    text: "I started a Media Club at ESN Lucerne for photographers, and I love meeting new people and hearing how they see things."
 
 community: "I am a member of the **Erasmus Student Network (ESN) Lucerne**. I started the Media Club to bring photographers together, and we're working towards workshops and events next semester. Working with ESN is one of my best experiences: we help exchange, full-time and local students make their life in Lucerne easier, by organising **trips, events and gatherings** where they make friends."
 
@@ -151,11 +159,16 @@ study_projects:
 # ---------------------------------------------------------------------
 #  3. WHAT I BRING AND WHAT I AM LOOKING FOR
 # ---------------------------------------------------------------------
-# "What I bring": one line for each paragraph.
+# "What I bring": a short title and a text for each point.
 bring:
-  - "I understand the technical side and the business side, so I can talk to both."
-  - "I like to think things through, and sometimes I even overthink. What happens if one step goes wrong? Does this really solve the problem, or does it just move it somewhere else?"
-  - "I also care about the people in a project. A new tool or a new strategy only works if the people using it are on board. In my teams, I usually take care of the planning and the data."
+  - title: "Consulting experience with real clients"
+    text: "I've diagnosed why an SAP S/4HANA transformation was stalling, led the market analysis and pricing strategy for an SME's new products, and presented recommendations to senior stakeholders."
+  - title: "Technology and business in one person"
+    text: "With my computer science background and my business studies, I understand how a tool works and what it means for the people using it."
+  - title: "Research and data analysis"
+    text: "I plan and conduct stakeholder interviews, build business cases in Excel and analyse data in Power BI, and I turn the results into clear recommendations."
+  - title: "Project coordination"
+    text: "I set up the project plan, keep timelines and open tasks on track, and make sure everyone is on the same page. That's what I naturally end up doing in every team I'm part of."
 
 motive: "Many firms advise on strategy, and many implement technology. Far fewer take responsibility for **making the two work together**, and that gap is where most transformations succeed or fail."
 
