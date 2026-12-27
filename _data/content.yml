@@ -55,10 +55,10 @@ facts:
     value: "Bachelor of Technology in Computer Science and Engineering, major in IoT"
 
 story:
-  - "**I work at the intersection of business and technology.** I can understand how a system works, talk to the people who use it, analyse the data behind it and turn all of that into a strategy a company can act on."
-  - "The technical side comes from my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India, where I led several innovation projects and published two of them in international journals. The business side comes from my Master's in Business Administration at HSLU in Lucerne. I moved to Switzerland for it in 2026, because I wanted to understand how an idea becomes something people use and a real business."
-  - "Since then I've worked on three consulting projects with real clients. I diagnosed why an SAP S/4HANA transformation was stalling and presented a roadmap to senior stakeholders. I led the market analysis and pricing strategy for an SME's new products. And I interviewed healthcare professionals to understand the operational challenges of medical practices in Switzerland."
-  - "Along the way I learned to work in multicultural and diverse teams, keep track of everything and deliver on time. So if you need someone who understands both the technology and the business, and who can take a project from the first analysis to the final recommendation, that's what I bring."
+  - "**I work at the intersection of business and technology.** I help organisations when something has to change, whether it's a new strategy, an AI or digital tool, or a new way of working for their people. That covers the whole way, from due diligence before the decision to change management and transformation after it."
+  - "Since I started my Master's in Business Administration at HSLU in Lucerne, I've been working on projects with real clients. I diagnosed why an SAP S/4HANA transformation was stalling and presented a roadmap to senior stakeholders, led the market analysis and pricing strategy for an SME's new products, and researched the operational challenges of medical practices in Switzerland."
+  - "In these projects, and in my own research, I analyse the data and interview stakeholders, because people often tell you things the numbers don't show. That helps me find the real problem and the reasons behind a decision before I recommend anything."
+  - "I also understand the technical side. I finished my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India, where I led several innovation projects and published two of them in international journals. Working in multicultural and diverse teams, keeping track of everything and delivering on time is what I'm used to."
 
 languages:
   - name: "Telugu"
@@ -74,11 +74,11 @@ beyond: "A CV tells you what I've done, but it doesn't show who I am. I'm always
 
 activities:
   - title: "ESN Lucerne"
-    text: "I'm a member of the Erasmus Student Network, where we organise events, trips and workshops that help international students feel at home in Lucerne."
+    text: "I'm part of the Erasmus Student Network, a student organisation and international community. We host events, trips and workshops where international students can meet, network and feel at home in Lucerne."
   - title: "Media Club"
     text: "I started it at ESN to bring photographers together, and we're working towards workshops and events next semester."
   - title: "My hobbies"
-    text: "I've always been passionate about photography. I love capturing the streets, the light and the small moments people walk past, and I shoot on a Sony ZV-E10. I also do wall bouldering and hiking, and I run every week with friends at David's Running Club. When I'm not outside, I read books, play strategy games like Catan and Werewolf with friends, or put outfits together."
+    text: "I've always been passionate about photography, and I love capturing the streets, the light and the small moments people walk past. I enjoy wall bouldering and hiking, and I recently started running with my friend, who started a running club. Fashion is how I express myself, and it matters to me to be well groomed and represent myself well. I also read books and play strategy games like Catan with friends."
 
 outside: "I also do **cinematography**, and I plan to shoot a short film with my friends soon."
 
@@ -160,7 +160,7 @@ bring:
   - title: "Consulting"
     text: "I break a problem into smaller parts, find the root cause and turn it into a roadmap with clear responsibilities and next steps."
   - title: "Stakeholder management"
-    text: "I conduct interviews, prepare and support client meetings and workshops, and present the results to senior stakeholders."
+    text: "I interview stakeholders, keep them aligned, and help organise and support client meetings, workshops and events."
   - title: "Research and data analysis"
     text: "I analyse markets and competitors, build business cases in Excel and visualise data in Power BI, so the client can decide based on facts."
   - title: "Project coordination"
