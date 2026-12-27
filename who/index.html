@@ -32,7 +32,7 @@ nav: about
 
   <h2>Beyond my CV</h2>
   <div class="story">{{ c.beyond | markdownify }}</div>
-  <div class="points">{% for a in c.activities %}<p><b>{{ a.title }}:</b> {{ a.text }}</p>{% endfor %}</div>
+  <div class="points activities">{% for a in c.activities %}<p><b>{{ a.title }}:</b> {{ a.text }}</p>{% endfor %}</div>
   <div class="story">{{ c.outside | markdownify }}</div>
 
   <h2>Languages</h2>

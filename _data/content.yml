@@ -55,9 +55,10 @@ facts:
     value: "Bachelor of Technology in Computer Science and Engineering, major in IoT"
 
 story:
-  - "I finished my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India. During those four years I led several innovation projects, and two of them were published in international journals."
-  - "But the more I built, the more curious I got about what happens after the invention. Who is the customer? How do you turn an idea into something people actually use, and into a real business? That's why I decided to study business, and in 2026 I moved to Switzerland for my Master's in Business Administration at HSLU in Lucerne."
-  - "Since then I've worked as a student consultant with real clients. I worked with a Swiss organisation whose SAP S/4HANA transformation was stalling, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. These projects taught me to work in multicultural and diverse teams, keep track of everything and deliver on time. I also learned how to understand an organisation from the inside, analyse the market and the data, and turn the research into recommendations a client can use."
+  - "**I work at the intersection of business and technology.** I can understand how a system works, talk to the people who use it, analyse the data behind it and turn all of that into a strategy a company can act on."
+  - "The technical side comes from my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India, where I led several innovation projects and published two of them in international journals. The business side comes from my Master's in Business Administration at HSLU in Lucerne. I moved to Switzerland for it in 2026, because I wanted to understand how an idea becomes something people use and a real business."
+  - "Since then I've worked on three consulting projects with real clients. I diagnosed why an SAP S/4HANA transformation was stalling and presented a roadmap to senior stakeholders. I led the market analysis and pricing strategy for an SME's new products. And I interviewed healthcare professionals to understand the operational challenges of medical practices in Switzerland."
+  - "Along the way I learned to work in multicultural and diverse teams, keep track of everything and deliver on time. So if you need someone who understands both the technology and the business, and who can take a project from the first analysis to the final recommendation, that's what I bring."
 
 languages:
   - name: "Telugu"
@@ -76,14 +77,8 @@ activities:
     text: "I'm a member of the Erasmus Student Network, where we organise events, trips and workshops that help international students feel at home in Lucerne."
   - title: "Media Club"
     text: "I started it at ESN to bring photographers together, and we're working towards workshops and events next semester."
-  - title: "Photography"
-    text: "I love capturing the streets, the light and the small moments people walk past. I shoot on a Sony ZV-E10."
-  - title: "Sports and outdoors"
-    text: "I run every week with friends at David's Running Club, and I go hiking and bouldering."
-  - title: "Board games"
-    text: "I enjoy strategy and negotiation games like Catan and Werewolf with friends."
-  - title: "Fashion and books"
-    text: "I like putting outfits together, and I read to keep learning."
+  - title: "My hobbies"
+    text: "I've always been passionate about photography. I love capturing the streets, the light and the small moments people walk past, and I shoot on a Sony ZV-E10. I also do wall bouldering and hiking, and I run every week with friends at David's Running Club. When I'm not outside, I read books, play strategy games like Catan and Werewolf with friends, or put outfits together."
 
 outside: "I also do **cinematography**, and I plan to shoot a short film with my friends soon."
 
@@ -162,12 +157,12 @@ study_projects:
 # ---------------------------------------------------------------------
 # "What I bring": a short title and a text for each point.
 bring:
-  - title: "Consulting experience"
-    text: "I've diagnosed why an SAP S/4HANA transformation was stalling, led the market analysis and pricing strategy for an SME's new products, and presented recommendations to senior stakeholders."
-  - title: "Technology and business"
-    text: "With my computer science background and my business studies, I understand how a tool works and what it means for the people using it."
+  - title: "Consulting"
+    text: "I break a problem into smaller parts, find the root cause and turn it into a roadmap with clear responsibilities and next steps."
+  - title: "Stakeholder management"
+    text: "I prepare and run interviews, client meetings and workshops, and I present the results to senior stakeholders."
   - title: "Research and data analysis"
-    text: "I plan and conduct stakeholder interviews, build business cases in Excel and analyse data in Power BI, and I turn the results into clear recommendations."
+    text: "I analyse markets and competitors, build business cases in Excel and visualise data in Power BI, so the client can decide based on facts."
   - title: "Project coordination"
     text: "I set up the project plan, keep timelines and open tasks on track, and make sure everyone is on the same page."
 
