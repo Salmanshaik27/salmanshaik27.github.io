@@ -41,7 +41,7 @@
   </dl>
   <h3>Certifications</h3>
   <ul class="rows">
-    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b><br>{{ cert.issuer }}, {{ cert.date }}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
+    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b><br>{{ cert.issuer }}{% if cert.date != "" %}, {{ cert.date }}{% endif %}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
   </ul>
   <h3>Research projects</h3>
   <ul class="rows links">

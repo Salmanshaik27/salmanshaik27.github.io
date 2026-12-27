@@ -84,7 +84,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* looking for */
 .cards{display:grid;gap:16px;margin-top:22px}
 @media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:980px){.cards{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:980px){.cards{grid-template-columns:repeat(4,1fr)}.cards.three{grid-template-columns:repeat(3,1fr)}}
+.card li+li{margin-top:8px}
 .card{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:18px;background:#fff;min-width:0}
 .card h3{font-family:var(--pix);font-weight:900;font-size:20px;margin:0 0 8px}
 .card p{margin:0}
@@ -326,7 +327,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       </figure>
       <div>
         <p class="lead">I'm <span class="hl">Salman Shaik</span>. I have a <span class="hl">Bachelor of Technology in Computer Science &amp; Engineering</span>, so I have experience in technical projects, from building IoT systems to two papers published in international journals. Then I <u>moved into business on purpose</u>, so that I could understand what happens after something is built and how it turns into a real business.</p>
-        <p class="lead">Since then I'm doing my <span class="hl">Master's in Business Administration at HSLU Lucerne</span> and working on consulting and research projects with real clients. I worked on a consulting project with an organisation whose <u>SAP S/4HANA transformation was stalling</u>, where I analysed how its people were dealing with the change and identified where it was failing. Right now I'm <u>consulting an SME on its strategy for new products' market entry</u>, where I lead the market analysis and the pricing strategy, and <u>researching the operational challenges of Swiss physicians</u> alongside a healthcare consultant. Alongside my studies I publish my own research right here on this site.</p>
+        <p class="lead">Since then I'm doing my <span class="hl">Master's in Business Administration at HSLU Lucerne</span> and working on consulting and research projects with real clients. I worked on a consulting project with an organisation whose <u>SAP S/4HANA transformation was stalling</u>, where I analysed how its people were dealing with the change and identified where it was failing. I also <u>consulted an SME on its strategy for new products' market entry</u>, where I led the market analysis and the pricing strategy. Right now I'm <u>researching the operational challenges of Swiss physicians</u> alongside a healthcare consultant. Alongside my studies I publish my own research right here on this site.</p>
         <div class="why reveal">
           <h3>WHAT I BRING</h3>
           <div class="bring">
@@ -407,8 +408,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       </div></div>
       <div class="step reveal"><div class="box">
         <span class="when">SEP – DEC 2026</span>
-        <h3>Consulting a Basel SME on market entry <span class="live">● ongoing</span></h3>
-        <p>Consulting an SME from Basel on its strategy for new products' market entry into retail in German-speaking Switzerland. I lead the market analysis and the pricing strategy and own the go-to-market plan.</p>
+        <h3>Consulting an SME on market entry</h3>
+        <p>I consulted an SME on its strategy for new products' market entry into retail in German-speaking Switzerland. I led the market analysis and the pricing strategy and owned the go-to-market plan.</p>
         <div class="links"><a href="https://salmanshaik.ch/work/sme-consulting/">Read the story ↗</a></div>
       </div></div>
       <div class="step reveal"><div class="box">
@@ -432,7 +433,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <p class="note">projects &amp; case studies</p>
     <h2>MY WORK</h2>
     <div class="wgrid">
-      <a class="wcard reveal" href="https://salmanshaik.ch/work/sme-consulting/"><img src="assets/img/cover-sme-consulting.png" alt="" loading="lazy"><div class="in"><span class="kind">MSc consulting project</span><span class="badge">Ongoing</span><h3>Market entry strategy for an SME's new products</h3><p>Leading the market analysis and pricing strategy for a real Swiss client.</p></div></a>
+      <a class="wcard reveal" href="https://salmanshaik.ch/work/sme-consulting/"><img src="assets/img/cover-sme-consulting.png" alt="" loading="lazy"><div class="in"><span class="kind">MSc consulting project</span><h3>Market entry strategy for an SME's new products</h3><p>Market analysis and pricing strategy for a real Swiss client.</p></div></a>
       <a class="wcard reveal" href="https://salmanshaik.ch/work/healthcare-value-proposition/"><img src="assets/img/cover-healthcare.png" alt="" loading="lazy"><div class="in"><span class="kind">MSc applied research</span><span class="badge">Ongoing</span><h3>Operational challenges of Swiss physicians</h3><p>Interviews with physicians to shape a consulting value proposition.</p></div></a>
       <a class="wcard reveal" href="https://salmanshaik.ch/work/sap-s4hana-transformation/"><img src="assets/img/cover-sap-transformation.png" alt="" loading="lazy"><div class="in"><span class="kind">Own research</span><h3>Why SAP S/4HANA transformations stall</h3><p>Industry surveys and studies analysed in Power BI.</p></div></a>
       <a class="wcard reveal" href="https://salmanshaik.ch/work/change-management-digital-transformation/"><img src="assets/img/cover-change-management.png" alt="" loading="lazy"><div class="in"><span class="kind">MSc consulting project</span><h3>Change management in a digital transformation</h3><p>Where a public institution's transformation was failing, and what to do next.</p></div></a>
@@ -443,7 +444,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
   </div>
 </section>
 
-<!-- 6. PLAYGROUND -->
+<!-- 6. LEARNING AND CURRENT WORK -->
+<section id="now">
+  <div class="wrap">
+    <p class="note">certificates &amp; what I'm working on</p>
+    <h2>ALWAYS LEARNING</h2>
+    <div class="cards three">
+      <div class="card c3 reveal"><h3>COMPLETED</h3><ul><li><b>McKinsey.org Forward Program</b>, December 2026. Structured problem solving, communication, digital and AI.</li><li><b>Google Skillshop:</b> AI-Powered Performance Ads</li><li><b>Google Skillshop:</b> Google Analytics 4 (GA4) data and reports</li></ul></div>
+      <div class="card c1 reveal"><h3>IN PROGRESS</h3><ul><li><b>Professional Scrum Master I (PSM I)</b>, Scrum.org</li><li><b>German B1</b></li></ul></div>
+      <div class="card c4 reveal"><h3>WORKING ON NOW</h3><ul><li><a href="/work/healthcare-value-proposition/"><b>Operational challenges of Swiss physicians</b></a>, applied research alongside a healthcare consultant.</li><li><b>My own research</b> on AI and how work gets organised, next on the <a href="/blog/">blog</a>.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PLAYGROUND -->
 <section id="fun">
   <div class="wrap">
     <p class="note">when I'm not working</p>
@@ -469,7 +483,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
   </div>
 </section>
 
-<!-- 7. CONTACT -->
+<!-- 8. CONTACT -->
 <section id="talk" class="talk">
   <div class="wrap">
     <div class="smile">☺</div>

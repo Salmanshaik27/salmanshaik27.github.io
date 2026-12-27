@@ -13,7 +13,7 @@ nav: about
     <div><b>{{ c.study_projects | size }}</b><span>projects during my studies</span></div>
     <div><b>2</b><span>published research papers</span></div>
     {% assign indep = projects | where: "kind", "Individual research project" %}<div><b>{{ indep | size }} + {{ site.posts | size }}</b><span>individual {% if indep.size == 1 %}study{% else %}studies{% endif %} and published sub-studies</span></div>
-    <div><b>{{ c.certifications | size }}</b><span>certifications</span></div>
+    {% assign done = c.certifications | where: "status", "Completed" %}<div><b>{{ done | size }}</b><span>certificates completed</span></div>
   </div>
 
   <h2>(Projects during my studies)</h2>
@@ -56,7 +56,7 @@ nav: about
 
   <h2>(Certifications)</h2>
   <ul class="rows">
-    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b><br>{{ cert.issuer }}, {{ cert.date }}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
+    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b><br>{{ cert.issuer }}{% if cert.date != "" %}, {{ cert.date }}{% endif %}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
   </ul>
 
   <h2>(Writing)</h2>

@@ -58,7 +58,7 @@ story:
   - "I grew up in a small town called **Sattenapalli** in Andhra Pradesh, India, and moved to **Bengaluru**, Karnataka, where I completed my **Bachelor of Technology in Computer Science and Engineering** from 2021 to 2025."
   - "Along the way I realised that technology is only the building part. **Selling it, running it and deploying it in the market needs business acumen.** Combining technical and business skills is the best decision I have ever made."
   - "In **February 2026** I moved to Lucerne, Switzerland. I am now in the **second semester of my Master of Science in Business Administration**, majoring in **Business Innovation and Entrepreneurship**, at the Lucerne University of Applied Sciences and Arts (HSLU)."
-  - "After several technical projects and consulting research projects, I am now working on a **real client SME consulting project** and a **healthcare research consulting project**. That experience made my direction clear: **I want to work in consulting.**"
+  - "After several technical projects and consulting research projects, I finished a **consulting project with a real SME client** in December 2026 and I am now working on a **healthcare research consulting project**. That experience made my direction clear: **I want to work in consulting.**"
 
 languages:
   - name: "Telugu"
@@ -66,9 +66,9 @@ languages:
   - name: "Hindi"
     level: "Mother tongue"
   - name: "English"
-    level: "Fluent (C1)"
+    level: "Fluent (C2)"
   - name: "German"
-    level: "A2, improving"
+    level: "A2, working towards B1"
 
 traits:
   - title: "Optimistic"
@@ -105,10 +105,10 @@ education:
 study_projects:
   - title: "SME consulting project with a real client"
     when: "MSc, 2nd semester, 2026"
-    status: "Ongoing"
-    context: "A Swiss SME (name confidential) facing organisational challenges."
-    did: "Securing and scoping a real client engagement as a student consulting team, then assessing the client's operations and organisational challenges."
-    learned: "In progress: running a real client relationship, from first contact to an agreed scope."
+    status: "Completed"
+    context: "A Swiss SME (name confidential) bringing new products into Swiss retail."
+    did: "Led the market, competitor and pricing analysis, built the business case and profitability model, and ran a 40-response customer survey with product sample tests. We delivered the final strategy report to the client."
+    learned: "How to run a real client relationship, from first contact to the final report."
     link: "/work/sme-consulting/"
     result: ""
   - title: "Healthcare value proposition for physicians in Switzerland"
@@ -162,7 +162,7 @@ bring:
   - title: "Hands-on consulting work"
     text: "In my current projects I **interview stakeholders, assess data quality, map workflows and isolate operational bottlenecks**, and document the results so decision-makers can act on them."
   - title: "Data and structure"
-    text: "**Power BI dashboards** from official data, structured problem solving, and as a **certified Scrum Master**, clear work packages and visible milestones."
+    text: "**Power BI dashboards** from official data, structured problem solving, clear work packages and visible milestones. I am also **working towards my Professional Scrum Master (PSM I)**."
   - title: "Careful use of AI"
     text: "I use AI to speed up research and structure data, and **I check every output**, because accuracy matters more than speed when a client relies on the result."
   - title: "Thinking past the launch"
@@ -190,9 +190,9 @@ skills:
 - group: Technology
   items: Computer science degree, IoT systems, two published papers
 - group: Ways of working
-  items: Certified Scrum Master (PSM I), Agile delivery, stakeholder interviews, workshops, structured documentation
+  items: Agile delivery (PSM I in progress), stakeholder interviews, workshops, structured documentation
 - group: Languages
-  items: Telugu and Hindi (mother tongues), English (C1), German (A2, improving)
+  items: Telugu and Hindi (mother tongues), English (C2), German (A2, working towards B1)
 experience:
 - title: "Independent researcher and author, salmanshaik.ch"
   where: "Lucerne, 2026 to today"
@@ -202,24 +202,24 @@ experience:
   text: "Initiated and lead the new media club to promote and market ESN Luzern."
 
 certifications:
-- name: Professional Scrum Master I (PSM I)
-  issuer: Scrum.org
-  date: '2026'
+- name: McKinsey.org Forward Program
+  issuer: McKinsey.org
+  date: 'December 2026'
   status: Completed
   link: ''
-- name: McKinsey Forward Program
-  issuer: McKinsey & Company
-  date: '2026'
+- name: Professional Scrum Master I (PSM I)
+  issuer: Scrum.org
+  date: ''
   status: In progress
   link: ''
 - name: AI-Powered Performance Ads
   issuer: Google Skillshop
-  date: REPLACE WITH YEAR
+  date: ''
   status: Completed
   link: ''
 - name: Dive Deeper into GA4 Data and Reports
   issuer: Google Skillshop
-  date: REPLACE WITH YEAR
+  date: ''
   status: Completed
   link: ''
 
