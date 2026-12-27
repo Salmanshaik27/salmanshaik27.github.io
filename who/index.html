@@ -31,19 +31,14 @@ nav: about
   <div class="story">{% for p in c.story %}{{ p | markdownify }}{% endfor %}</div>
 
   <h2>Beyond my CV</h2>
-  <div class="story">{% for p in c.beyond %}{{ p | markdownify }}{% endfor %}</div>
+  <div class="story">{{ c.beyond | markdownify }}</div>
+  <div class="points">{% for a in c.activities %}<p><b>{{ a.title }}:</b> {{ a.text }}</p>{% endfor %}</div>
+  <div class="story">{{ c.outside | markdownify }}</div>
 
   <h2>Languages</h2>
   <ul class="langs">
     {% for l in c.languages %}<li><b>{{ l.name }}</b><span>{{ l.level }}</span></li>{% endfor %}
   </ul>
-
-  <h2>Community</h2>
-  <div class="story">{{ c.community | markdownify }}</div>
-
-  <h2>Outside work</h2>
-  <div class="story">{{ c.outside | markdownify }}</div>
-  {% if c.instagram != "" %}<p><a class="u" href="{{ c.instagram }}" target="_blank">See my photography on Instagram</a></p>{% endif %}
 
   <h2>Education</h2>
   <div class="edu">

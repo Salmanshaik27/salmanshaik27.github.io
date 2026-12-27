@@ -161,7 +161,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .bring p{margin:0;font-size:16px;line-height:1.55}
 .bring b{font-weight:800}
 @media(min-width:760px){.bring{grid-template-columns:1fr 1fr}}
-.hobbies{padding-top:0}
+.activities{margin-top:18px}
+#beyond .lead{max-width:none}
+.taphint{margin:34px 0 0}
 .whopic{transform:rotate(-2.5deg);max-width:390px;width:100%;margin:10px auto 0;align-self:start;height:max-content}
 .whopic img{object-position:50% 20%}
 @media(min-width:880px){.whopic{position:sticky;top:90px}}
@@ -180,7 +182,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .orb:focus-visible{outline:4px solid var(--red);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.orb{transition:none}}
 /* orbit v2 */
-.funwrap{display:grid;gap:22px;align-items:center;margin-top:52px}
+.funwrap{display:grid;gap:22px;align-items:center;margin-top:44px}
+@media(max-width:899px){.funwrap{gap:58px}}
 @media(min-width:900px){.funwrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
 .orbit{width:min(100%,680px)}
 @media(max-width:600px){.orb{width:17%;margin:-8.5% 0 0 -8.5%}.hub{width:33%}}
@@ -204,8 +207,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .olab.on{background:var(--yellow)}
 .tapguide{position:absolute;left:50%;top:50%;z-index:6;pointer-events:none;transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .4s}
 .tapguide .ring{position:absolute;left:-34px;top:-34px;width:68px;height:68px;border-radius:50%;border:4px solid var(--red);animation:tgp 1.4s ease-out infinite}
-.tapguide .tip{position:absolute;left:-90px;top:-86px;width:180px;text-align:center;background:var(--ink);color:#fff;font-weight:700;font-size:14px;padding:7px 10px;border-radius:10px}
-.tapguide .tip::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-8px;border:8px solid transparent;border-bottom:0;border-top-color:var(--ink)}
 .tapguide.gone{opacity:0}
 @keyframes tgp{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.5);opacity:0}}
 @media(prefers-reduced-motion:reduce){.tapguide .ring{animation:none}}
@@ -268,6 +269,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       <a href="#who">About<span class="nav-w"> me</span></a>
       <a href="/experience/">Experience</a>
       <a href="/work/">Work</a>
+      <a class="nav-s" href="#beyond">Beyond my CV</a>
       <a href="/blog/">Blog</a>
       <a class="nav-s" href="#talk">Contact</a>
       <a class="nav-li" href="https://www.linkedin.com/in/salmanshaik27" target="_blank" rel="me noopener">LinkedIn</a>
@@ -347,10 +349,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       <div class="whytext">
         <p>I finished my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India. During those four years I led several innovation projects, and <span class="hl">two of them were published in international journals</span>.</p>
         <p>But the more I built, the more curious I got about what happens after the invention. Who is the customer? How do you turn an idea into something people actually use, and into a real business? That's why I decided to study business, and in 2026 I moved to Switzerland for my Master's in Business Administration at HSLU in Lucerne.</p>
-        <p>Since then I've worked as a student consultant with real clients. I worked with a Swiss organisation whose SAP S/4HANA transformation was stalling, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. In these projects I learned that <span class="hl">change rarely fails because of the system</span>. It fails when people aren't ready for it, and helping them get there is the work I want to do.</p>
-        <h3>Beyond my CV</h3>
-        <p>A CV tells you what I've done, but it doesn't show who I am. I'm always optimistic, and when something doesn't work out, I learn from it and keep going. I also chase self-improvement, because no matter how good you are, there's always room to grow. That's why I ask for feedback and take it seriously.</p>
-        <p>I'm used to change too. I went from technology to business and moved to a different country to build my life from scratch, so I learned to adapt quickly. I learn best by doing, and I like bringing people together, which is why I started a Media Club for photographers at ESN Lucerne.</p>
+        <p>Since then I've worked as a student consultant with real clients. I worked with a Swiss organisation whose SAP S/4HANA transformation was stalling, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. These projects taught me to work in multicultural and diverse teams, keep track of everything and deliver on time. I also learned how to understand an organisation from the inside, analyse the market and the data, and turn the research into recommendations a client can use.</p>
       </div>
     </div>
     <div class="why reveal">
@@ -379,9 +378,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
   </div>
 </section>
 
-<!-- 5. HOBBIES, directly after Why me -->
-<section id="beyond" class="hobbies" aria-label="What I do outside my studies">
+<!-- 5. BEYOND MY CV -->
+<section id="beyond">
   <div class="wrap">
+    <p class="note">When I'm not working</p>
+    <h2>Beyond my CV</h2>
+    <p class="lead">A CV tells you what I've done, but it doesn't show who I am. I'm always optimistic, and when something doesn't work out, I learn from it and keep going. No matter how good you are, there's always room to grow, so I ask for feedback and take it seriously. I'm also used to change, because I moved from technology to business and to a different country to build my life from scratch.</p>
+    <div class="bring activities">
+      <p><b>ESN Lucerne:</b> I'm a member of the Erasmus Student Network, where we organise events, trips and workshops that help international students feel at home in Lucerne.</p>
+      <p><b>Media Club:</b> I started it at ESN to bring photographers together, and we're working towards workshops and events next semester.</p>
+      <p><b>Photography:</b> I love capturing the streets, the light and the small moments people walk past. I shoot on a Sony ZV-E10.</p>
+      <p><b>Sports and outdoors:</b> I run every week with friends at David's Running Club, and I go hiking and bouldering.</p>
+      <p><b>Board games:</b> I enjoy strategy and negotiation games like Catan and Werewolf with friends.</p>
+      <p><b>Fashion and books:</b> I like putting outfits together, and I read to keep learning.</p>
+    </div>
+    <p class="hint taphint">Tap a circle to see the photos</p>
     <div class="funwrap">
       <div class="orbit" id="orbit" aria-label="Things I also do">
         <div class="hub" id="hub"><b>I also do</b><span id="hubname">Tap a circle</span></div>
@@ -390,7 +401,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
         <div class="fimg"><img id="fa" alt=""><img id="fb" alt=""><div class="femo" id="femo" hidden></div></div>
         <div class="fbody">
           <h3 id="ftitle">Tap a circle</h3>
-          <p id="fnote">Each circle is something I do outside my studies. Tap one to see what it is about.</p>
           <button class="btn" id="fmore" type="button" hidden>See all photos</button>
         </div>
       </article>
@@ -527,7 +537,7 @@ groups.forEach((g,i)=>{
   const l=document.createElement('span');l.className='olab';l.textContent=g.name;orbit.appendChild(l);
   orbit.appendChild(b);orbs.push({b,g,l});
 });
-const guide=document.createElement('div');guide.className='tapguide';guide.innerHTML='<span class="ring"></span><span class="tip">Tap a circle to see more</span>';guide.hidden=true;orbit.appendChild(guide);
+const guide=document.createElement('div');guide.className='tapguide';guide.innerHTML='<span class="ring"></span>';guide.hidden=true;orbit.appendChild(guide);
 let act=-1,hold=0,slideT=null,nextT=null,front='fa',touched=false,gi=1;
 function place(){const w=orbit.clientWidth,r=w*0.385;orbs.forEach((o,i)=>{const a=-Math.PI/2+i*2*Math.PI/orbs.length;const s=i===act?1.45:1;const x=Math.cos(a)*r,y=Math.sin(a)*r;o.b.style.transform=`translate(${x}px,${y}px) scale(${s})`;o.b.classList.toggle('on',i===act);o.b.setAttribute('aria-pressed',i===act?'true':'false');const half=o.b.offsetWidth/2*s;o.l.style.transform=`translate(calc(${x}px - 50%),${y+half+4}px)`;o.l.classList.toggle('on',i===act);
   if(i===gi){guide.style.transform=`translate(${x+o.b.offsetWidth*0.18}px,${y+o.b.offsetWidth*0.18}px)`}})}
@@ -535,7 +545,7 @@ function setImg(src){const nxt=front==='fa'?'fb':'fa';const el=$('#'+nxt);el.onl
 function showOrb(i){
   act=i;place();const g=orbs[i].g;hubname.textContent=g.name;
   const card=$('#fcard');card.style.animation='none';void card.offsetWidth;card.style.animation='';
-  $('#ftitle').textContent=g.name;$('#fnote').textContent=g.short||g.note;
+  $('#ftitle').textContent=g.name;
   const pics=(g.items||[]).slice(0,5).map(x=>x[0]);
   $('#femo').hidden=!!pics.length;$('#femo').textContent=g.name;$('#fmore').hidden=!pics.length;
   $('#fmore').onclick=()=>openGroup(g,orbs[i].b);

@@ -57,7 +57,7 @@ facts:
 story:
   - "I finished my Bachelor of Technology in Computer Science and Engineering in Bengaluru, India. During those four years I led several innovation projects, and two of them were published in international journals."
   - "But the more I built, the more curious I got about what happens after the invention. Who is the customer? How do you turn an idea into something people actually use, and into a real business? That's why I decided to study business, and in 2026 I moved to Switzerland for my Master's in Business Administration at HSLU in Lucerne."
-  - "Since then I've worked as a student consultant with real clients. I worked with a Swiss organisation whose SAP S/4HANA transformation was stalling, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. In these projects I learned that change rarely fails because of the system. It fails when people aren't ready for it, and helping them get there is the work I want to do."
+  - "Since then I've worked as a student consultant with real clients. I worked with a Swiss organisation whose SAP S/4HANA transformation was stalling, helped an SME bring new products to market, and researched the operational challenges of doctors in Switzerland. These projects taught me to work in multicultural and diverse teams, keep track of everything and deliver on time. I also learned how to understand an organisation from the inside, analyse the market and the data, and turn the research into recommendations a client can use."
 
 languages:
   - name: "Telugu"
@@ -69,13 +69,23 @@ languages:
   - name: "German"
     level: "A2, working towards B1"
 
-beyond:
-  - "A CV tells you what I've done, but it doesn't show who I am. I'm always optimistic, and when something doesn't work out, I learn from it and keep going. I also chase self-improvement, because no matter how good you are, there's always room to grow. That's why I ask for feedback and take it seriously."
-  - "I'm used to change too. I went from technology to business and moved to a different country to build my life from scratch, so I learned to adapt quickly. I learn best by doing, and I like bringing people together, which is why I started a Media Club for photographers at ESN Lucerne."
+beyond: "A CV tells you what I've done, but it doesn't show who I am. I'm always optimistic, and when something doesn't work out, I learn from it and keep going. No matter how good you are, there's always room to grow, so I ask for feedback and take it seriously. I'm also used to change, because I moved from technology to business and to a different country to build my life from scratch."
 
-community: "I am a member of the **Erasmus Student Network (ESN) Lucerne**. I started the Media Club to bring photographers together, and we're working towards workshops and events next semester. Working with ESN is one of my best experiences: we help exchange, full-time and local students make their life in Lucerne easier, by organising **trips, events and gatherings** where they make friends."
+activities:
+  - title: "ESN Lucerne"
+    text: "I'm a member of the Erasmus Student Network, where we organise events, trips and workshops that help international students feel at home in Lucerne."
+  - title: "Media Club"
+    text: "I started it at ESN to bring photographers together, and we're working towards workshops and events next semester."
+  - title: "Photography"
+    text: "I love capturing the streets, the light and the small moments people walk past. I shoot on a Sony ZV-E10."
+  - title: "Sports and outdoors"
+    text: "I run every week with friends at David's Running Club, and I go hiking and bouldering."
+  - title: "Board games"
+    text: "I enjoy strategy and negotiation games like Catan and Werewolf with friends."
+  - title: "Fashion and books"
+    text: "I like putting outfits together, and I read to keep learning."
 
-outside: "Outside work I do **photography and cinematography**, and I plan to shoot a short film with my friends soon. You can see my work on Instagram."
+outside: "I also do **cinematography**, and I plan to shoot a short film with my friends soon."
 
 education:
   - degree: "Master of Science in Business Administration"
