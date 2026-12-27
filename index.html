@@ -245,6 +245,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @keyframes tgp{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.5);opacity:0}}
 @keyframes tgh{0%,100%{transform:translate(0,0)}50%{transform:translate(-6px,-8px)}}
 @media(prefers-reduced-motion:reduce){.tapguide .ring,.tapguide .hand{animation:none}}
+/* certifications */
+.certh{margin:28px 0 0}
+.certh+.cards{margin-top:14px}
+.tag{display:inline-block;padding:4px 12px;border:2px solid var(--ink);font-family:var(--sans);font-size:15px;font-weight:700}
+.tag.prog{background:var(--yellow)}.tag.done{background:var(--green)}.tag.now{background:var(--blue)}
+.card .by{margin:-2px 0 8px;font-weight:700;font-size:15px}
+@media(min-width:980px){.cards.two{grid-template-columns:repeat(2,1fr)}}
 /* contact */
 .talk{text-align:center;padding-bottom:120px}
 .smile{font-size:64px;line-height:1}
@@ -340,7 +347,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <h2>WHY ME</h2>
     <div class="who-grid">
       <figure class="pol reveal whopic">
-        <img src="assets/home/why-01.jpg" alt="Salman, mirror selfie in a leather jacket">
+        <img src="assets/home/why-02.jpg" alt="Salman Shaik with a camera in front of the Matterhorn in Zermatt">
         <figcaption>that's me ✌️</figcaption>
       </figure>
       <div>
@@ -468,12 +475,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <!-- 6. LEARNING AND CURRENT WORK -->
 <section id="now">
   <div class="wrap">
-    <p class="note">certificates &amp; what I'm working on</p>
+    <p class="note">self-improvement</p>
     <h2>ALWAYS LEARNING</h2>
+    <p class="lead">I believe that no matter how good you are, there's always room to grow. These are the certifications I'm working towards and the ones I already finished.</p>
+    <h3 class="certh"><span class="tag prog">In progress</span></h3>
     <div class="cards three">
-      <div class="card c3 reveal"><h3>COMPLETED</h3><ul><li><b>McKinsey.org Forward Program</b>, December 2026. Structured problem solving, communication, digital and AI.</li><li><b>Google Skillshop:</b> AI-Powered Performance Ads</li><li><b>Google Skillshop:</b> Google Analytics 4 (GA4) data and reports</li></ul></div>
-      <div class="card c1 reveal"><h3>IN PROGRESS</h3><ul><li><b>Professional Scrum Master I (PSM I)</b>, Scrum.org</li><li><b>German B1</b></li></ul></div>
-      <div class="card c4 reveal"><h3>WORKING ON NOW</h3><ul><li><b>My own research</b> on AI and workforce transformation. My latest <a href="/blog/ai-and-workforce-transformation/">case study</a> is my advice to leadership teams.</li><li><b>ESN Media Club</b>, planning our first photography workshops.</li></ul></div>
+      <div class="card c1 reveal"><h3>German B1</h3><p>I want to build my career in Switzerland, so I work on my German every day.</p></div>
+      <div class="card c1 reveal"><h3>Professional Scrum Master I (PSM I)</h3><p class="by">Scrum.org</p><p>I like teams that work in short, clear steps and improve as they go.</p></div>
+      <div class="card c1 reveal"><h3>Lean Six Sigma Green Belt</h3><p>A certification in improving processes step by step with data.</p></div>
+    </div>
+    <h3 class="certh"><span class="tag done">Completed</span></h3>
+    <div class="cards three">
+      <div class="card c3 reveal"><h3>McKinsey.org Forward Program</h3><p class="by">December 2026</p><p>Structured problem solving, communication, digital and AI.</p></div>
+      <div class="card c3 reveal"><h3>AI-Powered Performance Ads</h3><p class="by">Google Skillshop</p><p>How AI is used to plan and run ads that perform.</p></div>
+      <div class="card c3 reveal"><h3>Google Analytics 4 (GA4)</h3><p class="by">Google Skillshop</p><p>Reading the data and reports of a website in GA4.</p></div>
+    </div>
+    <h3 class="certh"><span class="tag now">Working on now</span></h3>
+    <div class="cards two">
+      <div class="card c4 reveal"><h3>My own research</h3><p>I research AI and workforce transformation. My latest <a href="/blog/ai-and-workforce-transformation/">case study</a> is my advice to leadership teams.</p></div>
+      <div class="card c4 reveal"><h3>ESN Media Club</h3><p>We're planning our first photography workshops.</p></div>
     </div>
   </div>
 </section>
@@ -505,11 +525,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 </section>
 
 <!-- 8. CONTACT -->
+<section id="suggest" hidden>
+  <div class="wrap">
+    <p class="note">help me grow</p>
+    <h2>DROP YOUR SUGGESTIONS</h2>
+    <p class="lead">What could I do to grow in my career? Maybe a skill to learn, a person to talk to or a field to look into. Type it here and send it, it comes straight to my email.</p>
+    <div data-form="suggest" hidden></div>
+  </div>
+</section>
+
 <section id="talk" class="talk">
   <div class="wrap">
     <div class="smile">☺</div>
     <h2>LET'S TALK</h2>
     <p class="lead" style="margin:8px auto 18px">Open to internships and working student roles in consulting, strategy and digital transformation in Switzerland. The fastest way to reach me is LinkedIn or email.</p>
+    <div data-form="contact" hidden></div>
     <p class="mail">salluhshyc@gmail.com <button class="btn" id="copy" style="min-height:36px;padding:6px 12px;font-size:14px;margin-left:6px" type="button">Copy</button></p>
     <p class="note" style="margin:22px 0 10px">check out my socials ↓</p>
     <div class="btns">
@@ -543,20 +573,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 const H='assets/home/';
 const groups=[
  {id:'photo',em:'📷',name:'Photography',orbimg:'photo-00-c',short:"I have always been passionate about photography. I love capturing and documenting my life, the streets, the light and the small moments people walk past. When I get older, I want to look back and still have all these memories. I shoot on a Sony ZV-E10.",note:"I have always been passionate about photography. I love capturing and documenting my life, the streets, the light and the small moments people walk past. When I get older, I want to look back and still have all these memories. I shoot on a Sony ZV-E10.",cover:'photo-00',
-  items:[['photo-00','on the floor for the right angle'],['photo-01','behind the lens, Milan'],['photo-02','one more shot'],['photo-03','looking up in Milan'],['photo-04','arches that never end'],['photo-05','yellow walls, red shutters'],['photo-06','a quiet sail'],['photo-07','the lake at golden hour'],['photo-08','he owns the garden'],['photo-09','a bull crossing the city'],['photo-10','justice never looks'],['photo-11','someone is always watching'],['photo-12','gold in the evening sun'],['photo-13','glass and stone'],['photo-14','wet paws, no regrets'],['photo-15','speed in blue']]},
+  items:[['photo-00','on the floor for the right angle'],['photo-17','a swan minding its own business'],['photo-16','Geneva through the branches'],['photo-18','the little red bus in Zermatt'],['photo-21','Lake Geneva before the sun goes'],['photo-20','a meeting on the rocks'],['photo-19','the boy and the horse'],['photo-22','a walk on wet stones'],['photo-01','behind the lens, Milan'],['photo-02','one more shot'],['photo-03','looking up in Milan'],['photo-05','yellow walls, red shutters'],['photo-06','a quiet sail'],['photo-07','the lake at golden hour'],['photo-08','he owns the garden'],['photo-09','a bull crossing the city'],['photo-10','justice never looks'],['photo-11','someone is always watching'],['photo-12','gold in the evening sun'],['photo-14','wet paws, no regrets']]},
  {id:'media',em:'🎞️',name:'Media club',short:"I started a media club in ESN Lucerne to bring photographers together as a community. The idea is simple: people who love taking photos meet, go out shooting together and capture our events. We're working towards our pilot event.",note:"I started a media club in ESN Lucerne to bring photographers together as a community. The idea is simple: people who love taking photos meet, go out shooting together and capture our events. We're working towards our pilot event.",cover:'media-01',
   items:[['media-01','above the crowd, Milan'],['photo-02','where it all starts']]},
  {id:'esn',em:'🌍',name:'ESN Lucerne',short:"I'm part of the ESN Lucerne team. We host trips, events and parties for international, exchange and local students, so it's easier to network, make friends and enjoy life here. From city trips to the cabin weekend and the Swiss Train Rally, it's where I met some of my best friends.",note:"ESN, the Erasmus Student Network, is the largest student organisation in Europe, with around 500 local sections in more than 40 countries. I'm a team member at ESN Lucerne. We host events, trips and parties for international students, exchange students and locals, so it's easier to network, make friends and enjoy life here. The cabin weekend is a full weekend in a mountain cabin with around 120 students, organised by our team. The Swiss Train Rally brought together 600+ students from ESN sections all over Switzerland, travelling by train from city to city and doing challenges in public, and I was a guide for ESN Lucerne. You'll find more about ESN online, so check it out!",cover:'esn-04',
   items:[['esn-02','Neuchâtel, all of us in one frame'],['esn-06','cabin weekend: the kitchen crew'],['esn-03','Oeschinensee with the crew'],['esn-01','Train Rally: kneeling for the kings in Einsiedeln'],['esn-04','Train Rally: crowns on, no shame'],['esn-08','Train Rally stop: Einsiedeln'],['esn-07','Train Rally stop: Bellinzona castle'],['esn-05','how many of us fit in one lift?'],['esn-09','Basel with the crew']]},
  {id:'hike',em:'⛰️',name:'Hiking',short:"Weekends belong to the mountains. Hiking clears my head after a long week, and Switzerland makes it too easy, from lying on the edge of Pilatus to Stoos at golden hour and the blue of Oeschinensee.",note:"Weekends belong to the mountains. Hiking clears my head after a long week, and Switzerland makes it too easy, from lying on the edge of Pilatus to Stoos at golden hour and the blue of Oeschinensee.",cover:'hike-01',
-  items:[['hike-01','lying on the edge of Pilatus'],['hike-02','Oeschinensee, bluer than it looks'],['hike-03','Stoos on fire'],['hike-04','the sky said goodnight'],['hike-05','lunch with a view'],['hike-06','valleys all the way down'],['hike-07','Mythen through the trees'],['hike-08','green as far as I could see'],['hike-09','the locals were busy eating'],['hike-10','shade by the lake'],['hike-11','the trail keeps going'],['hike-12','walking into the light'],['hike-13','an old barn holding the hill']]},
+  items:[['hike-01','lying on the edge of Pilatus'],['hike-14','the Matterhorn catching a cloud'],['hike-02','Oeschinensee, bluer than it looks'],['hike-03','Stoos on fire'],['hike-04','the sky said goodnight'],['hike-05','lunch with a view'],['hike-06','valleys all the way down'],['hike-07','Mythen through the trees'],['hike-08','green as far as I could see'],['hike-09','the locals were busy eating'],['hike-10','shade by the lake'],['hike-11','the trail keeps going'],['hike-12','walking into the light'],['hike-13','an old barn holding the hill']]},
  {id:'run',em:'🏃',name:'Running club',short:"Every week I run with my friends at David's Running Club. It keeps me disciplined, and running is always better with people who push you to do one more kilometre.",note:"Every week I run with my friends at David's Running Club. It keeps me disciplined, and running is always better with people who push you to do one more kilometre.",cover:null,items:[]},
  {id:'lucerne',em:'🏙️',name:'Lucerne',short:"The city I call home since February 2026. Between the lake, the old town and the mountains, I still find new corners to explore and photograph every week.",note:"The city I call home since February 2026. Between the lake, the old town and the mountains, I still find new corners to explore and photograph every week.",cover:'lucerne-07',
   items:[['lucerne-01','Kapellbrücke, just before dark'],['lucerne-02','the lion that never sleeps'],['lucerne-03','a castle above the trees'],['lucerne-04','old town through an arch'],['lucerne-05','quiet afternoon streets'],['lucerne-06','machines that moved the world'],['lucerne-07','a timeline taller than me']]},
  {id:'boulder',em:'🧗',name:'Bouldering',short:"Bouldering is problem solving with my hands. Every wall is a small puzzle, you fall, rethink the route and try again until you get it. It's the same mindset I bring to my work.",note:"Bouldering is problem solving with my hands. Every wall is a small puzzle, you fall, rethink the route and try again until you get it. It's the same mindset I bring to my work.",cover:'boulder-01',
   items:[['boulder-01','one hold at a time'],['boulder-02','colours waiting to be climbed']]},
  {id:'fits',em:'🧥',name:'Fashion',short:"I love fashion. I like to represent myself well and stay well groomed in my own style, whether that's a leather jacket and a fur hat or a blazer and a tie.",note:"I love fashion. I like to represent myself well and stay well groomed in my own style, whether that's a leather jacket and a fur hat or a blazer and a tie.",cover:'fits-01',
-  items:[['fits-02','fur hat season'],['fits-01','suit up'],['fits-03','black on black'],['fits-04','mirror check'],['fits-05','walking through the Galleria'],['fits-06','Duomo days'],['fits-07','lost in the crowd']]},
+  items:[['fits-02','fur hat season'],['fits-01','suit up'],['fits-03','black on black'],['fits-08','coat on coat, music on'],['fits-05','walking through the Galleria'],['fits-06','Duomo days'],['fits-07','lost in the crowd']]},
  {id:'games',em:'🎲',name:'Board games',short:"Catan and Werewolf are my favourites. Games where you have to negotiate, bluff and read people to win, so they're basically strategy practice with friends.",note:"Catan and Werewolf are my favourites. Games where you have to negotiate, bluff and read people to win, so they're basically strategy practice with friends.",cover:'games-01',
   items:[['games-01','Catan night, nobody trusts anybody']]}
 ];
@@ -619,5 +649,6 @@ $('#copy').addEventListener('click',async e=>{try{await navigator.clipboard.writ
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12}):null;
 document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
 </script>
+<script src="/assets/js/forms.js" defer></script>
 </body>
 </html>

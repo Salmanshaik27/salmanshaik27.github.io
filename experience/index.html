@@ -58,7 +58,7 @@ nav: about
 
   <h2>(Certifications)</h2>
   <ul class="rows">
-    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b><br>{{ cert.issuer }}{% if cert.date != "" %}, {{ cert.date }}{% endif %}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
+    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b>{% if cert.issuer != "" %}<br>{{ cert.issuer }}{% endif %}{% if cert.date != "" %}, {{ cert.date }}{% endif %}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
   </ul>
 
   <h2>(Writing)</h2>

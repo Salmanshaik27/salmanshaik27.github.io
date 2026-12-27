@@ -9,6 +9,7 @@ nav: contact
   <p class="crumb">(Contact)</p>
   <h1>Let's talk.</h1>
   <p class="lead">{{ c.status }}. I reply to every message.</p>
+  <div data-form="contact" hidden></div>
   <ul class="rows links big">
     {% if c.email != "" %}<li><a href="mailto:{{ c.email }}"><b>Email</b><span>{{ c.email }}</span></a></li>{% endif %}
     {% if c.phone != "" %}<li><a href="tel:{{ c.phone | remove: ' ' }}"><b>Phone</b><span>{{ c.phone }}</span></a></li>{% endif %}
@@ -19,3 +20,4 @@ nav: contact
   </ul>
   <p class="note">Based in {{ c.location }}. Time zone: Central European Time.</p>
 </article>
+<script src="{{ '/assets/js/forms.js' | relative_url }}" defer></script>
