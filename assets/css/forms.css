@@ -1,16 +1,23 @@
-/* Contact form and suggestion box, loaded by assets/js/forms.js */
-.sform{max-width:680px;margin:22px auto 26px;padding:20px;text-align:left;background:#fff;border:2px solid #1d1b18;box-shadow:5px 5px 0 #1d1b18}
+/* Contact form, loaded by assets/js/forms.js */
+.sform{max-width:680px;margin:22px auto 26px;padding:20px;text-align:left;color:#1d1b18;background:#fff;border:2px solid #1d1b18;box-shadow:5px 5px 0 #1d1b18}
 .sform label{display:block;margin:0 0 6px;font-weight:700;font-size:15px}
-.sform label small{font-weight:400;color:#5f5a52}
-.sform input:not(.trap),.sform textarea{display:block;width:100%;box-sizing:border-box;margin:0 0 16px;padding:12px;font:inherit;font-size:16px;color:#1d1b18;background:#fbf8f1;border:2px solid #1d1b18;border-radius:0}
+.sform input:not(.trap):not([type=radio]),.sform textarea{display:block;width:100%;box-sizing:border-box;margin:0 0 16px;padding:12px;font:inherit;font-size:16px;color:#1d1b18;background:#fbf8f1;border:2px solid #1d1b18;border-radius:0}
 .sform textarea{resize:vertical;min-height:120px}
-.sform input:focus-visible,.sform textarea:focus-visible{outline:3px solid #7cb8ff;outline-offset:1px}
+.sform input:focus-visible,.sform textarea:focus-visible{outline:3px solid #0a5cb8;outline-offset:1px}
 .sform .two{display:grid;gap:0 16px}
 @media(min-width:640px){.sform .two{grid-template-columns:1fr 1fr}}
 .sform .trap{position:absolute;left:-9999px}
 .sform button[disabled]{opacity:.6;cursor:wait}
 .sform .fmsg{margin:14px 0 0;font-weight:700;font-size:16px}
 .sform .fmsg:empty{display:none}
-.sform .fmsg.ok{padding:12px;background:#7ed6a5}
+.sform .fmsg.ok{padding:12px;background:#1d1b18;color:#fff}
 .sform .fmsg.bad{padding:12px;background:#ffd23f}
-.sform .fnote{margin:14px 0 0;font-size:13px;line-height:1.5;color:#5f5a52}
+.sform fieldset{margin:0 0 16px;padding:0;border:0}
+.sform legend{margin:0 0 8px;padding:0;font-weight:700;font-size:15px}
+.sform .picks{display:flex;flex-wrap:wrap;gap:10px}
+.sform .pick{position:relative;margin:0;font-weight:600}
+.sform .pick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.sform .pick span{display:block;padding:11px 14px;border:2px solid #1d1b18;background:#fff}
+.sform .pick input:checked+span{background:#ffd23f}
+.sform .pick input:focus-visible+span{outline:3px solid #0a5cb8;outline-offset:2px}
+.sform .send,.talk .sform .send{background:#d3261b;color:#fff;border-color:#1d1b18}

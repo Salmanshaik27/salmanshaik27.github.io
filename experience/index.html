@@ -15,7 +15,7 @@ nav: about
     <div><b>{{ c.study_projects | size }}</b><span>projects during my studies</span></div>
     <div><b>2</b><span>published research papers</span></div>
     {% assign indep = projects | where: "solo", true %}<div><b>{{ indep | size }} + {{ site.posts | size }}</b><span>own studies and published articles</span></div>
-    {% assign done = c.certifications | where: "status", "Completed" %}<div><b>{{ done | size }}</b><span>certificates completed</span></div>
+    {% assign done = c.certifications | where: "status", "Completed" %}<div><b>{{ done | size }}</b><span>certificates</span></div>
   </div>
 
   <h2>Projects during my studies</h2>
@@ -25,7 +25,7 @@ nav: about
       <header>
         <p class="when">{{ sp.when }}</p>
         <h3>{{ sp.title }}</h3>
-        <span class="tagpill{% if sp.status == 'Ongoing' %} on{% endif %}">{{ sp.status }}</span>
+        {% if sp.status == 'Ongoing' %}<span class="tagpill on">Ongoing</span>{% endif %}
       </header>
       <p class="sp-context">{{ sp.context }}</p>
       <dl>
@@ -58,7 +58,7 @@ nav: about
 
   <h2>Certifications</h2>
   <ul class="rows">
-    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b>{% if cert.issuer != "" %}<br>{{ cert.issuer }}{% endif %}{% if cert.date != "" %}, {{ cert.date }}{% endif %}</span><em class="{% if cert.status == 'In progress' %}prog{% endif %}">{{ cert.status }}</em></li>{% endfor %}
+    {% for cert in c.certifications %}<li><span><b>{{ cert.name }}</b>{% if cert.issuer != "" %}<br>{{ cert.issuer }}{% endif %}{% if cert.date != "" %}, {{ cert.date }}{% endif %}</span>{% if cert.status != 'Completed' %}<em class="prog">{{ cert.status }}</em>{% endif %}</li>{% endfor %}
   </ul>
 
   <h2>Writing</h2>

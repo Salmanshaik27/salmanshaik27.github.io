@@ -1,0 +1,22 @@
+---
+layout: frame
+title: Privacy
+description: "What happens to your data when you visit salmanshaik.ch or send Salman Shaik a message."
+nav: privacy
+---
+{% assign c = site.data.content %}
+<article class="article">
+  <p class="crumb">Privacy</p>
+  <h1>What happens to your data</h1>
+  <p class="lead">I run this website myself. I don't use cookies, ads or visitor statistics.</p>
+  <div class="prose">
+    <h2>When you send me a message</h2>
+    <p>The contact form sends your name, your email and your message to my inbox. I only use them to read and answer your message.</p>
+    <p>The form runs through a service called Web3Forms, which is operated from India and also uses servers in other countries. It keeps a copy of your message for up to three years, together with technical details such as your IP address, your browser, the time and the page you came from. You can read more in the <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Web3Forms privacy policy</a>. If you don't want to use the form, you can simply write me an email.</p>
+    <h2>When you visit the site</h2>
+    <p>The site is hosted on GitHub Pages. GitHub logs the IP addresses of visitors for security reasons, as explained in the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener">GitHub Pages documentation</a>. Pages with interactive charts also load a chart library from Cloudflare.</p>
+    <h2>Your rights</h2>
+    <p>You can ask me at any time what I have saved about you, or ask me to delete it. Write to <a href="mailto:{{ c.email }}">{{ c.email }}</a>.</p>
+    <p>{{ c.name }}, {{ c.location }}. Last updated on 27 December 2026.</p>
+  </div>
+</article>

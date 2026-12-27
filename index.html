@@ -21,13 +21,12 @@
 {"@type":"Person","@id":"https://salmanshaik.ch/#person","name":"Salman Shaik","url":"https://salmanshaik.ch/","image":"https://salmanshaik.ch/assets/img/profile.jpg","description":"MSc Business Administration student at HSLU Lucerne with a Computer Science degree, focused on digital and AI transformation, organisational change management and consulting. Open to internships and working student roles in Switzerland.","address":{"@type":"PostalAddress","addressLocality":"Lucerne","addressCountry":"CH"},"affiliation":{"@type":"CollegeOrUniversity","name":"Lucerne University of Applied Sciences and Arts (HSLU)"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Presidency University, Bengaluru"},"knowsAbout":["Digital transformation","AI transformation","AI and workforce transformation","Organisational change management","ERP transformation (SAP S/4HANA)","Consulting","Strategy","Stakeholder management","Project management","Market and competitor analysis","Market entry and pricing strategy","Business process analysis","Data analysis","Power BI","Qualitative research"],"knowsLanguage":[{"@type":"Language","name":"English","alternateName":"en"},{"@type":"Language","name":"German","alternateName":"de"},{"@type":"Language","name":"Telugu","alternateName":"te"},{"@type":"Language","name":"Hindi","alternateName":"hi"}],"sameAs":["https://www.linkedin.com/in/salmanshaik27","https://github.com/Salmanshaik27"],"jobTitle":"MSc Business Administration student","homeLocation":{"@type":"City","name":"Lucerne","containedInPlace":{"@type":"Country","name":"Switzerland"}},"memberOf":{"@type":"Organization","name":"Erasmus Student Network (ESN) Lucerne"},"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Bachelor of Technology in Computer Science & Engineering (IoT)","credentialCategory":"degree","recognizedBy":{"@type":"CollegeOrUniversity","name":"Presidency University, Bengaluru"}},{"@type":"EducationalOccupationalCredential","name":"McKinsey.org Forward Program","credentialCategory":"certificate","recognizedBy":{"@type":"Organization","name":"McKinsey.org"}}],"seeks":{"@type":"Demand","name":"Internship or working student position in consulting, strategy, digital transformation or change management","areaServed":{"@type":"Country","name":"Switzerland"}}}
 ]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+<link rel="preload" href="/assets/fonts/inter-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/font.css">
 <style>
 :root{
   --paper:#fbf8f1; --line:#e6e0d2; --ink:#1d1b18; --muted:#5f5a52;
-  --red:#e2453c; --red-text:#c2322a; --yellow:#ffd23f;
+  --red:#d3261b; --red-text:#c02217; --li:#0a5cb8; --yellow:#ffd23f;
   --card:#ffffff; --shadow:0 10px 24px rgba(40,30,10,.14);
   --sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   color-scheme: light;
@@ -76,9 +75,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:12px 20px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s, box-shadow .15s;cursor:pointer;font-family:var(--sans)}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.cv,.talk .btn{color:var(--ink)}
 .btn.cv{background:var(--yellow)}
+.talk .btn.li{color:#fff}
 .btn.dark{background:var(--ink);color:#fff}
-.btn.li,.nav a.nav-li{background:#0a66c2;color:#fff}
+.btn.talk-btn{background:var(--red);color:#fff}
+.btn.li,.nav a.nav-li{background:var(--li);color:#fff}
 .name .nm2{background:var(--ink)}
 @media(max-width:599px){.nav .nav-s,.nav .nav-w{display:none}.nav{gap:4px}.nav a{padding:5px 7px;font-size:12px}.top .wrap{gap:8px}.fab{width:62px!important;height:62px!important;font-size:15px!important}}
 
@@ -129,6 +131,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .wgrid{display:grid;gap:18px;margin-top:22px}
 @media(min-width:860px){.wgrid{grid-template-columns:repeat(3,1fr)}}
 .wcard{display:flex;flex-direction:column;border:2px solid var(--ink);background:#fff;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .15s, box-shadow .15s;min-width:0}
+.wcard.top1{background:var(--yellow)}
+.wcard.top1 p,.wcard.top1 .kind,.wcard.top1 .more{color:var(--ink)}
+.wcard.top1 .badge{background:var(--ink);color:#fff}
 .wcard:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
 .wcard .in{padding:18px;flex:1;display:flex;flex-direction:column;align-items:flex-start}
 .kind{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
@@ -209,7 +214,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .card .by{margin:-2px 0 8px;font-weight:700;font-size:15px}
 .cards.one{grid-template-columns:1fr}
 /* contact */
-.talk{text-align:center;padding-bottom:120px}
+.talk{text-align:center;padding-block:72px 110px;background:var(--ink);color:#fff}
+.talk .btn{box-shadow:none;border-color:#fff}
+.talk .btn:hover{box-shadow:none}
+.talk .note{color:var(--yellow)}
 .talk h2{font-size:clamp(38px,8vw,68px)}
 .talk .btns{justify-content:center}
 .mail{font-weight:700;font-size:18px;user-select:all;word-break:break-all}
@@ -270,7 +278,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       <div class="btns">
         <a class="btn cv" href="assets/files/salman_shaik_CV.pdf" download>Download my CV</a>
         <a class="btn li" href="https://www.linkedin.com/in/salmanshaik27" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
-        <a class="btn dark" href="#talk">Let's talk →</a>
+        <a class="btn talk-btn" href="#talk">Let's talk →</a>
       </div>
     </div>
     <figure class="pol reveal">
@@ -300,7 +308,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <p class="note">Projects and case studies</p>
     <h2>Selected work</h2>
     <div class="wgrid">
-      <a class="wcard reveal" href="/blog/ai-and-workforce-transformation/"><div class="in"><span class="kind">Case study <span class="badge">New</span></span><h3>AI and workforce transformation</h3><p>My advice to leadership teams, with adidas, IKEA, Klarna and my own research.</p><span class="more">Read more →</span></div></a>
+      <a class="wcard top1 reveal" href="/blog/ai-and-workforce-transformation/"><div class="in"><span class="kind">Case study <span class="badge">New</span></span><h3>AI and workforce transformation</h3><p>My advice to leadership teams, with adidas, IKEA, Klarna and my own research.</p><span class="more">Read more →</span></div></a>
       <a class="wcard reveal" href="https://salmanshaik.ch/work/change-management-digital-transformation/"><div class="in"><span class="kind">MSc consulting project</span><h3>Change management in a stalling SAP S/4HANA transformation</h3><p>Where a Swiss organisation's transformation was failing, and what to do next.</p><span class="more">Read more →</span></div></a>
       <a class="wcard reveal" href="https://salmanshaik.ch/work/sme-consulting/"><div class="in"><span class="kind">MSc consulting project</span><h3>Market entry strategy for an SME's new products</h3><p>Market analysis and pricing strategy for a real Swiss client.</p><span class="more">Read more →</span></div></a>
     </div>
@@ -429,7 +437,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
     <div class="cards one">
       <div class="card reveal"><h3>AI &amp; Workforce Transformation</h3><p class="by">Open elective, HSLU</p><p>I chose it to study more about what AI means for organisations and the people who work in them.</p></div>
     </div>
-    <h3 class="certh"><span class="tag done">Completed</span></h3>
+    <h3 class="certh"><span class="tag done">Finished courses</span></h3>
     <div class="cards three">
       <div class="card reveal"><h3>McKinsey.org Forward Program</h3><p class="by">December 2026</p><p>Structured problem solving, communication, digital and AI. I took it to learn, boost my skills and reflect on myself.</p></div>
       <div class="card reveal"><h3>AI-Powered Performance Ads</h3><p class="by">Google Skillshop</p><p>How AI is used to plan and run ads that perform.</p></div>
@@ -439,19 +447,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 </section>
 
 <!-- 8. CONTACT -->
-<section id="suggest" hidden>
-  <div class="wrap">
-    <p class="note">Help me grow</p>
-    <h2>Drop your suggestions</h2>
-    <p class="lead">What could I do to grow in my career? Maybe a skill to learn, a person to talk to or a field to look into. Type it here and send it, it comes straight to my email.</p>
-    <div data-form="suggest" hidden></div>
-  </div>
-</section>
-
 <section id="talk" class="talk">
   <div class="wrap">
     <h2>Let's talk</h2>
-    <p class="lead" style="margin:8px auto 18px">Open to internships and working student roles in consulting, strategy and digital transformation in Switzerland. The fastest way to reach me is LinkedIn or email.</p>
+    <p class="lead" style="margin:8px auto 18px">Open to internships and working student roles in consulting, strategy and digital transformation in Switzerland. And if you have a suggestion for my career, maybe a skill to learn or a person to talk to, I'd love to hear it.</p>
     <div data-form="contact" hidden></div>
     <p class="mail">salluhshyc@gmail.com <button class="btn" id="copy" style="min-height:36px;padding:6px 12px;font-size:14px;margin-left:6px" type="button">Copy</button></p>
     <p class="note" style="margin:22px 0 10px">Find me here</p>
@@ -467,7 +466,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <span>© Salman Shaik · Lucerne, Switzerland</span>
-    <span><a href="/experience/">Experience</a> · <a href="/work/">Work</a> · <a href="/blog/">Blog</a> · <a href="https://salmanshaik.ch/data/">Data</a> · <a href="https://www.linkedin.com/in/salmanshaik27" target="_blank" rel="noopener">LinkedIn</a></span>
+    <span><a href="/experience/">Experience</a> · <a href="/work/">Work</a> · <a href="/blog/">Blog</a> · <a href="https://salmanshaik.ch/data/">Data</a> · <a href="/privacy/">Privacy</a> · <a href="https://www.linkedin.com/in/salmanshaik27" target="_blank" rel="noopener">LinkedIn</a></span>
   </div>
 </footer>
 
@@ -555,6 +554,6 @@ $('#copy').addEventListener('click',async e=>{try{await navigator.clipboard.writ
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12}):null;
 document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
 </script>
-<script src="/assets/js/forms.js?v=2" defer></script>
+<script src="/assets/js/forms.js?v=3" defer></script>
 </body>
 </html>

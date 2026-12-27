@@ -1,8 +1,8 @@
 /* Theme: same look as the home page (cream paper, Inter everywhere, ink borders, red and yellow accents).
    Loaded after site.css on every inner page. */
 :root{
-  --ink:#1d1b18; --mid:#5f5a52; --soft:#8f897e; --line:#e6e0d2; --paper:#fbf8f1;
-  --accent:#e2453c; --red:#e2453c; --yellow:#ffd23f;
+  --ink:#1d1b18; --mid:#5f5a52; --soft:#6b655b; --line:#e6e0d2; --paper:#fbf8f1;
+  --accent:#d3261b; --red:#d3261b; --yellow:#ffd23f;
   --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
   --serif:var(--sans);
   --inset-x:0px; --inset-y:0px;
@@ -139,7 +139,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .lf-body figcaption .credit{display:block}
 
 /* LinkedIn in the menu and buttons */
-.tb-nav .nav-li,.btn.li{background:#0a66c2;color:#fff}
+.tb-nav .nav-li,.btn.li{background:#0a5cb8;color:#fff}
 .tb-nav .nav-li:hover,.btn.li:hover{background:#004182;color:#fff}
 @media(max-width:599px){.tb-nav .nav-s,.tb-nav .nav-w{display:none}.tb-nav{gap:4px}.tb-nav a{padding:5px 7px;font-size:12px}.tb-in{gap:8px}}
 
@@ -166,3 +166,4 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .prose blockquote.labeled .lab{color:var(--red)}
 
 button,input,textarea,select{font-family:inherit}
+.pg.next span{color:#fff}
