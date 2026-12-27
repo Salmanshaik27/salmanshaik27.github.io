@@ -159,3 +159,4 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* smaller floating buttons on phones, so they cover less text */
 @media(max-width:599px){.tb-fab{width:62px;height:62px;font-size:15px;border-width:2px}.tb-fab small{font-size:9px;margin-top:2px}.tb-back{display:none}}
+@media(max-width:700px){.wgrid.work-page .wcard-cover{padding-left:9px;padding-right:6px}.wgrid.work-page .wcard-stat{font-size:14.5px;hyphens:none;overflow-wrap:normal}.wgrid.work-page .wcard-statlab{font-size:12px}}
