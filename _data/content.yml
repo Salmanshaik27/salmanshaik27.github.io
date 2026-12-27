@@ -70,13 +70,9 @@ languages:
   - name: "German"
     level: "A2, working towards B1"
 
-traits:
-  - title: "Optimistic"
-    text: "I look at the bright side first, then work out how to fix the bad side. Instead of focusing on the problem, I **focus on the solution**."
-  - title: "Always improving"
-    text: "Self-improvement is what I follow. **No matter how good I am, I can always improve.**"
-  - title: "Social"
-    text: "I love meeting new people, having meaningful conversations, and sharing opinions on a broad range of topics."
+how_i_work:
+  - "I like to think things through, and sometimes I even overthink. What happens if one step goes wrong? Does this really solve the problem, or does it just move it somewhere else?"
+  - "I also care about the people in a project. A new tool or a new strategy only works if the people using it are on board. In my teams, I usually take care of the planning and the data."
 
 community: "I am a member of the **Erasmus Student Network (ESN) Lucerne**. I started the Media Club to bring photographers together, and we're working towards workshops and events next semester. Working with ESN is one of my best experiences: we help exchange, full-time and local students make their life in Lucerne easier, by organising **trips, events and gatherings** where they make friends."
 
@@ -155,18 +151,11 @@ study_projects:
 # ---------------------------------------------------------------------
 #  3. WHAT I BRING AND WHAT I AM LOOKING FOR
 # ---------------------------------------------------------------------
-# "What I bring": left empty for now. Add lines like the ones below later.
+# "What I bring": one line for each paragraph.
 bring:
-  - title: "Strategy and technology in one profile"
-    text: "A Bachelor's in Computer Science and Engineering, followed by a **deliberate move into business**. I understand both what a business should change and what it takes to build the tools that make the change stick."
-  - title: "Hands-on consulting work"
-    text: "In my consulting projects I **interviewed stakeholders, mapped organisational barriers and process gaps** and presented the results to clients so they could act on them."
-  - title: "Data and structure"
-    text: "**Power BI dashboards** from official data, structured problem solving, clear work packages and visible milestones. I am also **working towards my Professional Scrum Master (PSM I)**."
-  - title: "Careful use of AI"
-    text: "I use AI to speed up research and structure data, and **I check every output**, because accuracy matters more than speed when a client relies on the result."
-  - title: "Thinking past the launch"
-    text: "Coming from computer science, I analyse edge cases on purpose. **Even after a solution is implemented, I monitor how it performs** and map alternative scenarios to keep it stable."
+  - "I understand the technical side and the business side, so I can talk to both."
+  - "I like to think things through, and sometimes I even overthink. What happens if one step goes wrong? Does this really solve the problem, or does it just move it somewhere else?"
+  - "I also care about the people in a project. A new tool or a new strategy only works if the people using it are on board. In my teams, I usually take care of the planning and the data."
 
 motive: "Many firms advise on strategy, and many implement technology. Far fewer take responsibility for **making the two work together**, and that gap is where most transformations succeed or fail."
 

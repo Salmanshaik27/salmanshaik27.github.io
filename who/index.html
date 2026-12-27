@@ -36,9 +36,7 @@ nav: about
   </ul>
 
   <h2>How I work</h2>
-  <div class="traits">
-    {% for t in c.traits %}<section><h3>{{ t.title }}</h3>{{ t.text | markdownify }}</section>{% endfor %}
-  </div>
+  <div class="story">{% for p in c.how_i_work %}{{ p | markdownify }}{% endfor %}</div>
 
   <h2>Community</h2>
   <div class="story">{{ c.community | markdownify }}</div>
