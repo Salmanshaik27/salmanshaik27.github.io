@@ -2,7 +2,7 @@
    While LIVE is false it only shows on a link that ends with ?formtest, for testing.
    The key is the Web3Forms access key. It is made to be public and only allows sending to the inbox it belongs to. */
 (function () {
-  const LIVE = false;
+  const LIVE = false; // when this becomes true, also set form_live to true in privacy/index.html
   const FORM_KEY = '45def943-f0c3-4f77-ada1-ce006c6487a2';
   const ENDPOINT = 'https://api.web3forms.com/submit';
   const EMAIL = 'salluhshyc@gmail.com';
@@ -20,7 +20,7 @@
 
   const FIELDS =
     '<fieldset><legend>What is it about?</legend><div class="picks">' +
-    topic('Work or project', true) + topic('A suggestion for your career') + '</div></fieldset>' +
+    topic('Opportunity', true) + topic('Networking') + topic('Advice or feedback') + '</div></fieldset>' +
     `<div class="two"><div>${field('f-name', 'name', 'Your name', 'type="text" autocomplete="name" maxlength="100"')}</div>` +
     `<div>${field('f-email', 'email', 'Your email', 'type="email" autocomplete="email" maxlength="150"')}</div></div>` +
     '<label for="f-message">Your message</label><textarea id="f-message" name="message" rows="6" maxlength="4000" required></textarea>';

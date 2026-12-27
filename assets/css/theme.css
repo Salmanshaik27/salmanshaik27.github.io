@@ -167,3 +167,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 button,input,textarea,select{font-family:inherit}
 .pg.next span{color:#fff}
+/* same red CV button and small-phone menu as on the home page */
+.tb-fab{background:#d3261b;color:#fff}
+.tb-fab:hover{background:var(--ink)}
+@media(max-width:389px){.tb-nav{gap:3px}.tb-nav a{padding:5px 5px;font-size:11px}}

@@ -82,7 +82,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn.talk-btn{background:var(--red);color:#fff}
 .btn.li,.nav a.nav-li{background:var(--li);color:#fff}
 .name .nm2{background:var(--ink)}
-@media(max-width:599px){.nav .nav-s,.nav .nav-w{display:none}.nav{gap:4px}.nav a{padding:5px 7px;font-size:12px}.top .wrap{gap:8px}.fab{width:62px!important;height:62px!important;font-size:15px!important}}
+@media(max-width:599px){.nav .nav-s,.nav .nav-w{display:none}.nav{gap:4px}.nav a{padding:5px 7px;font-size:12px}.top .wrap{gap:8px}}
 
 /* polaroid */
 .pol{background:#fff;padding:10px 10px 44px;box-shadow:var(--shadow);position:relative;transition:transform .25s ease}
@@ -225,10 +225,23 @@ footer{border-top:2px solid var(--ink);padding-block:18px;font-size:14px;color:v
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
 
 /* floating CV */
-.fab{font-weight:900;position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;width:84px;height:84px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:18px;line-height:1}
-.fab small{font-family:var(--sans);font-size:11px;font-weight:700;margin-top:4px}
-.fab:hover{background:#fff}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;width:118px;height:118px;border-radius:50%;background:#d3261b;color:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-family:var(--sans);line-height:1;transition:width .25s,height .25s,background .15s}
+.fab b{font-weight:900;font-size:34px;letter-spacing:-.02em;margin:4px 0 5px}
+.fab span{font-weight:700;font-size:15px}
+.fab:hover{background:var(--ink)}
+.fab:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+/* after the first screen it gets smaller, so it covers less text */
+.fab.small{width:76px;height:76px}
+.fab.small b{font-size:24px;margin:0 0 3px}
+.fab.small span{font-size:12px}
+.fab.small .dl{display:none}
+@media(max-width:599px){.fab{width:94px;height:94px}.fab b{font-size:27px}.fab span{font-size:13px}.fab.small{width:62px;height:62px}.fab.small b{font-size:20px;margin:0 0 2px}.fab.small span{font-size:11px}}
+/* on phones the big button sits beside the name and the small one follows after the first screen */
+.name-row{position:relative}
+.fab.in-hero{display:none}
+@media(max-width:599px){.fab.in-hero{display:flex;position:absolute;right:4px;bottom:-34px;z-index:1}.name-row{margin-bottom:44px}.fab.floating:not(.small){display:none}}
+@media(max-width:389px){.nav{gap:3px}.nav a{padding:5px 5px;font-size:11px}.fab.in-hero{width:84px;height:84px;bottom:-46px}.fab.in-hero b{font-size:24px;margin:2px 0 3px}.fab.in-hero span{font-size:12px}.name-row{margin-bottom:54px}}
+@media(prefers-reduced-motion:reduce){.fab{transition:none}html{scroll-behavior:auto}}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(20,18,15,.94);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) 12px max(16px,env(safe-area-inset-bottom,0px))}
@@ -267,7 +280,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
   <div class="wrap hero-grid">
     <div>
       <p class="hello">Hi, my name is</p>
-      <h1 class="name"><span>Salman</span> <span class="nm2">Shaik</span></h1>
+      <div class="name-row">
+        <h1 class="name"><span>Salman</span> <span class="nm2">Shaik</span></h1>
+        <a class="fab in-hero" href="assets/files/salman_shaik_CV.pdf" download aria-label="Download my CV as a PDF"><span class="dl">Download</span><b>CV</b><span>PDF ↓</span></a>
+      </div>
       <p class="lead">Master's student in Business Administration at HSLU with a Computer Science background. My focus is digital and AI transformation, organisational change management and consulting.</p>
       <div class="tags">
         <span class="tag">Digital &amp; AI transformation</span>
@@ -450,7 +466,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 <section id="talk" class="talk">
   <div class="wrap">
     <h2>Let's talk</h2>
-    <p class="lead" style="margin:8px auto 18px">Open to internships and working student roles in consulting, strategy and digital transformation in Switzerland. And if you have a suggestion for my career, maybe a skill to learn or a person to talk to, I'd love to hear it.</p>
+    <p class="lead" style="margin:8px auto 18px">Open to internships and working student roles in consulting, strategy and digital transformation in Switzerland. Write to me about an opportunity, to network, or to give me advice and constructive feedback.</p>
     <div data-form="contact" hidden></div>
     <p class="mail">salluhshyc@gmail.com <button class="btn" id="copy" style="min-height:36px;padding:6px 12px;font-size:14px;margin-left:6px" type="button">Copy</button></p>
     <p class="note" style="margin:22px 0 10px">Find me here</p>
@@ -470,7 +486,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
   </div>
 </footer>
 
-<a class="fab" href="assets/files/salman_shaik_CV.pdf" download aria-label="Download my CV">CV<small>PDF</small></a>
+<a class="fab floating" href="assets/files/salman_shaik_CV.pdf" download aria-label="Download my CV as a PDF"><span class="dl">Download</span><b>CV</b><span>PDF ↓</span></a>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
   <button class="x" id="lbx" aria-label="Close">✕</button>
@@ -540,6 +556,8 @@ function openGroup(g,b){
   $('#phint').hidden=!g.items.length;s.hidden=!g.items.length;s.scrollLeft=0;
   $('#panel').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
+const fab=$('.fab.floating'),fabSize=()=>fab.classList.toggle('small',scrollY>innerHeight*.5);
+addEventListener('scroll',fabSize,{passive:true});fabSize();
 const lb=$('#lb');
 function show(){const [f,c]=cur.items[idx];$('#lbimg').src=H+f+'.jpg';$('#lbimg').alt=c;$('#lbcap').textContent=c+'  ·  '+(idx+1)+'/'+cur.items.length;const one=cur.items.length<2;$('#lbp').hidden=one;$('#lbn').hidden=one}
 function openLb(i){idx=i;show();lb.hidden=false;document.body.style.overflow='hidden'}
@@ -554,6 +572,6 @@ $('#copy').addEventListener('click',async e=>{try{await navigator.clipboard.writ
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12}):null;
 document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
 </script>
-<script src="/assets/js/forms.js?v=3" defer></script>
+<script src="/assets/js/forms.js?v=4" defer></script>
 </body>
 </html>
