@@ -53,7 +53,7 @@ Before a company buys a tool, leaders ask if it is worth it. The employees have 
 | Will it save costs? | How does it help me in my tasks? |
 | Will it return the investment? | What if I can't adjust to it? |
 
-**What happened at adidas.** An earlier AI tool for their engineers went badly, and 90% of the developers said they were losing time fixing problems ([The New Stack](https://thenewstack.io/how-adidas-drives-engineering-success-including-with-genai/)). At the start of 2024 they tried again with GitHub Copilot, but this time as a three-month pilot with 500 engineers. 91% of them found it useful ([same article](https://thenewstack.io/how-adidas-drives-engineering-success-including-with-genai/)). Six months later around 700 developers were using it every day, which is about 85% of their engineering organisation ([same article](https://thenewstack.io/how-adidas-drives-engineering-success-including-with-genai/)).
+**What happened at adidas.** An earlier AI tool for their engineers went badly, and 90% of the developers who used it said they were losing time fixing problems ([The New Stack](https://thenewstack.io/how-adidas-drives-engineering-success-including-with-genai/)). At the start of 2024 they tried again with GitHub Copilot, but this time as a three-month pilot with 500 engineers. 91% of them found it useful ([same article](https://thenewstack.io/how-adidas-drives-engineering-success-including-with-genai/)). Six months later around 700 developers were using it every day, which is about 85% of their engineering organisation ([same article](https://thenewstack.io/how-adidas-drives-engineering-success-including-with-genai/)).
 
 Their tech leader Fernando Cornago said that if you push a tool on engineers, "they will find a way not to use it" ([same article](https://thenewstack.io/how-adidas-drives-engineering-success-including-with-genai/)).
 
@@ -67,15 +67,15 @@ Their tech leader Fernando Cornago said that if you push a tool on engineers, "t
 
 People being planned too late is one of the biggest. In a study of 200 companies, 75% named it as a problem ([Horváth](https://www.horvath-partners.com/en/press/detail/study-shows-sap-s-4hana-transformations-rarely-go-as-planned-60-percent-exceed-budget-and-schedule-two-thirds-dissatisfied-with-result-quality)).
 
-**What Prosci found.** They asked more than 2,600 people who work in change management about their projects. Among those with excellent change management 88% said their project met or exceeded its goals, and among those with poor change management it was only 13% ([Prosci](https://www.prosci.com/blog/the-correlation-between-change-management-and-project-success)).
+**What Prosci found.** They asked more than 2,600 people who work in change management about their projects. 88% of the practitioners with excellent change management said their project met or exceeded its goals. Among the practitioners with poor change management it was only 13% ([Prosci](https://www.prosci.com/blog/the-correlation-between-change-management-and-project-success)).
 
 **What I take from it.** SAP is not AI, but the situation for the employee is the same. Something new arrives and they have to change how they work. So I would have change management in the room when the decision is made and not after the tool has been bought. People need to hear why the change is needed, what changes in their role and what stays the same. They also need somebody who takes their questions back to the leaders.
 
 ## 3. Give learning and development a real role
 
-**What happened at IKEA.** Ingka Group is the largest IKEA retailer. Its AI chatbot Billie handled about 47% of the customer queries to its call centres over two years ([RTÉ](https://www.rte.ie/news/business/2023/0613/1388839-ikea-to-hand-more-customers-queries-to-ai-bot-billie), [Ingka Group](https://www.ingka.com/?p=157577)). Since 2021 they have trained 8,500 call centre employees as interior design advisers ([RTÉ](https://www.rte.ie/news/business/2023/0613/1388839-ikea-to-hand-more-customers-queries-to-ai-bot-billie)).
+**What happened at IKEA.** Ingka Group is the largest IKEA retailer. Its AI chatbot Billie handled about 47% of the customer queries to its call centres over two years ([RTÉ](https://www.rte.ie/news/business/2023/0613/1388839-ikea-to-hand-more-customers-queries-to-ai-bot-billie), [Ingka Group](https://www.ingka.com/?p=157577)). Between 2021 and 2023 Ingka reskilled 8,500 call centre employees, for example as interior design advisers ([RTÉ](https://www.rte.ie/news/business/2023/0613/1388839-ikea-to-hand-more-customers-queries-to-ai-bot-billie), [Ingka Group](https://www.ingka.com/?p=157577)).
 
-Customers can now get design help by phone or video. That channel brought in €1.3 billion in the 2022 financial year, which was 3.3% of total sales, and Ingka wants to bring it to 10% ([RTÉ](https://www.rte.ie/news/business/2023/0613/1388839-ikea-to-hand-more-customers-queries-to-ai-bot-billie), [Ingka Group](https://www.ingka.com/?p=157577)).
+Customers can now get design help by phone or video. All of Ingka's remote sales together reached €1.3 billion in the 2022 financial year. That was 3.3% of total sales, and Ingka wants to bring it to 10% ([RTÉ](https://www.rte.ie/news/business/2023/0613/1388839-ikea-to-hand-more-customers-queries-to-ai-bot-billie), [Ingka Group](https://www.ingka.com/?p=157577)).
 
 **What I take from it.** The chatbot took over a large part of the questions and the people learned something that customers value more. That's what workforce transformation means to me. It only works if the learning and development team knows early which tasks will change, because then they can train people for the new ones. I would also make sure that everyone finishes the training and that people who struggle get more time and somebody to ask.
 
@@ -105,7 +105,8 @@ If a leadership team only has time for one thing, I would start with the pilot. 
 
 - These are three companies and I only used public information. I have not spoken to their employees for this case study.
 - Most of the company numbers come from the companies themselves. The adidas numbers come from their own engineers and were reported by a journalist.
-- The IKEA numbers show that the design channel was selling, but they don't prove that the training alone caused it.
+- The IKEA numbers show how much Ingka sold remotely, but they don't show how much of it came from the design advice or the training.
+- The IKEA numbers are from 2021 to 2023. In March 2026 Ingka announced that it would cut about 800 roles, mainly in its group functions, to simplify the organisation. The report doesn't name AI as a reason ([Retail Gazette](https://www.retailgazette.co.uk/blog/2026/03/ikea-ingka-cut-roles-too-complex/)).
 - Prosci sells change management training, and its study shows a connection and not a proof of cause.
 - In my SAP research I counted barriers from separate surveys. The chart shows how many of the six are organisational and not how many companies had them.
 
@@ -120,6 +121,7 @@ If a leadership team only has time for one thing, I would start with the pilot. 
 7. Klarna, [AI assistant handles two-thirds of customer service chats in its first month](https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/), February 2024
 8. Bloomberg via The Star, [Klarna rethinks AI cost-cutting plan with call for real people](https://thestar.com.my/tech/tech-news/2025/05/08/klarna-rethinks-ai-cost-cutting-plan-with-call-for-real-people), May 2025
 9. CMSWire, [Klarna CEO: We're giving AI more customer service work, not less](https://www.cmswire.com/contact-center/klarna-ceo-were-giving-ai-more-customer-service-work-not-less/), May 2025
+10. Retail Gazette, [report on the job cuts at Ingka](https://www.retailgazette.co.uk/blog/2026/03/ikea-ingka-cut-roles-too-complex/), March 2026
 
 ## I'm looking for my next role
 
