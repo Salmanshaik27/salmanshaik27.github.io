@@ -177,3 +177,4 @@ button,input,textarea,select{font-family:inherit}
 .points b{font-weight:800}
 @media(min-width:760px){.points{grid-template-columns:1fr 1fr}}
 @media(min-width:760px){.activities p:nth-child(3){grid-column:2;grid-row:1/3}.activities p:nth-child(2){grid-column:1}}
+@media(max-width:1279px){.tb-back{display:none}} /* it would cover the text */

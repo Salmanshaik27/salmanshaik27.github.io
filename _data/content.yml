@@ -65,6 +65,8 @@ languages:
     level: "Mother tongue"
   - name: "Hindi"
     level: "Mother tongue"
+  - name: "Dakhni"
+    level: "Mother tongue"
   - name: "English"
     level: "Fluent (C2)"
   - name: "German"
@@ -166,15 +168,13 @@ bring:
   - title: "Project coordination"
     text: "I set up the project plan, keep timelines and open tasks on track, and make sure everyone is on the same page."
 
-motive: "Many firms advise on strategy, and many implement technology. Far fewer take responsibility for **making the two work together**, and that gap is where most transformations succeed or fail."
-
-why: "I worked on a consulting project with a Swiss organisation where the new tools were in place, but people kept doing some of their old manual steps next to them. Since then I look at every transformation with one question: **does this change actually remove work, or does it just move it somewhere less visible?** That is why I want to work in consulting. I want to understand the real problem, find the solution and **guide the company and its people through it**, not just hand over slides."
+why: "I want to **understand the real problem, find the solution** and help put it into practice, and not just hand over slides. In my projects I analysed the data and interviewed stakeholders, because people often tell you things the numbers don't show. That is how I want to help organisations with a new strategy, an AI or digital tool, or a new way of working."
 
 looking:
   - title: "The role"
     text: "An **internship or working student position** in consulting, strategy, digital transformation or change management in Switzerland."
   - title: "When"
-    text: "**I am available right away**, alongside my studies."
+    text: "**I am available right away.**"
 
 
 # ---------------------------------------------------------------------
@@ -192,14 +192,14 @@ skills:
 - group: Digital tools
   items: Microsoft 365, PowerPoint, Excel, SharePoint, Power BI, AI tools, no-code tools
 - group: Languages
-  items: English (C2), German (A2, B1 in progress), Hindi and Telugu (native)
+  items: English (C2), German (A2, B1 in progress), Hindi, Telugu and Dakhni (native)
 experience:
 - title: "Independent researcher and author, salmanshaik.ch"
   where: "Lucerne, 2026 to today"
   text: "One 45-page individual study on why half of new Swiss companies close within five years, published with 12 sub-studies. Official data collected and cleaned, analysed in Power BI, documented with cited sources and interactive charts. New research added regularly."
 - title: "Member"
   where: "Erasmus Student Network (ESN) Lucerne, 09/2026 to today"
-  text: "Volunteer with the international student organisation in Lucerne, hosting events and workshops for exchange students. I started the Media Club to bring photographers together, and we're working towards workshops and events next semester."
+  text: "I'm part of this student organisation and international community. We host events, trips and workshops where international students can meet, network and feel at home in Lucerne. I started the Media Club to bring photographers together, and we're working towards workshops and events next semester."
 
 certifications:
 - name: McKinsey.org Forward Program

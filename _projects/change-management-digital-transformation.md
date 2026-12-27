@@ -54,15 +54,12 @@ We worked on it for three months as a student consulting team.
 
 ## What we found
 
-The technology was not the problem. The change was not reaching the people who had to work with it.
+We found four reasons why the transformation was stalling.
 
 - **The direction was not clear to everyone.**
 - **Departments worked in silos** and communication mostly went one way.
 - **The new tools did not fully fit** how people actually worked.
 - **Old manual steps kept running** next to the new system, just in case.
-
-> It was not a technical problem. It was an organisational change problem.
-{: .key}
 
 ## What I did
 
