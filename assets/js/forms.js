@@ -1,11 +1,12 @@
 /* Contact form and suggestion box (home page and /contact/).
-   Both stay hidden until FORM_KEY holds the Web3Forms access key.
-   The key is made to be public, it only allows sending to the inbox it belongs to. */
+   While LIVE is false they only show on a link that ends with ?formtest, for testing.
+   The key is the Web3Forms access key. It is made to be public and only allows sending to the inbox it belongs to. */
 (function () {
-  const FORM_KEY = '';
+  const LIVE = false;
+  const FORM_KEY = '45def943-f0c3-4f77-ada1-ce006c6487a2';
   const ENDPOINT = 'https://api.web3forms.com/submit';
   const EMAIL = 'salluhshyc@gmail.com';
-  if (!FORM_KEY) return;
+  if (!LIVE && !new URLSearchParams(location.search).has('formtest')) return;
 
   const css = document.createElement('link');
   css.rel = 'stylesheet';
