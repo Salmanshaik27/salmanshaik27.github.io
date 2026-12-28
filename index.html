@@ -10,6 +10,11 @@
 <meta property="og:description" content="Salman Shaik, HSLU Master's student in Lucerne at the intersection of business and technology. Open to internships and working student roles in consulting and strategy.">
 <meta property="og:image" content="https://salmanshaik.ch/assets/img/share.png">
 <link rel="canonical" href="https://salmanshaik.ch/">
+<link rel="alternate" hreflang="en" href="https://salmanshaik.ch/">
+<link rel="alternate" hreflang="de" href="https://salmanshaik.ch/de/">
+<link rel="alternate" hreflang="fr" href="https://salmanshaik.ch/fr/">
+<link rel="alternate" hreflang="it" href="https://salmanshaik.ch/it/">
+<link rel="alternate" hreflang="x-default" href="https://salmanshaik.ch/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salmanshaik.ch/">
 <meta property="og:site_name" content="Salman Shaik">
@@ -58,7 +63,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav::-webkit-scrollbar{display:none}
 .nav a{font-size:13px;font-weight:600;text-decoration:none;padding:5px 9px;white-space:nowrap;border:2px solid var(--ink);border-radius:999px;background:#fff}
 .nav a:hover{background:var(--yellow)}
-@media(max-width:479px){.hide-xs{display:none}}
+@media(max-width:1099px){.top .wrap{flex-wrap:wrap;row-gap:8px}.top .langs{order:1}.top .nav{order:2;width:100%}}
 @media(min-width:720px){.nav .hide-s{display:inline-block}}
 
 /* hero */
@@ -260,6 +265,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
 .lb .nx{right:calc(10px + env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%)}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease}
 .reveal.in{opacity:1;transform:none}
+/* language buttons */
+.langs{display:flex;flex-shrink:0;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:#fff}
+.langs a{font-size:13px;font-weight:700;line-height:1.6;text-decoration:none;padding:4px 9px;color:var(--ink)}
+.langs a+a{border-left:1px solid var(--line)}
+.langs a:hover{background:var(--yellow)}
+.langs a[aria-current]{background:var(--ink);color:#fff}
+.trnote{margin:0 auto;max-width:1100px;padding:8px 18px 0;font-size:13px}
 </style>
 </head>
 <body>
@@ -277,6 +289,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-bet
       <a class="nav-s" href="#talk">Contact</a>
       <a class="nav-li" href="https://www.linkedin.com/in/salmanshaik27" target="_blank" rel="me noopener">LinkedIn</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language"><a href="/" lang="en" hreflang="en" aria-current="true" title="English">EN</a><a href="/de/" lang="de" hreflang="de" title="Deutsch">DE</a><a href="/fr/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/it/" lang="it" hreflang="it" title="Italiano">IT</a></div>
   </div>
 </header>
 

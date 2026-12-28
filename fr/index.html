@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Salman Shaik | Conseil, transformation numérique &amp; IA, Lucerne</title>
+<meta content="cover" name="claude:viewport-fit-sides"/>
+<meta content="Salman Shaik, Master à la HSLU à Lucerne, à la croisée de l'entreprise et de la technologie. À la recherche d'un stage ou d'un poste d'étudiant en conseil et stratégie." name="description"/>
+<meta content="Salman Shaik" property="og:title"/>
+<meta content="Salman Shaik, Master à la HSLU à Lucerne, à la croisée de l'entreprise et de la technologie. À la recherche d'un stage ou d'un poste d'étudiant en conseil et stratégie." property="og:description"/>
+<meta content="https://salmanshaik.ch/assets/img/share.png" property="og:image"/>
+<link href="https://salmanshaik.ch/fr/" rel="canonical"/>
+<link href="https://salmanshaik.ch/" hreflang="en" rel="alternate"/>
+<link href="https://salmanshaik.ch/de/" hreflang="de" rel="alternate"/>
+<link href="https://salmanshaik.ch/fr/" hreflang="fr" rel="alternate"/>
+<link href="https://salmanshaik.ch/it/" hreflang="it" rel="alternate"/>
+<link href="https://salmanshaik.ch/" hreflang="x-default" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="https://salmanshaik.ch/fr/" property="og:url"/>
+<meta content="Salman Shaik" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+
+<link as="font" crossorigin="" href="/assets/fonts/inter-latin-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="/assets/css/font.css" rel="stylesheet"/>
+<style>
+:root{
+  --paper:#fbf8f1; --line:#e6e0d2; --ink:#1d1b18; --muted:#5f5a52;
+  --red:#d3261b; --red-text:#c02217; --li:#0a5cb8; --yellow:#ffd23f;
+  --card:#ffffff; --shadow:0 10px 24px rgba(40,30,10,.14);
+  --sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+button,input,textarea,select{font-family:inherit}
+[hidden]{display:none!important}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(18px, env(safe-area-inset-left, 0px));padding-right:max(18px, env(safe-area-inset-right, 0px))}
+section{padding-block:56px}
+h2{font-weight:800;font-size:clamp(28px,5.4vw,44px);line-height:1.08;margin:0 0 8px;letter-spacing:-.03em;text-wrap:balance}
+.note{font-size:15px;font-weight:600;line-height:1.3;color:var(--red-text);margin:0 0 6px}
+.lead{font-size:18px;max-width:62ch;margin:6px 0 0}
+
+/* top bar */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:30}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.brand{font-weight:900;font-size:17px;text-decoration:none;white-space:nowrap;flex-shrink:0}
+.brand b{background:var(--red);color:#fff;padding:0 6px}
+.nav{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;min-width:0}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:13px;font-weight:600;text-decoration:none;padding:5px 9px;white-space:nowrap;border:2px solid var(--ink);border-radius:999px;background:#fff}
+.nav a:hover{background:var(--yellow)}
+@media(max-width:1099px){.top .wrap{flex-wrap:wrap;row-gap:8px}.top .langs{order:1}.top .nav{order:2;width:100%}}
+@media(min-width:720px){.nav .hide-s{display:inline-block}}
+
+/* hero */
+.hero{padding-top:36px}
+.hero-grid{display:grid;gap:28px;align-items:center}
+@media(min-width:880px){.hero-grid{grid-template-columns:1.25fr .9fr}}
+.hello{font-size:18px;font-weight:600;margin:0}
+.name{font-weight:900;font-size:clamp(50px,14.5vw,112px);line-height:.95;margin:8px 0 16px;letter-spacing:-.04em;text-transform:uppercase}
+.name span{display:inline-block;background:var(--red);color:#fff;padding:4px 14px 6px;box-shadow:6px 6px 0 var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.tag{font-weight:700;font-size:15px;padding:8px 12px;border:2px solid var(--ink);background:#fff}
+.hero p.lead{font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:12px 20px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s, box-shadow .15s;cursor:pointer;font-family:var(--sans)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.cv,.talk .btn{color:var(--ink)}
+.btn.cv{background:var(--yellow)}
+.talk .btn.li{color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.talk-btn{background:var(--red);color:#fff}
+.btn.li,.nav a.nav-li{background:var(--li);color:#fff}
+.name .nm2{background:var(--ink)}
+@media(max-width:599px){.nav .nav-s,.nav .nav-w{display:none}.nav{gap:4px}.nav a{padding:5px 7px;font-size:12px}.top .wrap{gap:8px}}
+
+/* polaroid */
+.pol{background:#fff;padding:10px 10px 44px;box-shadow:var(--shadow);position:relative;transition:transform .25s ease}
+.pol img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#eee}
+.pol figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-size:15px;font-weight:600}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,210,63,.75)}
+.hero .pol{max-width:380px;margin:0 auto;transform:rotate(3deg)}
+.hero .pol img{object-position:50% 25%}
+.hero .pol:hover{transform:rotate(0) scale(1.02)}
+
+/* looking for */
+.cards{display:grid;gap:16px;margin-top:22px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.cards{grid-template-columns:repeat(4,1fr)}.cards.three{grid-template-columns:repeat(3,1fr)}}
+.card li+li{margin-top:8px}
+.card{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:18px;background:#fff;min-width:0}
+.card h3{font-weight:900;font-size:20px;margin:0 0 8px}
+.card p{margin:0}
+.card ul{margin:0;padding-left:18px}
+
+/* who */
+.who-grid{display:grid;gap:28px;margin-top:20px}
+@media(min-width:880px){.who-grid{grid-template-columns:.8fr 1.2fr}}
+.who-grid>.pol{transform:rotate(-2.5deg);max-width:390px;margin:0 auto}
+.who-grid .pol img{object-position:50% 20%}
+.why{background:#fff;border:2px solid var(--ink);padding:20px;box-shadow:5px 5px 0 var(--ink);margin-top:18px}
+.why h3{font-weight:900;font-size:22px;margin:0 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:2px solid var(--ink);background:#fff}
+
+/* story timeline */
+.timeline{position:relative;margin-top:26px;display:grid;gap:18px}
+.timeline::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:4px;background:var(--ink)}
+.step{position:relative;padding-left:44px}
+.step::before{content:"";position:absolute;left:5px;top:20px;width:22px;height:22px;border-radius:50%;border:4px solid var(--ink);background:var(--yellow)}
+.step .box{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:16px 18px;background:#fff}
+.when{font-weight:800;font-size:14px;letter-spacing:.03em;display:inline-block;background:var(--ink);color:#fff;padding:2px 8px;margin-bottom:6px}
+.step h3{margin:2px 0 4px;font-weight:800;font-size:20px;line-height:1.25}
+.step p{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.links a{font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red)}
+.links a:hover{background:var(--yellow)}
+.live{font-size:20px;color:var(--red-text);margin-left:6px}
+
+/* work */
+.wgrid{display:grid;gap:18px;margin-top:22px}
+@media(min-width:860px){.wgrid{grid-template-columns:repeat(3,1fr)}}
+.wcard{display:flex;flex-direction:column;border:2px solid var(--ink);background:#fff;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .15s, box-shadow .15s;min-width:0}
+.wcard.top1{background:var(--yellow)}
+.wcard.top1 p,.wcard.top1 .kind,.wcard.top1 .more{color:var(--ink)}
+.wcard.top1 .badge{background:var(--ink);color:#fff}
+.wcard:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.wcard .in{padding:18px;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.kind{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.wcard h3{font-size:22px;font-weight:800;line-height:1.2;letter-spacing:-.02em;margin:10px 0 10px;text-wrap:balance}
+.wcard .more{margin-top:auto;padding-top:16px;font-size:15px;font-weight:700;color:var(--red-text)}
+.wcard p{margin:0;font-size:14.5px;color:var(--muted)}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border:2px solid var(--ink);margin-left:6px;background:var(--yellow)}
+
+/* playground */
+.panel{margin-top:22px;border:2px solid var(--ink);background:#fff;box-shadow:6px 6px 0 var(--ink);padding:18px}
+.panel h3{font-weight:900;font-size:24px;margin:0}
+.panel .note{margin:8px 0 0;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);max-width:70ch}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 6px 18px;margin:0 -6px;-webkit-overflow-scrolling:touch}
+.strip .pol{flex:0 0 auto;width:min(68vw,260px);scroll-snap-align:center;cursor:zoom-in;padding:8px 8px 38px}
+.strip .pol img{aspect-ratio:auto;height:min(52vw,230px);width:100%;object-fit:cover}
+.strip .pol:nth-child(3n+1){transform:rotate(-2deg)}.strip .pol:nth-child(3n+2){transform:rotate(1.5deg)}.strip .pol:nth-child(3n){transform:rotate(-.5deg)}
+.strip .pol:hover{transform:rotate(0) scale(1.04);z-index:2}
+.strip .pol figcaption{font-size:14px;bottom:9px;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hint{font-size:15px;color:var(--muted);margin:0}
+.textonly{font-size:17px;max-width:60ch;margin:12px 0 4px}
+
+.whytext p{font-size:17px;line-height:1.6;margin:0 0 12px}
+.whytext h3{font-weight:900;font-size:22px;margin:20px 0 6px}
+.bring{display:grid;gap:12px 36px;margin-top:8px}
+.bring p{margin:0;font-size:16px;line-height:1.55}
+.bring b{font-weight:800}
+@media(min-width:760px){.bring{grid-template-columns:1fr 1fr}}
+.whytext .big{font-weight:900;font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.02em;margin-bottom:12px}
+@media(min-width:760px){.activities p:nth-child(3){grid-column:2;grid-row:1/3}.activities p:nth-child(2){grid-column:1}}
+.activities{margin-top:18px}
+#beyond .lead{max-width:none}
+.taphint{margin:34px 0 0}
+.pol.whopic{padding-bottom:10px}
+.whopic{transform:rotate(-2.5deg);max-width:390px;width:100%;margin:10px auto 0;align-self:start;height:max-content}
+.whopic img{object-position:50% 20%}
+@media(min-width:880px){.whopic{position:sticky;top:90px}}
+.hl{background:linear-gradient(transparent 55%,#ffe27a 55%);font-weight:600}
+.lead u{text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+/* orbit */
+.orbit{position:relative;width:min(100%,620px);aspect-ratio:1;margin:6px auto 0}
+.orbit::before{content:"";position:absolute;inset:12%;border:2px dashed var(--ink);border-radius:50%;opacity:.35}
+.hub{position:absolute;left:50%;top:50%;width:36%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--red);color:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;z-index:1}
+.hub b{font-weight:800;font-size:clamp(17px,4.2vw,28px);line-height:1.05;letter-spacing:-.02em}
+.hub span{font-weight:600;font-size:clamp(13px,2.6vw,17px);margin-top:6px;line-height:1.1}
+.orb{position:absolute;left:50%;top:50%;width:19%;aspect-ratio:1;margin:-9.5% 0 0 -9.5%;border-radius:50%;border:3px solid var(--ink);background:#fff;padding:0;overflow:hidden;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .7s cubic-bezier(.3,1.4,.5,1),box-shadow .5s;z-index:2}
+.orb img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.orb.noimg{background:var(--yellow)}.orb.noimg .big{display:flex;align-items:center;justify-content:center;height:100%;font-weight:800;line-height:1.1;font-size:clamp(11px,2.2vw,17px)}
+.orb.on{z-index:3;box-shadow:6px 6px 0 var(--ink)}
+.orb:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.orb{transition:none}}
+/* orbit v2 */
+.funwrap{display:grid;gap:22px;align-items:center;margin-top:44px}
+@media(max-width:899px){.funwrap{gap:58px}}
+@media(min-width:900px){.funwrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.orbit{width:min(100%,680px)}
+@media(max-width:600px){.orb{width:17%;margin:-8.5% 0 0 -8.5%}.hub{width:33%}}
+@media(min-width:900px){.orb{width:21%;margin:-10.5% 0 0 -10.5%}}
+.orb img{object-position:50% 25%}
+.fcard{border:2px solid var(--ink);background:#fff;box-shadow:6px 6px 0 var(--ink);overflow:hidden;min-width:0;max-width:520px;margin:0 auto;width:100%;transform-origin:50% 0;animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.fimg{position:relative;aspect-ratio:4/3;background:#eee;border-bottom:2px solid var(--ink)}
+.fimg{overflow:hidden}
+.fimg::before{content:"";position:absolute;inset:-20px;background:var(--bg,#222) center/cover;filter:blur(18px) brightness(.85);transition:background-image .6s}
+.fimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.2s ease}
+.fimg img.show{opacity:1}
+.femo{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:34px;background:var(--yellow)}
+.fbody{padding:16px 18px 18px}
+.fbody h3{font-weight:900;font-size:24px;margin:0 0 6px}
+.fbody p{margin:0 0 12px;font-size:16px}
+@media(prefers-reduced-motion:reduce){.fcard{animation:none}.fimg img{transition:none}}
+/* orbit labels + tap guide */
+.olab{position:absolute;left:50%;top:50%;transform:translate(-50%,0);font-weight:800;font-size:13px;white-space:nowrap;background:#fff;border:2px solid var(--ink);padding:1px 8px;z-index:4;pointer-events:none;transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .3s}
+@media(max-width:899px){.olab{opacity:0}.olab.on{opacity:1}}
+.olab.on{background:var(--yellow)}
+.tapguide{position:absolute;left:50%;top:50%;z-index:6;pointer-events:none;transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .4s}
+.tapguide .ring{position:absolute;left:-34px;top:-34px;width:68px;height:68px;border-radius:50%;border:4px solid var(--red);animation:tgp 1.4s ease-out infinite}
+.tapguide.gone{opacity:0}
+@keyframes tgp{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){.tapguide .ring{animation:none}}
+/* certifications */
+.certh{margin:28px 0 0}
+.certh+.cards{margin-top:14px}
+.tag{display:inline-block;padding:4px 12px;border:2px solid var(--ink);font-family:var(--sans);font-size:15px;font-weight:700}
+.tag.prog{background:var(--yellow)}.tag.done{background:var(--ink);color:#fff}
+.card .by{margin:-2px 0 8px;font-weight:700;font-size:15px}
+.cards.one{grid-template-columns:1fr}
+/* contact */
+.talk{text-align:center;padding-block:72px 110px;background:var(--ink);color:#fff}
+.talk .btn{box-shadow:none;border-color:#fff}
+.talk .btn:hover{box-shadow:none}
+.talk .note{color:var(--yellow)}
+.talk h2{font-size:clamp(38px,8vw,68px)}
+.talk .btns{justify-content:center}
+.mail{font-weight:700;font-size:18px;user-select:all;word-break:break-all}
+footer{border-top:2px solid var(--ink);padding-block:18px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
+
+/* floating CV */
+.fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;width:118px;height:118px;border-radius:50%;background:#d3261b;color:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-family:var(--sans);line-height:1;transition:width .25s,height .25s,background .15s}
+.fab b{font-weight:900;font-size:34px;letter-spacing:-.02em;margin:4px 0 5px}
+.fab span{font-weight:700;font-size:15px}
+.fab:hover{background:var(--ink)}
+.fab:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+/* after the first screen it gets smaller, so it covers less text */
+.fab.small{width:76px;height:76px}
+.fab.small b{font-size:24px;margin:0 0 3px}
+.fab.small span{font-size:12px}
+.fab.small .dl{display:none}
+@media(max-width:599px){.fab{width:94px;height:94px}.fab b{font-size:27px}.fab span{font-size:13px}.fab.small{width:62px;height:62px}.fab.small b{font-size:20px;margin:0 0 2px}.fab.small span{font-size:11px}}
+/* on phones the big button sits beside the name and the small one follows after the first screen */
+.name-row{position:relative}
+.fab.in-hero{display:none}
+@media(max-width:599px){.fab.in-hero{display:flex;position:absolute;right:4px;bottom:-34px;z-index:1}.name-row{margin-bottom:44px}.fab.floating:not(.small){display:none}}
+@media(max-width:389px){.nav{gap:3px}.nav a{padding:5px 5px;font-size:11px}.fab.in-hero{width:84px;height:84px;bottom:-46px}.fab.in-hero b{font-size:24px;margin:2px 0 3px}.fab.in-hero span{font-size:12px}.name-row{margin-bottom:54px}}
+@media(prefers-reduced-motion:reduce){.fab{transition:none}html{scroll-behavior:auto}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:60;background:rgba(20,18,15,.94);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) 12px max(16px,env(safe-area-inset-bottom,0px))}
+.lb img{max-width:100%;max-height:78vh;object-fit:contain;border:8px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.lb .cap{position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom,0px));text-align:center;color:#fff;font-size:17px;font-weight:600;padding:0 60px}
+.lb button{position:absolute;background:var(--yellow);border:2px solid var(--ink);width:48px;height:48px;font-size:22px;font-weight:700;cursor:pointer;color:var(--ink)}
+.lb .x{top:calc(14px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px))}
+.lb .pv{left:calc(10px + env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%)}
+.lb .nx{right:calc(10px + env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+/* language buttons */
+.langs{display:flex;flex-shrink:0;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:#fff}
+.langs a{font-size:13px;font-weight:700;line-height:1.6;text-decoration:none;padding:4px 9px;color:var(--ink)}
+.langs a+a{border-left:1px solid var(--line)}
+.langs a:hover{background:var(--yellow)}
+.langs a[aria-current]{background:var(--ink);color:#fff}
+.trnote{margin:0 auto;max-width:1100px;padding:8px 18px 0;font-size:13px}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#top"><b>S</b><span class="hide-xs"> SALMAN SHAIK</span></a>
+<nav aria-label="Menu principal" class="nav">
+<a class="nav-s" href="#top">Accueil</a>
+<a href="#who">À propos<span class="nav-w"> de moi</span></a>
+<a href="/fr/experience/">Expérience</a>
+<a href="/fr/work/">Projets</a>
+<a class="nav-s" href="#beyond">Au-delà du CV</a>
+<a href="/blog/">Blog</a>
+<a class="nav-s" href="#talk">Contact</a>
+<a class="nav-li" href="https://www.linkedin.com/in/salmanshaik27" rel="me noopener" target="_blank">LinkedIn</a>
+</nav>
+<div aria-label="Language" class="langs" role="group"><a href="/" hreflang="en" lang="en" title="English">EN</a><a href="/de/" hreflang="de" lang="de" title="Deutsch">DE</a><a aria-current="true" href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a><a href="/it/" hreflang="it" lang="it" title="Italiano">IT</a></div>
+</div>
+</header>
+<main id="top">
+<!-- 1. HERO -->
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="hello">Bonjour, je m'appelle</p>
+<div class="name-row">
+<h1 class="name"><span>Salman</span> <span class="nm2">Shaik</span></h1>
+<a aria-label="Télécharger mon CV en PDF" class="fab in-hero" download="" href="/assets/files/salman_shaik_CV.pdf"><span class="dl">Télécharger</span><b>CV</b><span>PDF ↓</span></a>
+</div>
+<p class="lead">Je fais un Master en Business Administration à la HSLU et j'ai un Bachelor en informatique. J'aide les organisations dans leur stratégie, l'IA et les outils numériques, et dans le changement qui les accompagne.</p>
+<div class="tags">
+<span class="tag">Transformation numérique &amp; IA</span>
+<span class="tag">Gestion du changement &amp; conseil</span>
+<span class="tag">À Lucerne, en Suisse</span>
+<span class="tag">À la recherche d'un stage ou d'un poste d'étudiant</span>
+</div>
+<div class="btns">
+<a class="btn cv" download="" href="/assets/files/salman_shaik_CV.pdf">Télécharger mon CV</a>
+<a class="btn li" href="https://www.linkedin.com/in/salmanshaik27" rel="noopener" target="_blank">Me retrouver sur LinkedIn ↗</a>
+<a class="btn talk-btn" href="#talk">Me contacter →</a>
+</div>
+</div>
+<figure class="pol reveal">
+<img alt="Salman devant le Duomo de Milan" fetchpriority="high" src="/assets/home/hero-01.jpg"/>
+<figcaption>C'est moi</figcaption>
+</figure>
+</div>
+</section>
+<!-- 2. LOOKING FOR -->
+<section id="looking">
+<div class="wrap">
+<p class="note">Ce que je cherche</p>
+<h2>Ma prochaine étape</h2>
+<div class="cards">
+<div class="card reveal"><h3>Domaines</h3><p>Conseil, stratégie, transformation numérique et IA, et gestion du changement. Tout ce qui se situe entre la technologie et l'entreprise.</p></div>
+<div class="card reveal"><h3>Poste</h3><p>Stage ou poste d'étudiant en Suisse.</p></div>
+<div class="card reveal"><h3>Quand</h3><p>Disponible tout de suite. À plein temps jusqu'au 20 février, à temps partiel pendant le semestre, puis de nouveau à plein temps pendant les vacances semestrielles.</p></div>
+<div class="card reveal"><h3>Langues</h3><p>Anglais (C2), allemand (A2, objectif B1), télougou, hindi et dakhni.</p></div>
+</div>
+</div>
+</section>
+<!-- 3. SELECTED WORK -->
+<section id="work">
+<div class="wrap">
+<p class="note">Projets et études de cas</p>
+<h2>Projets choisis</h2>
+<div class="wgrid">
+<a class="wcard top1 reveal" href="/blog/ai-and-workforce-transformation/"><div class="in"><span class="kind">Étude de cas <span class="badge">Nouveau</span></span><h3>L'IA et la transformation du travail</h3><p>Mes conseils aux équipes de direction, avec adidas, IKEA, Klarna et mes propres recherches.</p><span class="more">Lire la suite →</span></div></a>
+<a class="wcard reveal" href="https://salmanshaik.ch/work/change-management-digital-transformation/"><div class="in"><span class="kind">Projet de conseil, Master</span><h3>Gestion du changement dans une transformation SAP S/4HANA qui s'enlisait</h3><p>Pourquoi la transformation d'une organisation suisse échouait, et que faire ensuite.</p><span class="more">Lire la suite →</span></div></a>
+<a class="wcard reveal" href="https://salmanshaik.ch/work/sme-consulting/"><div class="in"><span class="kind">Projet de conseil, Master</span><h3>Stratégie d'entrée sur le marché pour les nouveaux produits d'une PME</h3><p>Analyse de marché et stratégie de prix pour un vrai client suisse.</p><span class="more">Lire la suite →</span></div></a>
+</div>
+<div class="btns" style="margin-top:26px"><a class="btn dark" href="/fr/work/">Voir tous mes projets →</a><a class="btn" href="/blog/">Lire mon blog (en anglais) →</a></div>
+</div>
+</section>
+<!-- 4. WHY ME -->
+<section id="who">
+<div class="wrap">
+<p class="note">Qui je suis</p>
+<h2>Pourquoi moi</h2>
+<div class="who-grid">
+<figure class="pol reveal whopic">
+<img alt="Salman Shaik avec un appareil photo devant le Cervin à Zermatt" src="/assets/home/why-02.jpg"/>
+</figure>
+<div class="whytext">
+<p class="big">Je travaille à la croisée de l'entreprise et de la technologie.</p>
+<p>J'aide les organisations quand quelque chose doit changer, qu'il s'agisse d'une nouvelle stratégie, d'un outil d'IA ou numérique, ou d'une nouvelle façon de travailler pour leurs équipes. Cela couvre tout le chemin, de la due diligence avant la décision à la gestion du changement et à la transformation qui suivent.</p>
+<p>Depuis le début de mon Master en Business Administration à la HSLU à Lucerne, je travaille sur des <span class="hl">projets avec de vrais clients</span>. J'ai diagnostiqué pourquoi une transformation SAP S/4HANA s'enlisait et présenté une feuille de route aux décideurs. J'ai dirigé l'analyse de marché et la stratégie de prix pour les nouveaux produits d'une PME, et étudié les défis opérationnels des cabinets médicaux en Suisse.</p>
+<p>Dans ces projets et dans mes propres recherches, j'analyse les données et j'interroge les parties prenantes, car les gens disent souvent des choses que les chiffres ne montrent pas. Cela m'aide à trouver le vrai problème et les raisons d'une décision avant de recommander quoi que ce soit.</p>
+<p>Je comprends aussi le côté technique. J'ai terminé mon Bachelor of Technology en Computer Science and Engineering à Bengaluru, en Inde, où j'ai dirigé plusieurs projets d'innovation et publié deux d'entre eux dans des revues internationales. Travailler dans des équipes multiculturelles et variées, garder une vue d'ensemble et livrer à temps, j'en ai l'habitude.</p>
+</div>
+</div>
+<div class="why reveal">
+<h3>Ce que j'apporte</h3>
+<div class="bring">
+<p><b>Conseil :</b> je découpe un problème en parties plus petites, je trouve la cause profonde et j'en fais une feuille de route avec des responsabilités et des étapes claires.</p>
+<p><b>Gestion des parties prenantes :</b> j'interroge les parties prenantes, je les garde alignées et j'aide à organiser et à accompagner les réunions clients, les ateliers et les événements.</p>
+<p><b>Recherche et analyse de données :</b> j'analyse les marchés et les concurrents, je construis des business cases dans Excel et je visualise les données dans Power BI, pour que le client puisse décider sur la base de faits.</p>
+<p><b>Coordination de projet :</b> je prépare le plan du projet, je suis les délais et les tâches ouvertes et je veille à ce que tout le monde ait les mêmes informations.</p>
+</div>
+</div>
+<div class="chips">
+<span class="chip">Conseil</span>
+<span class="chip">Transformation numérique &amp; IA</span>
+<span class="chip">Gestion du changement</span>
+<span class="chip">Transformation SAP S/4HANA</span>
+<span class="chip">Gestion des parties prenantes</span>
+<span class="chip">Gestion de projet</span>
+<span class="chip">Analyse des processus</span>
+<span class="chip">Analyse du marché &amp; des concurrents</span>
+<span class="chip">Prix &amp; business case</span>
+<span class="chip">Recherche qualitative</span>
+<span class="chip">Analyse de données &amp; Power BI</span>
+<span class="chip">Outils d'IA</span>
+</div>
+</div>
+</section>
+<!-- 5. BEYOND MY CV -->
+<section id="beyond">
+<div class="wrap">
+<p class="note">Quand je ne travaille pas</p>
+<h2>Au-delà du CV</h2>
+<p class="lead">Un CV dit ce que j'ai fait, mais il ne montre pas qui je suis. Je reste toujours optimiste, et quand quelque chose ne marche pas, j'en tire une leçon et je continue. Même quand on est bon, on peut toujours progresser, alors je demande des retours et je les prends au sérieux. J'ai aussi l'habitude du changement, car j'ai quitté la technologie pour l'économie et j'ai changé de pays pour construire ma vie à partir de zéro.</p>
+<div class="bring activities">
+<p><b>ESN Lucerne :</b> je fais partie de l'Erasmus Student Network, une organisation étudiante et une communauté internationale. Nous organisons des événements, des excursions et des ateliers où les étudiants internationaux peuvent se rencontrer, créer un réseau et se sentir chez eux à Lucerne.</p>
+<p><b>Media Club :</b> je l'ai lancé à l'ESN pour réunir des photographes, et nous préparons des ateliers et des événements pour le semestre prochain.</p>
+<p><b>Mes loisirs :</b> la photographie a toujours été ma passion, et j'aime capter les rues, la lumière et les petits moments devant lesquels les gens passent sans les voir. J'aime l'escalade de bloc et la randonnée, et depuis peu je cours avec mon ami qui a lancé un club de course. La mode est ma façon de m'exprimer, et je tiens à soigner mon apparence et à bien me présenter. Je lis aussi des livres et je joue à des jeux de stratégie comme Catan avec des amis.</p>
+</div>
+<p class="hint taphint">Touchez un cercle pour voir les photos</p>
+<div class="funwrap">
+<div aria-label="Ce que je fais aussi" class="orbit" id="orbit">
+<div class="hub" id="hub"><b>Je fais aussi</b><span id="hubname">Touchez un cercle</span></div>
+</div>
+<article aria-live="polite" class="fcard" id="fcard">
+<div class="fimg"><img alt="" id="fa"/><img alt="" id="fb"/><div class="femo" hidden="" id="femo"></div></div>
+<div class="fbody">
+<h3 id="ftitle">Touchez un cercle</h3>
+<button class="btn" hidden="" id="fmore" type="button">Voir toutes les photos</button>
+</div>
+</article>
+</div>
+<div aria-live="polite" class="panel" hidden="" id="panel">
+<h3 id="ptitle"></h3>
+<p class="note" id="pnote"></p>
+<div class="strip" id="strip"></div>
+<p class="hint" id="phint">Faites défiler et touchez une photo pour l'agrandir</p>
+</div>
+</div>
+</section>
+<!-- 6. STORY -->
+<section id="story">
+<div class="wrap">
+<p class="note">Mon parcours</p>
+<h2>Mon histoire</h2>
+<div class="timeline">
+<div class="step reveal"><div class="box">
+<span class="when">2021 – 2025</span>
+<h3>Bachelor en Computer Science &amp; Engineering, Bengaluru</h3>
+<p>J'ai suivi la spécialisation IoT à la Presidency University et j'ai dirigé une équipe de cinq personnes. Nos deux projets ont été publiés dans des revues internationales.</p>
+<div class="links"><a href="/work/smart-waste-management/">Smart Waste (IJSAT)</a><a href="/work/eco-drive/">Eco Drive (IJSREM)</a></div>
+</div></div>
+<div class="step reveal"><div class="box">
+<span class="when">Févr. 2026</span>
+<h3>Arrivée à Lucerne pour mon Master</h3>
+<p>MSc Business Administration à la HSLU, avec spécialisation en Business Innovation &amp; Entrepreneurship. La plus grande décision de ma vie jusqu'ici.</p>
+</div></div>
+<div class="step reveal"><div class="box">
+<span class="when">Févr. – déc. 2026</span>
+<h3>Trois projets de conseil et ma première recherche en Suisse</h3>
+<p>Les projets vont d'une transformation numérique à l'entrée sur un marché et à la santé, et j'ai étudié ce que les étudiants de la HSLU mangent vraiment et pourquoi.</p>
+<div class="links"><a href="/work/change-management-digital-transformation/">Gestion du changement</a><a href="/work/sme-consulting/">Entrée sur le marché</a><a href="/work/healthcare-value-proposition/">Santé</a><a href="/work/hslu-dining-research/">Choix alimentaires</a></div>
+</div></div>
+<div class="step reveal"><div class="box">
+<span class="when">Oct. – déc. 2026</span>
+<h3>Mes propres recherches, publiées sur ce site</h3>
+<p>Je cherche des réponses aux questions qui éveillent ma curiosité, de l'enlisement des transformations SAP à la fermeture de la moitié des nouvelles entreprises suisses en moins de cinq ans.</p>
+<div class="links"><a href="/work/sap-s4hana-transformation/">Étude SAP</a><a href="/work/swiss-startup-survival/">Survie des entreprises suisses</a><a href="/blog/hidden-denominator-ai-success-rates/">Taux de réussite de l'IA</a></div>
+</div></div>
+</div>
+</div>
+</section>
+<!-- 7. LEARNING -->
+<section id="now">
+<div class="wrap">
+<p class="note">Développement personnel</p>
+<h2>Toujours apprendre</h2>
+<p class="lead">Voici ce que je prépare, pourquoi je l'ai choisi et ce que j'ai déjà terminé.</p>
+<h3 class="certh"><span class="tag prog">En cours</span></h3>
+<div class="cards three">
+<div class="card reveal"><h3>Allemand B1</h3><p>Je parle déjà quatre langues, et l'allemand sera la cinquième. Je n'ai pas choisi la Suisse seulement pour mes études. Je veux m'intégrer, me sentir chez moi ici, communiquer avec mes collègues et prendre des projets et des postes en contact avec les clients.</p></div>
+<div class="card reveal"><h3>Professional Scrum Master I (PSM I)</h3><p class="by">Scrum.org</p><p>Je l'ai choisi pour progresser en gestion de projet et apprendre une façon de travailler disciplinée et structurée.</p></div>
+<div class="card reveal"><h3>Lean Six Sigma Green Belt</h3><p>Lean Six Sigma est une méthode structurée pour trouver où un processus perd du temps ou produit des erreurs, et pour l'améliorer à l'aide de données. Cela m'aiderait dans les projets de conseil, où je dois comprendre pourquoi quelque chose ne marche pas avant de proposer un changement.</p></div>
+</div>
+<h3 class="certh"><span class="tag next">Semestre prochain</span></h3>
+<div class="cards one">
+<div class="card reveal"><h3>AI &amp; Workforce Transformation</h3><p class="by">Module à option, HSLU</p><p>Je l'ai choisi pour mieux comprendre ce que l'IA signifie pour les organisations et les personnes qui y travaillent.</p></div>
+</div>
+<h3 class="certh"><span class="tag done">Cours terminés</span></h3>
+<div class="cards three">
+<div class="card reveal"><h3>McKinsey.org Forward Program</h3><p class="by">Décembre 2026</p><p>Résolution structurée de problèmes, communication, numérique et IA. Je l'ai suivi pour apprendre, renforcer mes compétences et réfléchir sur moi-même.</p></div>
+<div class="card reveal"><h3>AI-Powered Performance Ads</h3><p class="by">Google Skillshop</p><p>Comment l'IA sert à planifier et diffuser des publicités performantes.</p></div>
+<div class="card reveal"><h3>Google Analytics 4 (GA4)</h3><p class="by">Google Skillshop</p><p>Lire les données et les rapports d'un site dans GA4.</p></div>
+</div>
+</div>
+</section>
+<!-- 8. CONTACT -->
+<section class="talk" id="talk">
+<div class="wrap">
+<h2>Discutons</h2>
+<p class="lead" style="margin:8px auto 18px">À la recherche d'un stage ou d'un poste d'étudiant en conseil, stratégie et transformation numérique en Suisse. Écrivez-moi pour une opportunité, pour échanger ou pour me donner des conseils et un avis constructif.</p>
+<div data-form="contact" hidden=""></div>
+<p class="mail">salluhshyc@gmail.com  <button class="btn" id="copy" style="min-height:36px;padding:6px 12px;font-size:14px;margin-left:6px" type="button">Copier</button></p>
+<p class="note" style="margin:22px 0 10px">Où me trouver</p>
+<div class="btns">
+<a class="btn li" href="https://www.linkedin.com/in/salmanshaik27" rel="noopener" target="_blank">Me retrouver sur LinkedIn ↗</a>
+<a class="btn cv" download="" href="/assets/files/salman_shaik_CV.pdf">Télécharger mon CV</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<span>© Salman Shaik · Lucerne, Suisse</span>
+<span><a href="/fr/experience/">Expérience</a> · <a href="/fr/work/">Projets</a> · <a href="/blog/">Blog</a> · <a href="https://salmanshaik.ch/data/">Données</a> · <a href="/fr/privacy/">Confidentialité</a> · <a href="https://www.linkedin.com/in/salmanshaik27" rel="noopener" target="_blank">LinkedIn</a></span>
+</div>
+<p class="trnote">Traduit de l'anglais</p></footer>
+<a aria-label="Télécharger mon CV en PDF" class="fab floating" download="" href="/assets/files/salman_shaik_CV.pdf"><span class="dl">Télécharger</span><b>CV</b><span>PDF ↓</span></a>
+<div aria-label="Visionneuse de photos" aria-modal="true" class="lb" hidden="" id="lb" role="dialog">
+<button aria-label="Fermer" class="x" id="lbx">✕</button>
+<button aria-label="Précédent" class="pv" id="lbp">‹</button>
+<img alt="" id="lbimg"/>
+<button aria-label="Suivant" class="nx" id="lbn">›</button>
+<div class="cap" id="lbcap"></div>
+</div>
+<script>
+const H='/assets/home/';
+const groups=[
+ {id:'photo',name:"Photographie",orbimg:'photo-00-c',note:"La photographie a toujours été ma passion. J'aime capter et documenter ma vie, les rues, la lumière et les petits moments devant lesquels les gens passent sans les voir. Plus tard, je veux pouvoir regarder en arrière et avoir encore tous ces souvenirs. Je photographie avec un Sony ZV-E10.",cover:'photo-00',
+  items:[['photo-00',"par terre pour le bon angle"],['photo-17',"un cygne qui vit sa vie"],['photo-16',"Genève à travers les branches"],['photo-18',"le petit bus rouge de Zermatt"],['photo-21',"le Léman avant le coucher du soleil"],['photo-20',"une réunion sur les rochers"],['photo-19',"le garçon et le cheval"],['photo-22',"une marche sur les pavés mouillés"],['photo-01',"derrière l'objectif, Milan"],['photo-02',"encore une photo"],['photo-03',"les yeux levés à Milan"],['photo-05',"murs jaunes, volets rouges"],['photo-06',"une voile tranquille"],['photo-07',"le lac à l'heure dorée"],['photo-08',"le jardin est à lui"],['photo-09',"un taureau traverse la ville"],['photo-10',"la justice ne regarde jamais"],['photo-11',"quelqu'un regarde toujours"],['photo-12',"de l'or dans le soleil du soir"],['photo-14',"pattes mouillées, aucun regret"]]},
+ {id:'media',name:"Media Club",note:"J'ai lancé le Media Club pour réunir des photographes, et nous préparons des ateliers et des événements pour le semestre prochain.",cover:'media-01',
+  items:[['media-01',"au-dessus de la foule, Milan"],['photo-02',"là où tout commence"]]},
+ {id:'esn',name:'ESN Lucerne',note:"L'ESN, l'Erasmus Student Network, est la plus grande organisation étudiante d'Europe, avec environ 500 sections locales dans plus de 40 pays. Je suis membre de l'ESN Lucerne. Nous organisons des événements, des excursions et des fêtes pour les étudiants internationaux, les étudiants en échange et les gens d'ici, pour qu'il soit plus facile de créer un réseau, de se faire des amis et de profiter de la vie. Le week-end au chalet est un week-end entier dans un chalet de montagne avec environ 120 étudiants, organisé par notre équipe. Le Swiss Train Rally a réuni plus de 600 étudiants de sections ESN de toute la Suisse, qui voyageaient en train de ville en ville et relevaient des défis en public, et j'étais guide pour l'ESN Lucerne. Vous trouverez plus d'informations sur l'ESN en ligne, allez voir !",cover:'esn-04',
+  items:[['esn-02',"Neuchâtel, nous tous sur une photo"],['esn-06',"week-end au chalet : l'équipe de cuisine"],['esn-03',"le lac d'Oeschinen avec l'équipe"],['esn-01',"Train Rally : à genoux devant les rois à Einsiedeln"],['esn-04',"Train Rally : couronnes sur la tête, sans honte"],['esn-08',"étape du Train Rally : Einsiedeln"],['esn-07',"étape du Train Rally : château de Bellinzone"],['esn-05',"combien de personnes dans un ascenseur ?"],['esn-09',"Bâle avec l'équipe"]]},
+ {id:'hike',name:"Randonnée",note:"Les week-ends sont pour la montagne. La randonnée me vide la tête après une longue semaine, et la Suisse rend cela trop facile, du bord du Pilate au Stoos à l'heure dorée et au bleu du lac d'Oeschinen.",cover:'hike-01',
+  items:[['hike-01',"au bord du vide, au Pilate"],['hike-14',"le Cervin attrape un nuage"],['hike-02',"Oeschinen, plus bleu qu'il n'en a l'air"],['hike-03',"le Stoos en feu"],['hike-04',"le ciel a dit bonne nuit"],['hike-05',"déjeuner avec vue"],['hike-06',"des vallées à perte de vue"],['hike-07',"les Mythen à travers les arbres"],['hike-08',"du vert à perte de vue"],['hike-09',"les habitants étaient occupés à manger"],['hike-10',"de l'ombre au bord du lac"],['hike-11',"le sentier continue"],['hike-12',"vers la lumière"],['hike-13',"une vieille grange tient la colline"]]},
+ {id:'run',name:"Club de course",note:"Depuis peu, je cours avec mon ami, qui a lancé le David's Running Club. Nous courons chaque semaine. Cela m'aide à garder la discipline, et courir est toujours mieux avec des gens qui vous poussent à faire un kilomètre de plus.",cover:null,items:[]},
+ {id:'lucerne',name:"Lucerne",note:"La ville où je me sens chez moi depuis février 2026. Entre le lac, la vieille ville et les montagnes, je trouve encore chaque semaine de nouveaux coins à explorer et à photographier.",cover:'lucerne-07',
+  items:[['lucerne-01',"le Kapellbrücke, juste avant la nuit"],['lucerne-02',"le lion qui ne dort jamais"],['lucerne-03',"un château au-dessus des arbres"],['lucerne-04',"la vieille ville à travers une arche"],['lucerne-05',"rues calmes de l'après-midi"],['lucerne-06',"des machines qui ont fait avancer le monde"],['lucerne-07',"une frise plus grande que moi"]]},
+ {id:'boulder',name:"Escalade de bloc",note:"Le bloc, c'est résoudre des problèmes avec les mains. Chaque mur est un petit puzzle, on tombe, on repense la voie et on réessaie jusqu'à y arriver. C'est le même état d'esprit que j'apporte à mon travail.",cover:'boulder-01',
+  items:[['boulder-01',"une prise à la fois"],['boulder-02',"des couleurs qui attendent d'être grimpées"]]},
+ {id:'fits',name:"Mode",note:"J'adore la mode. J'aime bien me présenter et soigner mon propre style, que ce soit avec une veste en cuir et un chapeau en fourrure ou avec un blazer et une cravate.",cover:'fits-01',
+  items:[['fits-02',"la saison du chapeau en fourrure"],['fits-01',"en costume"],['fits-03',"noir sur noir"],['fits-08',"manteau sur manteau, musique allumée"],['fits-05',"à travers la Galleria"],['fits-06',"journées au Duomo"],['fits-07',"au milieu de la foule"]]},
+ {id:'games',name:"Jeux de société",note:"Catan et Loup-garou sont mes préférés. Des jeux où il faut négocier, bluffer et lire les gens pour gagner, donc au fond un entraînement à la stratégie entre amis.",cover:'games-01',
+  items:[['games-01',"soirée Catan, personne ne fait confiance à personne"]]}
+];
+const $=s=>document.querySelector(s);
+const orbit=$('#orbit'),hubname=$('#hubname');const orbs=[];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+groups.forEach((g,i)=>{
+  const b=document.createElement('button');b.type='button';b.className='orb'+(g.cover?'':' noimg');b.dataset.id=g.id;b.setAttribute('aria-label',g.name);b.setAttribute('aria-pressed','false');
+  b.innerHTML=(g.cover?`<img src="${H}${g.orbimg||g.cover+'-t'}.jpg" alt="" loading="lazy">`:`<div class="big">${g.name}</div>`);
+  b.addEventListener('click',()=>{touched=true;clearTimeout(nextT);guide.classList.add('gone');setTimeout(()=>guide.hidden=true,400);showOrb(i)});
+  const l=document.createElement('span');l.className='olab';l.textContent=g.name;orbit.appendChild(l);
+  orbit.appendChild(b);orbs.push({b,g,l});
+});
+const guide=document.createElement('div');guide.className='tapguide';guide.innerHTML='<span class="ring"></span>';guide.hidden=true;orbit.appendChild(guide);
+let act=-1,hold=0,slideT=null,nextT=null,front='fa',touched=false,gi=1;
+function place(){const w=orbit.clientWidth,r=w*0.385;orbs.forEach((o,i)=>{const a=-Math.PI/2+i*2*Math.PI/orbs.length;const s=i===act?1.45:1;const x=Math.cos(a)*r,y=Math.sin(a)*r;o.b.style.transform=`translate(${x}px,${y}px) scale(${s})`;o.b.classList.toggle('on',i===act);o.b.setAttribute('aria-pressed',i===act?'true':'false');const half=o.b.offsetWidth/2*s;o.l.style.transform=`translate(calc(${x}px - 50%),${y+half+4}px)`;o.l.classList.toggle('on',i===act);
+  if(i===gi){guide.style.transform=`translate(${x+o.b.offsetWidth*0.18}px,${y+o.b.offsetWidth*0.18}px)`}})}
+function setImg(src){const nxt=front==='fa'?'fb':'fa';const el=$('#'+nxt);el.onload=()=>{el.classList.add('show');$('#'+front).classList.remove('show');front=nxt;el.parentNode.style.setProperty('--bg',`url(${src})`)};el.src=src}
+function showOrb(i){
+  act=i;place();const g=orbs[i].g;hubname.textContent=g.name;
+  const card=$('#fcard');card.style.animation='none';void card.offsetWidth;card.style.animation='';
+  $('#ftitle').textContent=g.name;
+  const pics=(g.items||[]).slice(0,5).map(x=>x[0]);
+  $('#femo').hidden=!!pics.length;$('#femo').textContent=g.name;$('#fmore').hidden=!pics.length;
+  $('#fmore').onclick=()=>openGroup(g,orbs[i].b);
+  clearInterval(slideT);clearTimeout(nextT);
+  if(pics.length){let k=0;setImg(H+pics[0]+'-t.jpg');if(pics.length>1&&!RM)slideT=setInterval(()=>{k=(k+1)%pics.length;setImg(H+pics[k]+'-t.jpg')},3200)}else{$('#fa').classList.remove('show');$('#fb').classList.remove('show')}
+  gi=(i+1)%orbs.length;place();
+  if(!RM&&!touched){const dwell=Math.max(7000,Math.min(pics.length,4)*3200);nextT=setTimeout(()=>{if(Date.now()<hold){nextT=setTimeout(()=>showOrb((act+1)%orbs.length),hold-Date.now());return}showOrb((act+1)%orbs.length)},dwell)}
+}
+const ro=new ResizeObserver(place);ro.observe(orbit);place();
+const startOrbit=()=>{if(act<0){showOrb(0);if(!touched){guide.hidden=false;setTimeout(()=>{if(!touched){guide.classList.add('gone');setTimeout(()=>guide.hidden=true,400)}},14000)}}};
+if('IntersectionObserver' in window){const oo=new IntersectionObserver(es=>{if(es[0].isIntersecting){startOrbit();oo.disconnect()}},{threshold:.25});oo.observe(orbit)}else startOrbit();
+let cur=null,idx=0;
+function openGroup(g,b){
+  document.querySelectorAll('.orb').forEach(x=>x.setAttribute('aria-pressed','false'));if(b)b.setAttribute('aria-pressed','true');if(typeof hubname!=='undefined')hubname.textContent=g.name;
+  cur=g;$('#panel').hidden=false;$('#ptitle').textContent=g.name;$('#pnote').textContent=g.note;
+  const s=$('#strip');s.innerHTML='';
+  g.items.forEach(([f,c],i)=>{const fig=document.createElement('figure');fig.className='pol';fig.innerHTML=`<img src="${H}${f}-t.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption>`;fig.addEventListener('click',()=>openLb(i));s.appendChild(fig)});
+  $('#phint').hidden=!g.items.length;s.hidden=!g.items.length;s.scrollLeft=0;
+  $('#panel').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+const fab=$('.fab.floating'),fabSize=()=>fab.classList.toggle('small',scrollY>innerHeight*.5);
+addEventListener('scroll',fabSize,{passive:true});fabSize();
+const lb=$('#lb');
+function show(){const [f,c]=cur.items[idx];$('#lbimg').src=H+f+'.jpg';$('#lbimg').alt=c;$('#lbcap').textContent=c+'  ·  '+(idx+1)+'/'+cur.items.length;const one=cur.items.length<2;$('#lbp').hidden=one;$('#lbn').hidden=one}
+function openLb(i){idx=i;show();lb.hidden=false;document.body.style.overflow='hidden'}
+function closeLb(){lb.hidden=true;document.body.style.overflow=''}
+function step(d){idx=(idx+d+cur.items.length)%cur.items.length;show()}
+$('#lbx').onclick=closeLb;$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)step(dx<0?1:-1);tx=null});
+$('#copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('salluhshyc@gmail.com');e.target.textContent="Copié ✓"}catch(_){const r=document.createRange();r.selectNodeContents(document.querySelector('.mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);e.target.textContent="Sélectionné"}});
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+</script>
+<script defer="" src="/assets/js/forms.js?v=4"></script>
+</body>
+</html>

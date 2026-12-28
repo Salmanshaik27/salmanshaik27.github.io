@@ -9,6 +9,9 @@
   <meta name="description" content="{{ d | escape }}">
   <meta name="author" content="{{ c.name }}">
   <link rel="canonical" href="{{ u }}">
+  {% assign codes = "de,fr,it" | split: "," %}{% assign lu = page.url | replace: 'index.html', '' %}{% if site.data.languages.pages contains lu %}<link rel="alternate" hreflang="en" href="{{ u }}">{% for l in codes %}
+  <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}/{{ l }}{{ lu }}">{% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ u }}">{% endif %}
   <meta property="og:site_name" content="{{ c.name }}">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="{% if isarticle %}article{% else %}website{% endif %}">

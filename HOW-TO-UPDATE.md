@@ -63,3 +63,9 @@ If you get a Power BI "Publish to web" link (needs a work or school account), pa
 ## If something breaks
 
 Open the **Actions** tab. A red cross marks the change that failed, usually a missing quote or wrong spacing in `content.yml`. Fix it or restore the previous version from the file's **History**.
+
+## Languages (German, French, Italian)
+
+- The English pages are the source. The pages in `de/`, `fr/` and `it/` are written by `bin/translate.py`, so don't edit them by hand.
+- After you change English text, add the new sentence and its translation to `bin/translations/de.json`, `fr.json` and `it.json`. Then build the site and run `python3 bin/translate.py <built site folder>`.
+- To add a page, add its address to `_data/languages.yml`.

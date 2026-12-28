@@ -1,0 +1,10 @@
+# Pages that exist in German, French and Italian (/de/, /fr/, /it/).
+# bin/translate.py writes them. The language buttons read this list.
+pages:
+  - /
+  - /who/
+  - /experience/
+  - /bring/
+  - /work/
+  - /contact/
+  - /privacy/
