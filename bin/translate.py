@@ -33,7 +33,7 @@ def only_inline(e):
 
 def units(e):
     """Smallest elements that hold a whole sentence, plus loose text beside other blocks."""
-    if e.name in SKIP or "langs" in (e.get("class") or []):
+    if e.name in SKIP or "langsw" in (e.get("class") or []):
         return
     if only_inline(e) and any(type(c) is NavigableString and re.search(r"\w", c) for c in e.children):
         yield e
@@ -116,7 +116,7 @@ def translate(page, lang, words, missing):
             u.replace_with(NavigableString(lead + tr(s) + tail))
 
     for t in soup.body.find_all(True):
-        if t.find_parent(class_="langs"):
+        if t.find_parent(class_="langsw"):
             continue
         for a in ATTRS:
             if t.get(a):
@@ -152,7 +152,7 @@ def translate(page, lang, words, missing):
     soup.find("link", rel="canonical")["href"] = f"{ORIGIN}/{lang}{page}"
 
     # language buttons and the note in the footer
-    for a in soup.select(".langs a"):
+    for a in soup.select(".langsw a"):
         code = a["lang"]
         a["href"] = page if code == "en" else f"/{code}{page}"
         a.attrs.pop("aria-current", None)

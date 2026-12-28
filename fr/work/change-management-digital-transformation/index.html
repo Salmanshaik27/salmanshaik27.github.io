@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Gestion du changement dans une transformation SAP S/4HANA qui s'enlisait | Salman Shaik</title>
+<meta content="Comment j'ai analysé pourquoi la transformation SAP S/4HANA d'une organisation suisse s'enlisait, et la feuille de route de gestion du changement présentée aux décideurs." name="description"/>
+<meta content="Salman Shaik" name="author"/>
+<link href="https://salmanshaik.ch/fr/work/change-management-digital-transformation/" rel="canonical"/>
+<link href="https://salmanshaik.ch/work/change-management-digital-transformation/" hreflang="en" rel="alternate"/>
+<link href="https://salmanshaik.ch/de/work/change-management-digital-transformation/" hreflang="de" rel="alternate"/>
+<link href="https://salmanshaik.ch/fr/work/change-management-digital-transformation/" hreflang="fr" rel="alternate"/>
+<link href="https://salmanshaik.ch/it/work/change-management-digital-transformation/" hreflang="it" rel="alternate"/>
+<link href="https://salmanshaik.ch/work/change-management-digital-transformation/" hreflang="x-default" rel="alternate"/>
+<meta content="Salman Shaik" property="og:site_name"/>
+<meta content="fr_CH" property="og:locale"/>
+<meta content="article" property="og:type"/>
+<meta content="Gestion du changement dans une transformation SAP S/4HANA qui s'enlisait" property="og:title"/>
+<meta content="Comment j'ai analysé pourquoi la transformation SAP S/4HANA d'une organisation suisse s'enlisait, et la feuille de route de gestion du changement présentée aux décideurs." property="og:description"/>
+<meta content="https://salmanshaik.ch/fr/work/change-management-digital-transformation/" property="og:url"/>
+<meta content="https://salmanshaik.ch/assets/img/cover-change-management.png" property="og:image"/>
+<meta content="2026-05-31T00:00:00+00:00" property="article:published_time"/>
+<meta content="summary_large_image" name="twitter:card"/>
+
+<link href="https://salmanshaik.ch/feed.xml" rel="alternate" title="Salman Shaik" type="application/atom+xml"/>
+<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'&gt;&lt;rect width='32' height='32' fill='%23d3261b'/&gt;&lt;text x='16' y='23' font-size='19' text-anchor='middle' fill='white' font-family='Arial Black,Arial' font-weight='900'&gt;S&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
+<link as="font" crossorigin="" href="/assets/fonts/inter-latin-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="/assets/css/font.css" rel="stylesheet"/>
+<link href="/assets/css/site.css?v=1798450510" rel="stylesheet"/>
+<link href="/assets/css/theme.css?v=1798450510" rel="stylesheet"/>
+</head>
+<body class="page themed">
+<header class="tb">
+<div class="tb-in">
+<a class="tb-brand" href="/fr/"><b>S</b><span class="tb-name"> SALMAN SHAIK</span></a>
+<nav aria-label="Menu principal" class="tb-nav">
+<a class="nav-s" href="/fr/">Accueil</a>
+<a href="/fr/#who">À propos<span class="nav-w"> de moi</span></a>
+<a href="/fr/experience/">Expérience</a>
+<a aria-current="page" href="/fr/work/">Projets</a>
+<a href="/blog/">Blog</a>
+<a class="nav-s" href="/fr/contact/">Contact</a>
+<a class="nav-li" href="https://www.linkedin.com/in/salmanshaik27" rel="noopener" target="_blank">LinkedIn</a>
+</nav>
+<div aria-label="Language" class="langsw" role="group"><a href="/work/change-management-digital-transformation/" hreflang="en" lang="en" title="English">EN</a><a href="/de/work/change-management-digital-transformation/" hreflang="de" lang="de" title="Deutsch">DE</a><a aria-current="true" href="/fr/work/change-management-digital-transformation/" hreflang="fr" lang="fr" title="Français">FR</a><a href="/it/work/change-management-digital-transformation/" hreflang="it" lang="it" title="Italiano">IT</a></div>
+</div>
+</header>
+<div class="frame">
+<main class="main" id="main">
+<article class="lf">
+<div aria-hidden="true" class="read-progress"></div>
+<header class="lf-hero" style="--tone: #5A3E2B">
+<div>
+<p class="crumb"><a href="/fr/work/">Projets</a></p>
+<p class="lf-kicker">Projet de conseil, Master</p>
+<h1>Gestion du changement dans une transformation SAP S/4HANA qui s'enlisait</h1>
+<p class="lf-stand">Une organisation suisse passait à SAP S/4HANA, mais le changement s'enlisait. J'ai analysé comment ses équipes vivaient le changement, identifié où il échouait et proposé des opérations stratégiques au client.</p>
+<p class="lf-meta"><span>Salman Shaik</span><span>Mai 2026</span><span>2 min de lecture</span></p>
+</div>
+<div class="lf-hero-stat"><b>Gestion du changement</b><span>Diagnostic d'une transformation SAP S/4HANA qui s'enlisait</span></div>
+</header>
+<div class="lf-grid">
+<aside aria-label="Sur cette page" class="lf-toc"><details open=""><summary>Sur cette page</summary><ol class="toc-list"></ol></details></aside>
+<div class="lf-body">
+<aside class="inshort"><h2 id="in-short">En bref</h2><ul><li>J'ai travaillé sur un projet de conseil avec une organisation suisse dont la transformation numérique s'enlisait</li><li>J'ai analysé comment les personnes de la finance, de l'IT et de la transformation vivaient le changement</li><li>J'ai identifié où elle échouait et présenté une feuille de route de gestion du changement aux décideurs</li></ul></aside>
+<div class="panel-actions">
+</div>
+<p class="question">Pourquoi une transformation numérique s'enlisait-elle dans le travail quotidien, et sur quoi l'organisation devait-elle se concentrer ensuite ?</p>
+<div class="facts">
+<div><b>Données</b>5 entretiens avec des parties prenantes de la finance, de l'IT, de l'administration et de l'équipe de transformation</div>
+<div><b>Méthodes et outils</b>Modèle de changement de Lewin, McKinsey 7S, 8 étapes de Kotter, modèle culturel de Schein, analyse thématique</div>
+<div><b>Durée</b>Trois mois, de février à mai 2026</div>
+<div><b>Mon rôle</b>Student Consultant dans une équipe, HSLU Lucerne</div>
+</div>
+<div class="prose"><h2 id="the-situation">La situation</h2>
+<p>C'était un projet de conseil de mon Master à la HSLU avec un vrai client, une organisation suisse en pleine transformation SAP S/4HANA. Le passage à S/4HANA change le fonctionnement de la finance, du reporting et de nombreux processus quotidiens, et donc la façon dont les gens font leur travail.</p>
+<p>Sur le papier, cela avançait. Les nouveaux systèmes étaient en place et le calendrier semblait bon. Mais à l'intérieur de l'organisation, le changement s'enlisait, et personne ne pouvait dire exactement pourquoi. C'était notre question.</p>
+<h2 id="how-we-looked-into-it">Notre démarche</h2>
+<p>Nous y avons travaillé pendant trois mois en équipe de conseil étudiante.</p>
+<ol>
+<li><strong>Nous avons parlé aux gens.</strong> Nous avons interrogé 5 parties prenantes de la finance, de l'IT, de l'administration et de l'équipe de transformation sur leur vécu du changement.</li>
+<li><strong>Nous avons analysé ce que nous avons entendu.</strong> Nous avons utilisé quatre modèles de gestion du changement pour trouver ce qui se répétait.</li>
+<li><strong>Nous avons présenté au client.</strong> Nous avons réuni les résultats dans une feuille de route pour la phase suivante.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Modèle</th>
+<th>Ce que nous avons vérifié</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modèle de changement de Lewin</td>
+<td>L'ancienne façon de faire a-t-elle été abandonnée, et la nouvelle tient-elle ?</td>
+</tr>
+<tr>
+<td>McKinsey 7S</td>
+<td>Les systèmes, la structure, les compétences et la culture vont-ils ensemble ?</td>
+</tr>
+<tr>
+<td>8 étapes de Kotter</td>
+<td>Y a-t-il une vision commune, de la communication et des succès rapides ?</td>
+</tr>
+<tr>
+<td>Modèle culturel de Schein</td>
+<td>Quelles habitudes non écrites influencent les comportements ?</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-we-found">Ce que nous avons trouvé</h2>
+<p>Nous avons trouvé quatre raisons pour lesquelles la transformation s'enlisait.</p>
+<ul>
+<li><strong>La direction n'était pas claire pour tout le monde.</strong></li>
+<li><strong>Les départements travaillaient en silos</strong> et la communication allait surtout dans un seul sens.</li>
+<li><strong>Les nouveaux outils ne convenaient pas tout à fait</strong> à la façon dont les gens travaillaient vraiment.</li>
+<li><strong>D'anciennes étapes manuelles continuaient</strong> à côté du nouveau système, au cas où.</li>
+</ul>
+<h2 id="what-i-did">Ce que j'ai fait</h2>
+<ul>
+<li>J'ai diagnostiqué les causes de l'enlisement en étudiant comment les équipes adoptaient le nouveau système et les nouveaux processus.</li>
+<li>J'ai cartographié les obstacles organisationnels, les lacunes des processus et les problèmes de données, et défini clairement la responsabilité des processus, les rôles et les prochaines étapes pour faire avancer le déploiement.</li>
+<li>J'ai élaboré une feuille de route pour la gestion du changement et les opérations stratégiques et je l'ai présentée aux décideurs.</li>
+<li>J'ai dirigé la planification du projet, les délais et la coordination de l'équipe, car la plupart de mes coéquipiers travaillaient à plein temps à côté de leurs études.</li>
+</ul>
+<h2 id="what-i-learned">Ce que j'ai appris</h2>
+<p>Une transformation peut sembler bonne sur le papier et s'enliser quand même au quotidien. Depuis ce projet, je regarde chaque changement avec une question.</p>
+<blockquote class="quote">
+<p>Ce changement supprime-t-il vraiment du travail, ou le déplace-t-il seulement là où on le voit moins ?</p>
+</blockquote>
+<p>Cela m'a aussi poussé à faire ma propre <a href="/work/sap-s4hana-transformation/">recherche sur l'enlisement des transformations SAP</a>, et j'ai utilisé les deux dans mon étude de cas sur <a href="/fr/blog/ai-and-workforce-transformation/">l'IA et la transformation du travail</a>.</p>
+<p>Le nom du client reste confidentiel.</p>
+</div>
+<section class="lf-sources">
+<h2 id="sources">Sources</h2>
+<ol><li><a href="https://psnet.ahrq.gov/issue/leading-change-why-transformation-efforts-fail" rel="noopener" target="_blank">Kotter (1995): Leading Change, Why Transformation Efforts Fail, Harvard Business Review (summary, AHRQ PSNet)</a></li></ol>
+</section>
+<section class="lf-related">
+<h2 id="related">À lire aussi</h2>
+<div class="rel-grid">
+<a class="rel" href="/work/sap-s4hana-transformation/"><img alt="" loading="lazy" src="/assets/img/cover-sap-transformation.png"/><span>Rapport de conseil indépendant</span><b>Transformation SAP S/4HANA : pourquoi seulement 8% finissent à temps, et comment en mener une qui réussit</b></a>
+<a class="rel" href="/fr/blog/ai-and-workforce-transformation/"><img alt="" loading="lazy" src="/assets/img/blog-ai-workforce.png"/><span>Étude de cas</span><b>L'IA et la transformation du travail : mes conseils aux équipes de direction</b></a>
+<a class="rel" href="/fr/work/healthcare-value-proposition/"><img alt="" loading="lazy" src="/assets/img/cover-healthcare.png"/><span>Projet de conseil en santé, Master</span><b>Conseil en santé pour les médecins en Suisse</b></a>
+</div>
+</section>
+<aside aria-label="Contact" class="hire-cta">
+<p class="hire-t">À la recherche de mon prochain poste</p>
+<p>Je cherche un stage ou un poste d'étudiant en conseil, stratégie ou transformation numérique en Suisse. Si votre équipe fait ce genre de travail, un message me ferait très plaisir.</p>
+<div class="hire-b">
+<a class="btn li" href="https://www.linkedin.com/in/salmanshaik27" rel="noopener" target="_blank">Me retrouver sur LinkedIn</a>
+<a class="btn" href="mailto:salluhshyc@gmail.com">M'écrire un e-mail</a>
+</div>
+</aside>
+<aside class="author-card">
+<img alt="Portrait de Salman Shaik" height="86" loading="lazy" src="/assets/img/profile-t.jpg" width="72"/>
+<div><b>Salman Shaik</b><span>MSc Business Administration, HSLU, Lucerne, Suisse. Je travaille à la croisée de l'entreprise et de la technologie, surtout dans le conseil, la transformation numérique et IA et la gestion du changement.</span><a href="https://www.linkedin.com/in/salmanshaik27" rel="noopener" target="_blank">Me retrouver sur LinkedIn</a><a href="/fr/work/">Autres projets</a></div>
+</aside>
+<p class="back-link"><a class="u" href="/fr/work/">Tous les projets</a></p>
+</div>
+</div>
+</article>
+</main>
+</div>
+<footer class="tb-foot">
+<div class="tb-in">
+<span>© 2026 Salman Shaik · Lucerne, Suisse</span>
+<span><a href="/fr/">Accueil</a> · <a href="/fr/experience/">Expérience</a> · <a href="/fr/work/">Projets</a> · <a href="/blog/">Blog</a> · <a href="/data/">Données</a> · <a href="/fr/contact/">Contact</a> · <a href="/fr/privacy/">Confidentialité</a> · <a href="https://www.linkedin.com/in/salmanshaik27" rel="noopener" target="_blank">LinkedIn</a></span>
+</div>
+<p class="trnote">Traduit de l'anglais</p></footer>
+<a aria-label="Retour" class="tb-back" href="/fr/" id="tbBack">← Retour</a>
+<a aria-label="Télécharger mon CV" class="tb-fab" download="" href="/assets/files/salman_shaik_CV.pdf">CV<small>PDF</small></a>
+<script>
+  (function(){var b=document.getElementById('tbBack');if(!b)return;b.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).host===location.host&&history.length>1){e.preventDefault();history.back();}}catch(_){}});})();
+  </script>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>
